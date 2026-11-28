@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "68956eeee1bf55ac",
+    "name": "Av. Gov. Antônio de Melo e Souza, 2165",
+    "lat": -5.74427268,
+    "lon": -35.24423585
+  },
+  {
+    "id": "6a4952d3600f55ac",
+    "name": "Av. Gov. Antônio de Melo e Souza, 2349",
+    "lat": -5.74298333,
+    "lon": -35.24524997
+  },
+  {
+    "id": "6923a363600f55ac",
+    "name": "Av. Gov. Antônio de Melo e Souza, 2539",
+    "lat": -5.74141667,
+    "lon": -35.24646669
+  },
+  {
+    "id": "6c88e363600f55ac",
+    "name": "Av. Gov. Antônio de Melo e Souza, 2819",
+    "lat": -5.73935244,
+    "lon": -35.248089
+  },
+  {
+    "id": "6a47beeee1bf55ac",
+    "name": "Av. Gov. Antônio de Melo e Souza, 2981",
+    "lat": -5.73831663,
+    "lon": -35.24889468
+  },
+  {
+    "id": "6d30c77ee1bf55ac",
+    "name": "Av. Tocantínea, 106 - Parada Flor do Paraíso",
+    "lat": -5.73406667,
+    "lon": -35.25106668
+  },
+  {
+    "id": "69256f5ee1bf55ac",
+    "name": "Avenida Tocantínea, 346",
+    "lat": -5.73076663,
+    "lon": -35.24914999
+  },
+  {
+    "id": "6c84deeee1bf55ac",
+    "name": "Avenida Tocantínea, 860",
+    "lat": -5.72828332,
+    "lon": -35.24835002
+  },
+  {
+    "id": "6bf5677ee1bf55ac",
+    "name": "Rua Marquês de Abrantes, 481",
+    "lat": -5.72461666,
+    "lon": -35.24676668
+  },
+  {
+    "id": "6a456002d00f55ac",
+    "name": "Rua Doutor Arnaldo Viêira de Carvalho, 197",
+    "lat": -5.72336666,
+    "lon": -35.2456
+  },
+  {
+    "id": "6d37b6c2d00f55ac",
+    "name": "Rua Doutor Arnaldo Viêira de Carvalho, 299",
+    "lat": -5.72249997,
+    "lon": -35.24528333
+  },
+  {
+    "id": "6a47b5aee1bf55ac",
+    "name": "Av. Maranguape, 4801 - Terminal do Vale Dourado",
+    "lat": -5.73696664,
+    "lon": -35.28636664
+  },
+  {
+    "id": "6a48e5aee1bf55ac",
+    "name": "Avenida Maranguape, 597",
+    "lat": -5.73674996,
+    "lon": -35.28533332
+  },
+  {
+    "id": "6894d002d00f55ac",
+    "name": "Avenida Maranguape, 4427",
+    "lat": -5.7374833,
+    "lon": -35.2836333
+  },
+  {
+    "id": "6c8566c2d00f55ac",
+    "name": "Avenida Maranguape, 1059",
+    "lat": -5.73888333,
+    "lon": -35.28190001
+  },
+  {
+    "id": "6d34d363600f55ac",
+    "name": "Avenida Maranguape, 16",
+    "lat": -5.74048335,
+    "lon": -35.28031667
+  },
+  {
+    "id": "6920c6c2d002d77c",
+    "name": "Avenida Maranguape, 3617",
+    "lat": -5.74306351,
+    "lon": -35.27782457
+  },
+  {
+    "id": "6fe8e361b00f55ac",
+    "name": "Avenida Santarém, 1748",
+    "lat": -5.74520001,
+    "lon": -35.27585004
+  },
+  {
+    "id": "6d34d5a1b00f55ac",
+    "name": "Avenida Santarém, 1566",
+    "lat": -5.74693331,
+    "lon": -35.27523329
+  },
+  {
+    "id": "6e54dee1b00f55ac",
+    "name": "Avenida Santarém, 1523",
+    "lat": -5.74711704,
+    "lon": -35.27508167
+  },
+  {
+    "id": "6fe7bee1b00f55ac",
+    "name": "Avenida Santarém, 1730",
+    "lat": -5.74533337,
+    "lon": -35.27575004
+  },
+  {
+    "id": "6fe60f53600f55ac",
+    "name": "Avenida Maranguape, 3534",
+    "lat": -5.74358331,
+    "lon": -35.2772333
+  },
+  {
+    "id": "6e521ee1b00f55ac",
+    "name": "Avenida Maranguape, 3966",
+    "lat": -5.74051671,
+    "lon": -35.28015004
+  },
+  {
+    "id": "6e517ee1b00f55ac",
+    "name": "Avenida Maranguape, 1094",
+    "lat": -5.73903336,
+    "lon": -35.2816167
+  },
+  {
+    "id": "6e595ee1b00f55ac",
+    "name": "Avenida Maranguape, 848",
+    "lat": -5.73761665,
+    "lon": -35.28330004
+  },
+  {
+    "id": "6e54d2d0000f55ac",
+    "name": "Avenida Maranguape, 4573",
+    "lat": -5.73663337,
+    "lon": -35.28511665
+  },
+  {
+    "id": "6fe7b5aee1bf55ac",
+    "name": "Av. Pirassununga, 193 - Terminal do Gramoré",
+    "lat": -5.72358334,
+    "lon": -35.24978332
+  },
+  {
+    "id": "68956002d00f55ac",
+    "name": "Rua Riversul, 200 - Parada Diadema",
+    "lat": -5.72465002,
+    "lon": -35.25130003
+  },
+  {
+    "id": "6104d6c2d00f55ac",
+    "name": "Av. Piratininga, 362 - Parada Novo Horizonte",
+    "lat": -5.72645003,
+    "lon": -35.25152969
+  },
+  {
+    "id": "60b8e2d3600f55ac",
+    "name": "Rua Atibaia, 288 - Parada 16 de Dezembro",
+    "lat": -5.72700872,
+    "lon": -35.25101379
+  },
+  {
+    "id": "60b17413600f55ac",
+    "name": "Rua Atibaia, 62 - Parada Assembleia",
+    "lat": -5.72889998,
+    "lon": -35.25186664
+  },
+  {
+    "id": "6c860f53600f55ac",
+    "name": "Rua Eldorado, 288 - Parada 19 de Dezembro",
+    "lat": -5.72980069,
+    "lon": -35.25274942
+  },
+  {
+    "id": "6107b2d1b00f55ac",
+    "name": "Rua Eldorado, 72 - Parada 3 de Janeiro",
+    "lat": -5.73141664,
+    "lon": -35.25396665
+  },
+  {
+    "id": "6e54d362d00f55ac",
+    "name": "Av. Guararapes, 350 - Parada Itariri (Ginásio Nélio Dias)",
+    "lat": -5.73261742,
+    "lon": -35.25359198
+  },
+  {
+    "id": "69221362d00f55ac",
+    "name": "Av. Guararapes, 50 - Parada Guaíra",
+    "lat": -5.73411145,
+    "lon": -35.25162106
+  },
+  {
+    "id": "6e56077ee1bf55ac",
+    "name": "Rua Flor do Paraíso, 535 - Parada Paraíso das Flores",
+    "lat": -5.73401663,
+    "lon": -35.25051665
+  },
+  {
+    "id": "6920c6cee1bf55ac",
+    "name": "Rua Flor do Paraíso, 323 - Parada Padre Elaido",
+    "lat": -5.73474359,
+    "lon": -35.24882133
+  },
+  {
+    "id": "6e517f5ee1bf55ac",
+    "name": "Rua São Rufino, 284 - Parada Ulysses Guimarães",
+    "lat": -5.73543333,
+    "lon": -35.24815002
+  },
+  {
+    "id": "6a460eeee1bf55ac",
+    "name": "Rua São Rufino, 48 - Parada 28 de Fevereiro",
+    "lat": -5.73660001,
+    "lon": -35.24970001
+  },
+  {
+    "id": "692562d2d00f55ac",
+    "name": "Av. Gov. Antônio de Melo e Souza, 2996",
+    "lat": -5.73831738,
+    "lon": -35.24906667
+  },
+  {
+    "id": "6e57beeee1bf55ac",
+    "name": "Av. Gov. Antônio de Melo e Souza, 2766",
+    "lat": -5.73995001,
+    "lon": -35.24775004
+  },
+  {
+    "id": "6897b362d00f55ac",
+    "name": "Av. Gov. Antônio de Melo e Souza, 2512",
+    "lat": -5.74175002,
+    "lon": -35.24635001
+  },
+  {
+    "id": "6d30c362d00f55ac",
+    "name": "Av. Gov. Antônio de Melo e Souza, 2314",
+    "lat": -5.74344017,
+    "lon": -35.24503099
+  },
+  {
+    "id": "6bf561b2d00f55ac",
+    "name": "Av. Gov. Antônio de Melo e Souza, 2162",
+    "lat": -5.74444333,
+    "lon": -35.24424884
+  },
+  {
+    "id": "6c817ee1b00f55ac",
+    "name": "Rua São Rufino, 65 - Parada Igreja do Dom Pedro",
+    "lat": -5.73661669,
+    "lon": -35.24956665
+  },
+  {
+    "id": "6c895ee1b00f55ac",
+    "name": "Rua São Rufino, 301 - Parada Padre Vilela",
+    "lat": -5.73546536,
+    "lon": -35.24802681
+  },
+  {
+    "id": "6c84d2d0000f55ac",
+    "name": "Rua Flor do Paraíso, 306 - Parada Curati",
+    "lat": -5.73466664,
+    "lon": -35.24878336
+  },
+  {
+    "id": "6bf0c77ee1bf55ac",
+    "name": "Rua Flor do Paraíso, 530 - Parada Marmelo",
+    "lat": -5.73398335,
+    "lon": -35.25041666
+  },
+  {
+    "id": "6109577ee1bf55ac",
+    "name": "Av. Tocantínea, 105 - Parada Guararapes",
+    "lat": -5.73401663,
+    "lon": -35.25116667
+  },
+  {
+    "id": "6e54d6cee1bf55ac",
+    "name": "Av. Guararapes, 105 - Parada Área de Lazer do Gramoré",
+    "lat": -5.73370004,
+    "lon": -35.252
+  },
+  {
+    "id": "6a4566cee1bf55ac",
+    "name": "Av. Guararapes, 357 - Parada Ginásio Nélio Dias",
+    "lat": -5.73241669,
+    "lon": -35.25370002
+  },
+  {
+    "id": "6a47b6cee1bf55ac",
+    "name": "Rua Eldorado, 65 - Parada 20 de Dezembro",
+    "lat": -5.73146668,
+    "lon": -35.25386665
+  },
+  {
+    "id": "6a4606cee1bf55ac",
+    "name": "Rua Eldorado, 319 - Parada Guaratinguetá",
+    "lat": -5.72973072,
+    "lon": -35.25247852
+  },
+  {
+    "id": "6c89577ee1bf55ac",
+    "name": "Rua Atibaia, 133 - Parada Ibiúna",
+    "lat": -5.7283,
+    "lon": -35.2515167
+  },
+  {
+    "id": "6a48e77ee1bf55ac",
+    "name": "Rua Atibaia, 289 - Parada 15 de Dezembro",
+    "lat": -5.7269923,
+    "lon": -35.25086547
+  },
+  {
+    "id": "6e5176cee1bf55ac",
+    "name": "Rua Penápolis, 201 - Parada Guarujá",
+    "lat": -5.72555172,
+    "lon": -35.24932952
+  },
+  {
+    "id": "60b95413600f55ac",
+    "name": "Rua Doutor Antônio Machado de Alcântara, 35",
+    "lat": -5.72523331,
+    "lon": -35.24416669
+  },
+  {
+    "id": "6fe4d1b1b00f55ac",
+    "name": "Rua Doutor Vicente de Carvalho, 12",
+    "lat": -5.72719996,
+    "lon": -35.24461663
+  },
+  {
+    "id": "6fe561b1b00f55ac",
+    "name": "Rua Visconde de Sabóia, 265",
+    "lat": -5.72824996,
+    "lon": -35.24613334
+  },
+  {
+    "id": "610565a1b00f55ac",
+    "name": "Rua Barão de Cocáis, 219",
+    "lat": -5.72923332,
+    "lon": -35.24728334
+  },
+  {
+    "id": "6e52177ee1bf55ac",
+    "name": "Rua Doutor Álvaro Ozório de Almeida, 296",
+    "lat": -5.73126669,
+    "lon": -35.24754996
+  },
+  {
+    "id": "6e53a77ee1bf55ac",
+    "name": "Rua General Solon, 184",
+    "lat": -5.73256664,
+    "lon": -35.24771668
+  },
+  {
+    "id": "6fe0cf5ee1bf55ac",
+    "name": "Rua General Solon, 89",
+    "lat": -5.73368118,
+    "lon": -35.24808884
+  },
+  {
+    "id": "6108e6cee1bf55ac",
+    "name": "Rua Doutor Carneiro Ribeiro, 332",
+    "lat": -5.73398335,
+    "lon": -35.24921671
+  },
+  {
+    "id": "60b21eeee1bf55ac",
+    "name": "Avenida Itapetinga, 2074c",
+    "lat": -5.7395893,
+    "lon": -35.25064255
+  },
+  {
+    "id": "60b7b2d2d00f55ac",
+    "name": "Avenida Itapetinga, 1818",
+    "lat": -5.74163467,
+    "lon": -35.24943119
+  },
+  {
+    "id": "6c88e2d2d00f55ac",
+    "name": "Avenida Itapetinga, 1516",
+    "lat": -5.74409997,
+    "lon": -35.24801667
+  },
+  {
+    "id": "6fe0c77ee1bf55ac",
+    "name": "Avenida Itapetinga, 1178",
+    "lat": -5.74660004,
+    "lon": -35.24649996
+  },
+  {
+    "id": "6a460363600f55ac",
+    "name": "Avenida Itapetinga, 1178",
+    "lat": -5.74655,
+    "lon": -35.24626669
+  },
+  {
+    "id": "6d30c363600f55ac",
+    "name": "Avenida Itapetinga, 1525",
+    "lat": -5.74383334,
+    "lon": -35.24791667
+  },
+  {
+    "id": "6c84d1b3600f55ac",
+    "name": "Avenida Itapetinga, 208",
+    "lat": -5.74149999,
+    "lon": -35.24928334
+  },
+  {
+    "id": "689601b3600f55ac",
+    "name": "Avenida Itapetinga, 2141",
+    "lat": -5.739,
+    "lon": -35.25071665
+  },
+  {
+    "id": "6c88e362d00f55ac",
+    "name": "Av. Rio Doce",
+    "lat": -5.73825874,
+    "lon": -35.25067851
+  },
+  {
+    "id": "6fe4d003600f55ac",
+    "name": "Rua Vila Real, 41",
+    "lat": -5.73402023,
+    "lon": -35.24934009
+  },
+  {
+    "id": "6a460003600f55ac",
+    "name": "Rua Escritor Gilberto Amado, 128",
+    "lat": -5.73346669,
+    "lon": -35.24738333
+  },
+  {
+    "id": "68917003600f55ac",
+    "name": "Rua Doutor Álvaro Ozório de Almeida, 183",
+    "lat": -5.73168335,
+    "lon": -35.24675
+  },
+  {
+    "id": "6108e003600f55ac",
+    "name": "Rua Doutor Guilherme de Almeida, 156",
+    "lat": -5.73006665,
+    "lon": -35.24638337
+  },
+  {
+    "id": "6e560413600f55ac",
+    "name": "Rua Doutor Guilherme de Almeida, 301",
+    "lat": -5.72875002,
+    "lon": -35.24589999
+  },
+  {
+    "id": "6c84d5a3600f55ac",
+    "name": "Rua Padre Manoel da Nóbrega, 200",
+    "lat": -5.72696669,
+    "lon": -35.24443332
+  },
+  {
+    "id": "6e54d6c3600f55ac",
+    "name": "Rua Doutor Arnaldo Viêira de Carvalho, 255",
+    "lat": -5.72263526,
+    "lon": -35.24541476
+  },
+  {
+    "id": "6d39577ee1bf55ac",
+    "name": "Rua Doutor Arnaldo Viêira de Carvalho, 101",
+    "lat": -5.7239,
+    "lon": -35.24588331
+  },
+  {
+    "id": "6e59577ee1bf55ac",
+    "name": "Rua Marquês de Abrantes, 520",
+    "lat": -5.7244667,
+    "lon": -35.24700003
+  },
+  {
+    "id": "6bf216c2d00f55ac",
+    "name": "Rua Planalto Meridional, 1108",
+    "lat": -5.74701671,
+    "lon": -35.25310004
+  },
+  {
+    "id": "6bf60363600f55ac",
+    "name": "Rua Planalto Central, 1328",
+    "lat": -5.74586671,
+    "lon": -35.25403337
+  },
+  {
+    "id": "6d34d5a3600f55ac",
+    "name": "Rua Atol das Rocas, 1081",
+    "lat": -5.74493221,
+    "lon": -35.25381854
+  },
+  {
+    "id": "69217f53600f55ac",
+    "name": "Avenida das Fronteiras, 1037",
+    "lat": -5.74202922,
+    "lon": -35.25497055
+  },
+  {
+    "id": "6bf0cf5ee1bf55ac",
+    "name": "Avenida Apucarana, 1451",
+    "lat": -5.74096665,
+    "lon": -35.25366666
+  },
+  {
+    "id": "6fe605a1b00f55ac",
+    "name": "Avenida Rio Doce, 3386",
+    "lat": -5.73925003,
+    "lon": -35.25154998
+  },
+  {
+    "id": "6a4956c2d002d77c",
+    "name": "Avenida Tocantínea, 1096",
+    "lat": -5.72425531,
+    "lon": -35.2472461
+  },
+  {
+    "id": "6920ceeee1bf55ac",
+    "name": "Rua Visconde de Ouro Preto, 25",
+    "lat": -5.72149812,
+    "lon": -35.24657816
+  },
+  {
+    "id": "13bbf4d7777ee1b3",
+    "name": "Av. Moema Tinoco da Cunha Lima, 3590",
+    "lat": -5.72143859,
+    "lon": -35.24415782
+  },
+  {
+    "id": "6fe8e773600f55ac",
+    "name": "Rua Florinea, 180",
+    "lat": -5.72163879,
+    "lon": -35.24692685
+  },
+  {
+    "id": "6a47b6c3600f55ac",
+    "name": "Rua Itararé, 67",
+    "lat": -5.72402698,
+    "lon": -35.2475033
+  },
+  {
+    "id": "6e57b003600f55ac",
+    "name": "Avenida Tocantínea, 949",
+    "lat": -5.72831668,
+    "lon": -35.24869996
+  },
+  {
+    "id": "6bf8e6c3600f55ac",
+    "name": "Avenida Tocantínea, 374",
+    "lat": -5.73045591,
+    "lon": -35.24929432
+  },
+  {
+    "id": "60b17ee1b6c2deec",
+    "name": "Av. das Fronteiras, 3241",
+    "lat": -5.7396388,
+    "lon": -35.25243163
+  },
+  {
+    "id": "60b7bf53600f55ac",
+    "name": "Avenida Rio Doce, 3101",
+    "lat": -5.7407333,
+    "lon": -35.25404996
+  },
+  {
+    "id": "6bf8eee3600f55ac",
+    "name": "Rua Atol das Rocas, 1072",
+    "lat": -5.74486784,
+    "lon": -35.25389096
+  },
+  {
+    "id": "6897b2d1b00f55ac",
+    "name": "Rua Planalto Central, 1328",
+    "lat": -5.74591666,
+    "lon": -35.25411668
+  },
+  {
+    "id": "60b3a2d1b00f55ac",
+    "name": "Rua Planalto Meridional, 1108",
+    "lat": -5.74706666,
+    "lon": -35.25316668
+  },
+  {
+    "id": "689215aee1bf55ac",
+    "name": "Avenida do Baião, 2886",
+    "lat": -5.73288067,
+    "lon": -35.2556668
+  },
+  {
+    "id": "6895677ee1bf55ac",
+    "name": "Avenida do Baião, 2939",
+    "lat": -5.73206666,
+    "lon": -35.2568667
+  },
+  {
+    "id": "6fe95eeee1bf55ac",
+    "name": "Avenida das Cirandas, 982",
+    "lat": -5.73323334,
+    "lon": -35.25865003
+  },
+  {
+    "id": "6e57b363600f55ac",
+    "name": "Avenida das Cirandas, 405",
+    "lat": -5.73523556,
+    "lon": -35.25994627
+  },
+  {
+    "id": "6e58eeeee1bf55ac",
+    "name": "Avenida da Chegança, 2995a",
+    "lat": -5.73583332,
+    "lon": -35.26119998
+  },
+  {
+    "id": "6898eeeee1bf55ac",
+    "name": "Avenida da Chegança, 3073",
+    "lat": -5.73471668,
+    "lon": -35.26301667
+  },
+  {
+    "id": "6a4561b1b00f55ac",
+    "name": "Rua do Pastoril, 1059",
+    "lat": -5.73361664,
+    "lon": -35.26240001
+  },
+  {
+    "id": "6c87b5a1b00f55ac",
+    "name": "Rua do Pastoril, 995",
+    "lat": -5.73218334,
+    "lon": -35.26153333
+  },
+  {
+    "id": "6fe562d2d00f55ac",
+    "name": "Rua do Fandango, 274",
+    "lat": -5.73038332,
+    "lon": -35.26248333
+  },
+  {
+    "id": "6bf3a77ee1bf55ac",
+    "name": "Rua do Fandango, 27",
+    "lat": -5.72926668,
+    "lon": -35.26428334
+  },
+  {
+    "id": "6c84df5ee1bf55ac",
+    "name": "Av. dos Caboclinhos, 1071",
+    "lat": -5.73164999,
+    "lon": -35.26608336
+  },
+  {
+    "id": "68921001b00f55ac",
+    "name": "Av. dos Caboclinhos, 937",
+    "lat": -5.73320249,
+    "lon": -35.26704786
+  },
+  {
+    "id": "6103aeeee1bf55ac",
+    "name": "Rua dos Tamarindos, 1181",
+    "lat": -5.73496663,
+    "lon": -35.26636667
+  },
+  {
+    "id": "68960f53600f55ac",
+    "name": "Rua dos Mulungus, 3140",
+    "lat": -5.73620854,
+    "lon": -35.26545013
+  },
+  {
+    "id": "6c84d362d00f55ac",
+    "name": "Rua das Imbaúbas, 1281",
+    "lat": -5.73758329,
+    "lon": -35.26759998
+  },
+  {
+    "id": "61021411b00f55ac",
+    "name": "Avenida Cidade Praia, 1301",
+    "lat": -5.73802854,
+    "lon": -35.2698936
+  },
+  {
+    "id": "6fe0c411b00f55ac",
+    "name": "Rua Panamá, 21",
+    "lat": -5.73921156,
+    "lon": -35.268898
+  },
+  {
+    "id": "689605a1b00f55ac",
+    "name": "Avenida Cidade Praia, 1211",
+    "lat": -5.74023491,
+    "lon": -35.26809686
+  },
+  {
+    "id": "6926077ee1bf55ac",
+    "name": "Avenida Cidade Praia, 1152",
+    "lat": -5.74103337,
+    "lon": -35.26745003
+  },
+  {
+    "id": "6d3175a1b00f55ac",
+    "name": "Avenida Cidade Praia, 2847",
+    "lat": -5.74178891,
+    "lon": -35.26685332
+  },
+  {
+    "id": "6fe956cee1bf55ac",
+    "name": "Rua Portal das Dunas, 140",
+    "lat": -5.74274998,
+    "lon": -35.26611663
+  },
+  {
+    "id": "6bf955a1b00f55ac",
+    "name": "Avenida Cidade Praia, 695",
+    "lat": -5.74429703,
+    "lon": -35.26490402
+  },
+  {
+    "id": "6894d771b00f55ac",
+    "name": "Avenida Cidade Praia, 272",
+    "lat": -5.74633744,
+    "lon": -35.26251602
+  },
+  {
+    "id": "6e5956cee1bf55ac",
+    "name": "Avenida Cidade Praia, 3742",
+    "lat": -5.74649996,
+    "lon": -35.26079999
+  },
+  {
+    "id": "6924d5a3600f55ac",
+    "name": "Rua Ilha de Marajó, 1427",
+    "lat": -5.74656668,
+    "lon": -35.25885003
+  },
+  {
+    "id": "610605a3600f55ac",
+    "name": "Avenida Cidade Praia, 3742",
+    "lat": -5.74641665,
+    "lon": -35.26078331
+  },
+  {
+    "id": "6c8176c1b00f55ac",
+    "name": "Avenida Cidade Praia, 3477",
+    "lat": -5.74615002,
+    "lon": -35.26313335
+  },
+  {
+    "id": "6e57bf51b00f55ac",
+    "name": "Avenida Cidade Praia, 690",
+    "lat": -5.74431664,
+    "lon": -35.26474996
+  },
+  {
+    "id": "6a421f51b00f55ac",
+    "name": "Avenida Cidade Praia, 892",
+    "lat": -5.7428333,
+    "lon": -35.26591664
+  },
+  {
+    "id": "6e556ee1b6c2deec",
+    "name": "Av. Cidade Praia, 1083",
+    "lat": -5.74169992,
+    "lon": -35.26673436
+  },
+  {
+    "id": "60b17f51b00f55ac",
+    "name": "Avenida Centenário da Abolição, 850",
+    "lat": -5.73993333,
+    "lon": -35.26736663
+  },
+  {
+    "id": "6e58ef51b00f55ac",
+    "name": "Avenida Centenário da Abolição, 1121 A",
+    "lat": -5.73789996,
+    "lon": -35.26896665
+  },
+  {
+    "id": "6bf56ee1b00f55ac",
+    "name": "Rua da Araruna, 430",
+    "lat": -5.73768337,
+    "lon": -35.2675833
+  },
+  {
+    "id": "6920c77ee1bf55ac",
+    "name": "Rua da Lapinha, 3129",
+    "lat": -5.73591664,
+    "lon": -35.26513335
+  },
+  {
+    "id": "6e58e77ee1bf55ac",
+    "name": "Rua da Lapinha, 3189",
+    "lat": -5.73486663,
+    "lon": -35.26631663
+  },
+  {
+    "id": "6a44d6cee1bf55ac",
+    "name": "Av. dos Caboclinhos, 1026",
+    "lat": -5.73384999,
+    "lon": -35.26733335
+  },
+  {
+    "id": "6890c77ee1bf55ac",
+    "name": "Av. dos Caboclinhos, 1067",
+    "lat": -5.73170003,
+    "lon": -35.26600004
+  },
+  {
+    "id": "6d3562d2d00f55ac",
+    "name": "Rua do Fandango, 3204",
+    "lat": -5.72964999,
+    "lon": -35.26381664
+  },
+  {
+    "id": "6fe9577ee1bf55ac",
+    "name": "Rua do Fandango, 3140",
+    "lat": -5.73058331,
+    "lon": -35.2623167
+  },
+  {
+    "id": "6898e77ee1bf55ac",
+    "name": "Rua do Pastoril, 978",
+    "lat": -5.73178335,
+    "lon": -35.26139997
+  },
+  {
+    "id": "6104d6cee1bf55ac",
+    "name": "Rua do Pastoril, 1058",
+    "lat": -5.73353332,
+    "lon": -35.26250001
+  },
+  {
+    "id": "6d38e1b1b00f55ac",
+    "name": "Rua do Pastoril, 1094",
+    "lat": -5.73441116,
+    "lon": -35.26303863
+  },
+  {
+    "id": "610566cee1bf55ac",
+    "name": "Avenida da Chegança, 3056",
+    "lat": -5.73511667,
+    "lon": -35.2627
+  },
+  {
+    "id": "6a43a77ee1bf55ac",
+    "name": "Avenida da Chegança, 2998",
+    "lat": -5.73604999,
+    "lon": -35.26133333
+  },
+  {
+    "id": "610606cee1bf55ac",
+    "name": "Avenida das Cirandas, 422",
+    "lat": -5.73544976,
+    "lon": -35.25986482
+  },
+  {
+    "id": "6923a6cee1bf55ac",
+    "name": "Avenida das Cirandas, 995",
+    "lat": -5.73400119,
+    "lon": -35.25885229
+  },
+  {
+    "id": "6fe172d2d00f55ac",
+    "name": "Rua dos Congos, 2930",
+    "lat": -5.733539,
+    "lon": -35.25762342
+  },
+  {
+    "id": "689176cee1bf55ac",
+    "name": "Rua dos Congos, 2906",
+    "lat": -5.73391663,
+    "lon": -35.25703333
+  },
+  {
+    "id": "6fe0c6cee1bf55ac",
+    "name": "Rua do Sassafrás, 922",
+    "lat": -5.73378336,
+    "lon": -35.25558335
+  },
+  {
+    "id": "6100c2d4100f5eec",
+    "name": "Rua do Coco-de-Roda, 3023",
+    "lat": -5.7310326,
+    "lon": -35.25895134
+  },
+  {
+    "id": "6c8952d4100f5eec",
+    "name": "Rua dos Ganzas, 3081",
+    "lat": -5.73052552,
+    "lon": -35.26022807
+  },
+  {
+    "id": "6fe952d4100f5eec",
+    "name": "Rua dos Repetentistas, 500",
+    "lat": -5.73280102,
+    "lon": -35.26012594
+  },
+  {
+    "id": "6d34deeee1bf55ac",
+    "name": "Rua Coroado, 9",
+    "lat": -5.73245072,
+    "lon": -35.2443065
+  },
+  {
+    "id": "6890ceeee1bf55ac",
+    "name": "Avenida Doutor Juliano Moreira, 267",
+    "lat": -5.73273336,
+    "lon": -35.24558332
+  },
+  {
+    "id": "6899577ee1bf55ac",
+    "name": "Av. Dr. Juliano Moreira, 10",
+    "lat": -5.7349346,
+    "lon": -35.24638924
+  },
+  {
+    "id": "6d33aee416c2d6cc",
+    "name": "Av. Dr. Juliano Moreira, 340",
+    "lat": -5.73495067,
+    "lon": -35.24630822
+  },
+  {
+    "id": "6108e77ee1bf55ac",
+    "name": "Avenida Doutor Juliano Moreira, 307",
+    "lat": -5.73251668,
+    "lon": -35.24541669
+  },
+  {
+    "id": "6920cf52d002d77c",
+    "name": "Rua Coroado, 18",
+    "lat": -5.73256223,
+    "lon": -35.24423871
+  },
+  {
+    "id": "610956cee1bf55ac",
+    "name": "Avenida Rio Doce, 1133",
+    "lat": -5.74368331,
+    "lon": -35.2568667
+  },
+  {
+    "id": "6bf7b6c3641f55ac",
+    "name": "Av. Industrial - Terminal Alvorada IV",
+    "lat": -5.73255157,
+    "lon": -35.27760598
+  },
+  {
+    "id": "6a47b6c3641f55ac",
+    "name": "Avenida Industrial, 18",
+    "lat": -5.73428637,
+    "lon": -35.27831889
+  },
+  {
+    "id": "60b7b6c3641f55ac",
+    "name": "Avenida Industrial, 174",
+    "lat": -5.73576864,
+    "lon": -35.27896979
+  },
+  {
+    "id": "6107b6c3641f55ac",
+    "name": "Avenida Industrial, 944",
+    "lat": -5.7369627,
+    "lon": -35.27966913
+  },
+  {
+    "id": "6c8606c3641f55ac",
+    "name": "Avenida Boa Sorte, 2313",
+    "lat": -5.73897458,
+    "lon": -35.28040103
+  },
+  {
+    "id": "6e5606c3641f55ac",
+    "name": "Avenida Boa Sorte, 2069",
+    "lat": -5.74029806,
+    "lon": -35.2786206
+  },
+  {
+    "id": "6a4606c3641f55ac",
+    "name": "Avenida Boa Sorte, 1791",
+    "lat": -5.74232473,
+    "lon": -35.27649139
+  },
+  {
+    "id": "689606c3641f55ac",
+    "name": "Rua Nova Jerusalém, 134",
+    "lat": -5.74421126,
+    "lon": -35.27447219
+  },
+  {
+    "id": "610606c3641f55ac",
+    "name": "Avenida Boa Sorte, 1261",
+    "lat": -5.74602161,
+    "lon": -35.27267404
+  },
+  {
+    "id": "6c8216c3641f55ac",
+    "name": "Rua Tamboara, 1146",
+    "lat": -5.74697595,
+    "lon": -35.271597
+  },
+  {
+    "id": "60b606c3641f55ac",
+    "name": "Avenida Boa Sorte, 1312 A",
+    "lat": -5.74579505,
+    "lon": -35.27280032
+  },
+  {
+    "id": "692606c3641f55ac",
+    "name": "Rua Tamboara, 1540",
+    "lat": -5.74404057,
+    "lon": -35.27453166
+  },
+  {
+    "id": "6bf606c3641f55ac",
+    "name": "Avenida Boa Sorte, 1834",
+    "lat": -5.74204745,
+    "lon": -35.27664529
+  },
+  {
+    "id": "6fe606c3641f55ac",
+    "name": "Avenida Boa Sorte, 2064",
+    "lat": -5.74034185,
+    "lon": -35.27846282
+  },
+  {
+    "id": "6d3606c3641f55ac",
+    "name": "Avenida Boa Sorte, 2356",
+    "lat": -5.73868142,
+    "lon": -35.28067887
+  },
+  {
+    "id": "6d33a6c3641f55ac",
+    "name": "Avenida Industrial, 944",
+    "lat": -5.73691726,
+    "lon": -35.27953947
+  },
+  {
+    "id": "6927b6c3641f55ac",
+    "name": "Avenida Industrial, 805",
+    "lat": -5.73586832,
+    "lon": -35.27892682
+  },
+  {
+    "id": "6897b6c3641f55ac",
+    "name": "Avenida Industrial, 2",
+    "lat": -5.73465781,
+    "lon": -35.27837671
+  },
+  {
+    "id": "6d360ee3600f55ac",
+    "name": "Rua Ilha de Marajó, 1052a",
+    "lat": -5.74332674,
+    "lon": -35.25450071
+  },
+  {
+    "id": "6108ef53600f55ac",
+    "name": "Avenida Rio Doce, 2918",
+    "lat": -5.74185798,
+    "lon": -35.2553101
+  },
+  {
+    "id": "6fe2177ee1bf55ac",
+    "name": "Avenida Rio Doce, 481",
+    "lat": -5.7430777,
+    "lon": -35.25675572
+  },
+  {
+    "id": "60b7b5aee1bf55ac",
+    "name": "Rua Apóstolo Simão, 65",
+    "lat": -5.72473333,
+    "lon": -35.26305003
+  },
+  {
+    "id": "60b8e5aee1bf55ac",
+    "name": "Avenida dos Caboclinhos, 41",
+    "lat": -5.72638331,
+    "lon": -35.26278332
+  },
+  {
+    "id": "6104d002d00f55ac",
+    "name": "Avenida dos Caboclinhos, 934",
+    "lat": -5.72796665,
+    "lon": -35.26378336
+  },
+  {
+    "id": "6d30c363636ee5ac",
+    "name": "Avenida dos Caboclinhos, 960",
+    "lat": -5.72897755,
+    "lon": -35.26439134
+  },
+  {
+    "id": "6bf4d363600f55ac",
+    "name": "Avenida da Chegança, 3208",
+    "lat": -5.73309998,
+    "lon": -35.26596668
+  },
+  {
+    "id": "6e50c363636ee5ac",
+    "name": "Avenida das Cirandas, 1168",
+    "lat": -5.73764912,
+    "lon": -35.26180779
+  },
+  {
+    "id": "6928e361b00f55ac",
+    "name": "Rua Bela Vista, 151",
+    "lat": -5.74026677,
+    "lon": -35.2626006
+  },
+  {
+    "id": "6bf4d5a1b00f55ac",
+    "name": "Rua Joaquim Caldas Moreira, 808",
+    "lat": -5.74331508,
+    "lon": -35.26272622
+  },
+  {
+    "id": "6920c6c1b00f55ac",
+    "name": "Rua Bela Vista, 2a",
+    "lat": -5.74543336,
+    "lon": -35.26285004
+  },
+  {
+    "id": "6c88e2d1b00f55ac",
+    "name": "Rua Bela Vista, 581",
+    "lat": -5.74541668,
+    "lon": -35.26273336
+  },
+  {
+    "id": "6c80c5a3600f55ac",
+    "name": "Rua Bela Vista, 411",
+    "lat": -5.74318333,
+    "lon": -35.26263337
+  },
+  {
+    "id": "60b7b1b1b00f55ac",
+    "name": "Rua Artesão Farias, 115",
+    "lat": -5.73985267,
+    "lon": -35.26244351
+  },
+  {
+    "id": "6bf60773600f55ac",
+    "name": "Avenida das Cirandas, 1160",
+    "lat": -5.73749998,
+    "lon": -35.26155001
+  },
+  {
+    "id": "61056001b00f55ac",
+    "name": "Avenida da Chegança, 3197",
+    "lat": -5.7330999,
+    "lon": -35.26562881
+  },
+  {
+    "id": "6c80c363636ee5ac",
+    "name": "Avenida dos Caboclinhos, 943",
+    "lat": -5.72890838,
+    "lon": -35.26425884
+  },
+  {
+    "id": "6c88e77ee1bf55ac",
+    "name": "Avenida dos Caboclinhos, 903",
+    "lat": -5.72801669,
+    "lon": -35.26369996
+  },
+  {
+    "id": "6bf4d6cee1bf55ac",
+    "name": "Avenida dos Caboclinhos, 823",
+    "lat": -5.72645003,
+    "lon": -35.26273336
+  },
+  {
+    "id": "6c8566c361b2d77c",
+    "name": "Rua Três Lagoas, 11",
+    "lat": -5.72387397,
+    "lon": -35.26263697
+  },
+  {
+    "id": "6e5566c361b2d77c",
+    "name": "Rua Três Lagoas, 516",
+    "lat": -5.72155423,
+    "lon": -35.26562842
+  },
+  {
+    "id": "6a4566c361b2d77c",
+    "name": "Avenida Piloto Carlos Del Prete, 536",
+    "lat": -5.72421137,
+    "lon": -35.26796417
+  },
+  {
+    "id": "692566c361b2d77c",
+    "name": "Avenida Piloto Carlos Del Prete, 894",
+    "lat": -5.72826975,
+    "lon": -35.2703979
+  },
+  {
+    "id": "60b566c361b2d77c",
+    "name": "Rua Tijuana, 301c",
+    "lat": -5.73108074,
+    "lon": -35.26894855
+  },
+  {
+    "id": "69295ee1b6c2deec",
+    "name": "Av. da Chegança, 3120",
+    "lat": -5.73431997,
+    "lon": -35.26407583
+  },
+  {
+    "id": "60b7b6c3600f55ac",
+    "name": "Avenida do Baião, 2958",
+    "lat": -5.73163331,
+    "lon": -35.25729996
+  },
+  {
+    "id": "610602d2d00f55ac",
+    "name": "Avenida Guararapes, 659A",
+    "lat": -5.73085003,
+    "lon": -35.25590002
+  },
+  {
+    "id": "6e560eeee1bf55ac",
+    "name": "Avenida Guararapes, 699",
+    "lat": -5.7305,
+    "lon": -35.2562
+  },
+  {
+    "id": "6fe8e2d1b00f55ac",
+    "name": "Avenida das Cirandas, 886",
+    "lat": -5.73146668,
+    "lon": -35.25743332
+  },
+  {
+    "id": "610566c361b2d77c",
+    "name": "Avenida Nila Jales, 876",
+    "lat": -5.73100601,
+    "lon": -35.26893513
+  },
+  {
+    "id": "689566c361b2d77c",
+    "name": "Avenida Piloto Carlos Del Prete, 885",
+    "lat": -5.72830988,
+    "lon": -35.27032734
+  },
+  {
+    "id": "6bf566c361b2d77c",
+    "name": "Avenida Piloto Carlos Del Prete, 814",
+    "lat": -5.7242829,
+    "lon": -35.26788281
+  },
+  {
+    "id": "6fe566c361b2d77c",
+    "name": "Rua Três Lagoas, 521",
+    "lat": -5.72160837,
+    "lon": -35.26568854
+  },
+  {
+    "id": "14c0b0c00eef5773",
+    "name": "Rua dos Ganzas, 3074",
+    "lat": -5.73061923,
+    "lon": -35.26028366
+  },
+  {
+    "id": "1610b0c00eef5773",
+    "name": "Rua do Coco-de-Roda, 3020",
+    "lat": -5.73115299,
+    "lon": -35.25903107
+  },
+  {
+    "id": "6d317eeee1bf55ac",
+    "name": "Avenida das Cirandas, 949",
+    "lat": -5.73278102,
+    "lon": -35.25806296
+  },
+  {
+    "id": "17ad37b004141363",
+    "name": "Nordelândia",
+    "lat": -5.72859892,
+    "lon": -35.27662043
+  },
+  {
+    "id": "161d37b004141363",
+    "name": "Nova Natal",
+    "lat": -5.73804644,
+    "lon": -35.26999001
+  },
+  {
+    "id": "157e54d1b4141363",
+    "name": "Av. Joaquim de Góis",
+    "lat": -5.70416482,
+    "lon": -35.28666772
+  },
+  {
+    "id": "116e54d1b4141363",
+    "name": "Av. Joaquim de Góis, 9",
+    "lat": -5.70424213,
+    "lon": -35.28397377
+  },
+  {
+    "id": "1e389601b4141363",
+    "name": "Av. Joaquim de Góis, 10",
+    "lat": -5.70510678,
+    "lon": -35.28160421
+  },
+  {
+    "id": "14cc88e364141363",
+    "name": "Av. Francisco Xavier Quintiliano, 79",
+    "lat": -5.70859779,
+    "lon": -35.27928319
+  },
+  {
+    "id": "161c88e364141363",
+    "name": "Av. Manoel Freire, 87",
+    "lat": -5.7116437,
+    "lon": -35.27772333
+  },
+  {
+    "id": "157c8601b4141363",
+    "name": "Av. Manoel Freire, 449",
+    "lat": -5.71300259,
+    "lon": -35.27768123
+  },
+  {
+    "id": "157c8211b4141363",
+    "name": "Av. Manoel Freire - Ambev",
+    "lat": -5.7180672,
+    "lon": -35.27750018
+  },
+  {
+    "id": "157890c364141363",
+    "name": "BR-101, km 75,7 sul",
+    "lat": -5.72410099,
+    "lon": -35.28090717
+  },
+  {
+    "id": "120100c364141363",
+    "name": "BR-101, km 76 sul",
+    "lat": -5.72520926,
+    "lon": -35.28318026
+  },
+  {
+    "id": "1610b21004141363",
+    "name": "BR-101, km 76 norte",
+    "lat": -5.72552804,
+    "lon": -35.2832298
+  },
+  {
+    "id": "1161021004141363",
+    "name": "BR-101, km 75,7 norte",
+    "lat": -5.7242703,
+    "lon": -35.2807449
+  },
+  {
+    "id": "120893a004141363",
+    "name": "Av. Manoel Freire - Ambev",
+    "lat": -5.71868277,
+    "lon": -35.27740094
+  },
+  {
+    "id": "120e58e1b4141363",
+    "name": "Av. Manoel Freire, 489",
+    "lat": -5.71334979,
+    "lon": -35.27756883
+  },
+  {
+    "id": "157108e1b4141363",
+    "name": "Av. Manoel Freire, 87",
+    "lat": -5.71159981,
+    "lon": -35.27762214
+  },
+  {
+    "id": "13b104d004141363",
+    "name": "Av. Francisco Xavier Quintiliano",
+    "lat": -5.7084079,
+    "lon": -35.27927396
+  },
+  {
+    "id": "13be58e364141363",
+    "name": "Av. Joaquim de Góis, 10",
+    "lat": -5.70498942,
+    "lon": -35.28153088
+  },
+  {
+    "id": "13bc8211b4141363",
+    "name": "Av. Joaquim de Góis, 9",
+    "lat": -5.70414368,
+    "lon": -35.28408048
+  },
+  {
+    "id": "16192211b4141363",
+    "name": "Av. Joaquim de Góis",
+    "lat": -5.7039795,
+    "lon": -35.28686972
+  },
+  {
+    "id": "157e54d7777ee1b3",
+    "name": "BR-101, km 73,7 norte",
+    "lat": -5.71089031,
+    "lon": -35.26977758
+  },
+  {
+    "id": "161e54d7777ee1b3",
+    "name": "BR-101, km 73 norte",
+    "lat": -5.70536104,
+    "lon": -35.26604768
+  },
+  {
+    "id": "1f8924d7777ee1b3",
+    "name": "Av. Moema Tinoco da Cunha Lima, 5765",
+    "lat": -5.70911271,
+    "lon": -35.2604517
+  },
+  {
+    "id": "1e3e54d7777ee1b3",
+    "name": "Av. Moema Tinoco da Cunha Lima, 5055",
+    "lat": -5.71207843,
+    "lon": -35.25552713
+  },
+  {
+    "id": "13bfe4d7777ee1b3",
+    "name": "Av. Moema Tinoco da Cunha Lima, 4335",
+    "lat": -5.71566312,
+    "lon": -35.25075863
+  },
+  {
+    "id": "10dfe4d7777ee1b3",
+    "name": "Av. Moema Tinoco da Cunha Lima, 4143",
+    "lat": -5.71738093,
+    "lon": -35.24926327
+  },
+  {
+    "id": "157fe4d7777ee1b3",
+    "name": "Av. Moema Tinoco da Cunha Lima, 3987",
+    "lat": -5.71913714,
+    "lon": -35.24798543
+  },
+  {
+    "id": "161fe4d7777ee1b3",
+    "name": "Av. Moema Tinoco da Cunha Lima, 3895",
+    "lat": -5.72001527,
+    "lon": -35.24685472
+  },
+  {
+    "id": "17afe4d7777ee1b3",
+    "name": "Av. Moema Tinoco da Cunha Lima, 3900",
+    "lat": -5.7198583,
+    "lon": -35.24680491
+  },
+  {
+    "id": "14cfe4d7777ee1b3",
+    "name": "Av. Moema Tinoco da Cunha Lima, 4010",
+    "lat": -5.71906185,
+    "lon": -35.24788042
+  },
+  {
+    "id": "116fe4d7777ee1b3",
+    "name": "Av. Moema Tinoco da Cunha Lima, 4150",
+    "lat": -5.71720215,
+    "lon": -35.24925129
+  },
+  {
+    "id": "120fe4d7777ee1b3",
+    "name": "Av. Moema Tinoco da Cunha Lima, 4310",
+    "lat": -5.71574342,
+    "lon": -35.25043393
+  },
+  {
+    "id": "1f8e54d7777ee1b3",
+    "name": "Av. Moema Tinoco da Cunha Lima, 5060",
+    "lat": -5.71192795,
+    "lon": -35.25550701
+  },
+  {
+    "id": "1e3924d7777ee1b3",
+    "name": "Av. Moema Tinoco da Cunha Lima, 5766",
+    "lat": -5.70899812,
+    "lon": -35.26041072
+  },
+  {
+    "id": "17ae54d7777ee1b3",
+    "name": "BR-101, km 73 sul",
+    "lat": -5.70533597,
+    "lon": -35.26621808
+  },
+  {
+    "id": "14ce54d7777ee1b3",
+    "name": "BR-101, km 73,7 sul",
+    "lat": -5.71087697,
+    "lon": -35.26988755
+  }
+]

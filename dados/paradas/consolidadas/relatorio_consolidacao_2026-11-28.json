@@ -1,0 +1,39 @@
+{
+    "data_referencia": "2026-11-28",
+    "fontes": {
+        "BUS2": 2087,
+        "GeoNatal": 1865
+    },
+    "integracao": {
+        "total_pares_reciprocos": 1214,
+        "pares_fortes_associados": 1112,
+        "registros_bus2_associados": 1112,
+        "registros_geonatal_associados": 1112
+    },
+    "distribuicao_pares_reciprocos": {
+        "correspondencia_forte": 1112,
+        "correspondencia_provavel": 49,
+        "reciproca_distante_nao_associar": 20,
+        "revisao_manual": 33
+    },
+    "distribuicao_base_consolidada": {
+        "correspondencia_forte": 1112,
+        "mantida_individual_sem_par_reciproco": 1524,
+        "mantida_individual_par_reciproco": 204
+    },
+    "distancia_correspondencias_fortes": {
+        "minima_m": 0.04,
+        "media_m": 3.76,
+        "maxima_m": 29.76
+    },
+    "resultado": {
+        "total_esperado": 2840,
+        "total_gerado": 2840,
+        "ids_unicos": 2840,
+        "validacao": "APROVADA"
+    },
+    "arquivos": {
+        "base_csv": "Z:\\Documents\\UFRN\\TI\\Período 6\\TEICA\\unid3\\agente-onibus-natal-parnamirim\\dados\\paradas\\consolidadas\\paradas_consolidadas_2026-11-28.csv",
+        "relatorio_json": "Z:\\Documents\\UFRN\\TI\\Período 6\\TEICA\\unid3\\agente-onibus-natal-parnamirim\\dados\\paradas\\consolidadas\\relatorio_consolidacao_2026-11-28.json"
+    }
+}

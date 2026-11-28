@@ -1,0 +1,41 @@
+{
+  "projeto": "Agente de Transporte Natal-Parnamirim",
+  "data_referencia": "2026-11-28",
+  "fontes": {
+    "BUS2": {
+      "total_registros": 2087,
+      "classificacoes": {
+        "possivel_correspondencia_forte": 1191,
+        "sem_correspondencia_proxima": 680,
+        "revisao_manual": 123,
+        "possivel_correspondencia": 93
+      },
+      "candidatas_ate_100_metros": 1407,
+      "distancia_media_metros": 797.52,
+      "distancia_mediana_metros": 12.58
+    },
+    "GeoNatal": {
+      "total_registros": 1865,
+      "classificacoes": {
+        "possivel_correspondencia_forte": 1197,
+        "sem_correspondencia_proxima": 417,
+        "revisao_manual": 141,
+        "possivel_correspondencia": 110
+      },
+      "candidatas_ate_100_metros": 1448,
+      "distancia_media_metros": 75.97,
+      "distancia_mediana_metros": 7.71
+    }
+  },
+  "total_registros_integrados": 3952,
+  "total_candidatas_ate_100_metros": 2855,
+  "criterios_distancia": {
+    "ate_30_metros": "Possível correspondência forte",
+    "ate_50_metros": "Possível correspondência",
+    "ate_100_metros": "Necessita verificação",
+    "acima_100_metros": "Sem correspondência geográfica próxima"
+  },
+  "registros_fundidos": 0,
+  "registros_excluidos": 0,
+  "observacao": "As correspondências são baseadas no vizinho geográfico mais próximo. Não representam confirmação de equivalência operacional."
+}

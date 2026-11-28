@@ -1,0 +1,12 @@
+{
+  "fonte": "BUS2",
+  "data_referencia": "2026-11-28",
+  "zoom": 13,
+  "tiles_solicitados": 48,
+  "tiles_com_erro": 0,
+  "tiles_processados": 48,
+  "registros_brutos": 2087,
+  "paradas_unicas": 2087,
+  "duplicados_removidos": 0,
+  "erros": []
+}

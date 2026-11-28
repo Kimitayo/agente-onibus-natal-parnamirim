@@ -1,0 +1,1215 @@
+﻿id_bus2,nome_bus2,id_geonatal,nome_geonatal,distancia_bus2_para_geonatal_m,distancia_geonatal_para_bus2_m,distancia_conservadora_m,classificacao
+68956eeee1bf55ac,"Av. Gov. Antônio de Melo e Souza, 2165",466,Parada Flores - N226,2.89,2.89,2.89,correspondencia_forte
+6a4952d3600f55ac,"Av. Gov. Antônio de Melo e Souza, 2349",467,Parada Oceano Pacífico - N227,0.8,0.8,0.8,correspondencia_forte
+6923a363600f55ac,"Av. Gov. Antônio de Melo e Souza, 2539",470,Parada San Marino - N230,0.91,0.91,0.91,correspondencia_forte
+6c88e363600f55ac,"Av. Gov. Antônio de Melo e Souza, 2819",472,Parada Integração - N232,14.8,14.8,14.8,correspondencia_forte
+6a47beeee1bf55ac,"Av. Gov. Antônio de Melo e Souza, 2981",473,Parada Francisco Pereira da Silva - N233,1.35,1.35,1.35,correspondencia_forte
+6d30c77ee1bf55ac,"Av. Tocantínea, 106 - Parada Flor do Paraíso",636,Parada Flor do Paraíso - N397,0.77,0.77,0.77,correspondencia_forte
+69256f5ee1bf55ac,"Avenida Tocantínea, 346",634,Parada 06 de Março - N395,1.13,1.13,1.13,correspondencia_forte
+6c84deeee1bf55ac,"Avenida Tocantínea, 860",632,Parada Macaraí - N393,0.72,0.72,0.72,correspondencia_forte
+6bf5677ee1bf55ac,"Rua Marquês de Abrantes, 481",399,Parada Arnaldo Vieira de Carvalho - N159,0.73,0.73,0.73,correspondencia_forte
+6a456002d00f55ac,"Rua Doutor Arnaldo Viêira de Carvalho, 197",414,Parada Coruripe - N174,0.28,0.28,0.28,correspondencia_forte
+6d37b6c2d00f55ac,"Rua Doutor Arnaldo Viêira de Carvalho, 299",412,Parada Itaguaru - N172,1.01,1.01,1.01,correspondencia_forte
+6a48e5aee1bf55ac,"Avenida Maranguape, 597",869,Parada Dary Miranda - N631,0.7,0.7,0.7,correspondencia_forte
+6894d002d00f55ac,"Avenida Maranguape, 4427",867,Parada 17 de Janeiro - N629,0.82,0.82,0.82,correspondencia_forte
+6c8566c2d00f55ac,"Avenida Maranguape, 1059",865,Parada 19 de Janeiro - N627,1.12,1.12,1.12,correspondencia_forte
+6d34d363600f55ac,"Avenida Maranguape, 16",863,Parada Nortelândia - N625,0.71,0.71,0.71,correspondencia_forte
+6fe8e361b00f55ac,"Avenida Santarém, 1748",857,Parada Waldemiro Alcebiades - N619,1.17,1.17,1.17,correspondencia_forte
+6d34d5a1b00f55ac,"Avenida Santarém, 1566",855,Parada 23 de Janeiro- N617,0.75,0.75,0.75,correspondencia_forte
+6e54dee1b00f55ac,"Avenida Santarém, 1523",854,Parada José Edilson Batista - N616,1.15,1.15,1.15,correspondencia_forte
+6fe7bee1b00f55ac,"Avenida Santarém, 1730",856,Parada Trevo - N618,0.09,0.09,0.09,correspondencia_forte
+6fe60f53600f55ac,"Avenida Maranguape, 3534",859,Parada Victor Leite - N621,0.78,0.78,0.78,correspondencia_forte
+6e521ee1b00f55ac,"Avenida Maranguape, 3966",862,Parada 20 de Janeiro - N624,0.81,0.81,0.81,correspondencia_forte
+6e517ee1b00f55ac,"Avenida Maranguape, 1094",864,Parada - N626,0.53,0.53,0.53,correspondencia_forte
+6e595ee1b00f55ac,"Avenida Maranguape, 848",866,Parada 18 de Janeiro - N628,0.83,0.83,0.83,correspondencia_forte
+6e54d2d0000f55ac,"Avenida Maranguape, 4573",868,Parada Capela Mãe Peregrina - N630,1.19,1.19,1.19,correspondencia_forte
+6fe7b5aee1bf55ac,"Av. Pirassununga, 193 - Terminal do Gramoré",637,Parada Pirassununga - N398,16.29,16.29,16.29,correspondencia_forte
+68956002d00f55ac,"Rua Riversul, 200 - Parada Diadema",638,Parada Diadema - N399,0.66,0.66,0.66,correspondencia_forte
+6104d6c2d00f55ac,"Av. Piratininga, 362 - Parada Novo Horizonte",640,Parada Novo Horizonte - N401,2.49,2.49,2.49,correspondencia_forte
+60b17413600f55ac,"Rua Atibaia, 62 - Parada Assembleia",645,Parada Assembleia - N406,0.9,0.9,0.9,correspondencia_forte
+6c860f53600f55ac,"Rua Eldorado, 288 - Parada 19 de Dezembro",647,Parada 19 de Dezembro - N408,2.53,2.53,2.53,correspondencia_forte
+6107b2d1b00f55ac,"Rua Eldorado, 72 - Parada 3 de Janeiro",649,Parada 03 de Janeiro - N410,1.0,1.0,1.0,correspondencia_forte
+69221362d00f55ac,"Av. Guararapes, 50 - Parada Guaíra",650,Parada Guaíra - N411,22.43,22.43,22.43,correspondencia_forte
+6e56077ee1bf55ac,"Rua Flor do Paraíso, 535 - Parada Paraíso das Flores",443,Parada Paraíso das Flores - N203,0.07,0.07,0.07,correspondencia_forte
+6920c6cee1bf55ac,"Rua Flor do Paraíso, 323 - Parada Padre Elaido",441,Parada Padre Elaído - N201,5.73,5.73,5.73,correspondencia_forte
+6e517f5ee1bf55ac,"Rua São Rufino, 284 - Parada Ulysses Guimarães",445,Parada Ulisses Guimarães - N205,0.73,0.73,0.73,correspondencia_forte
+6a460eeee1bf55ac,"Rua São Rufino, 48 - Parada 28 de Fevereiro",447,Parada 28 Fevereiro - N207,0.74,0.74,0.74,correspondencia_forte
+692562d2d00f55ac,"Av. Gov. Antônio de Melo e Souza, 2996",474,Parada Irecê - N234,6.05,6.05,6.05,correspondencia_forte
+6e57beeee1bf55ac,"Av. Gov. Antônio de Melo e Souza, 2766",471,Parada Janaúba - N231,0.39,0.39,0.39,correspondencia_forte
+6897b362d00f55ac,"Av. Gov. Antônio de Melo e Souza, 2512",469,Parada Glênio Fernandes de Sá - N229,0.75,0.75,0.75,correspondencia_forte
+6bf561b2d00f55ac,"Av. Gov. Antônio de Melo e Souza, 2162",465,Parada Evilásio de Macedo - N225,4.03,4.03,4.03,correspondencia_forte
+6c817ee1b00f55ac,"Rua São Rufino, 65 - Parada Igreja do Dom Pedro",446,Parada Santo Antônio - N206,0.95,0.95,0.95,correspondencia_forte
+6c895ee1b00f55ac,"Rua São Rufino, 301 - Parada Padre Vilela",444,Parada Padre Vilela - N204,4.59,4.59,4.59,correspondencia_forte
+6c84d2d0000f55ac,"Rua Flor do Paraíso, 306 - Parada Curati",440,Parada Curati - N200,0.76,0.76,0.76,correspondencia_forte
+6bf0c77ee1bf55ac,"Rua Flor do Paraíso, 530 - Parada Marmelo",442,Parada Marmelo - N202,0.95,0.95,0.95,correspondencia_forte
+6109577ee1bf55ac,"Av. Tocantínea, 105 - Parada Guararapes",635,Parada Guararapes - N396,0.92,0.92,0.92,correspondencia_forte
+6e54d6cee1bf55ac,"Av. Guararapes, 105 - Parada Área de Lazer do Gramoré",651,Parada Área de Lazer do Gramoré - N412,0.83,0.83,0.83,correspondencia_forte
+6a4566cee1bf55ac,"Av. Guararapes, 357 - Parada Ginásio Nélio Dias",653,Parada Ginásio Nélio Dias - N414,0.89,0.89,0.89,correspondencia_forte
+6a47b6cee1bf55ac,"Rua Eldorado, 65 - Parada 20 de Dezembro",648,Parada 20 de Dezembro - N409,0.6,0.6,0.6,correspondencia_forte
+6a4606cee1bf55ac,"Rua Eldorado, 319 - Parada Guaratinguetá",646,Parada Guaratinguetá - N407,8.13,8.13,8.13,correspondencia_forte
+6c89577ee1bf55ac,"Rua Atibaia, 133 - Parada Ibiúna",644,Parada Ibiúna - N405,0.92,0.92,0.92,correspondencia_forte
+6a48e77ee1bf55ac,"Rua Atibaia, 289 - Parada 15 de Dezembro",643,Parada 15 de Dezembro - N404,8.99,8.99,8.99,correspondencia_forte
+60b95413600f55ac,"Rua Doutor Antônio Machado de Alcântara, 35",402,Parada Marquês de Abrantes - N162,0.89,0.89,0.89,correspondencia_forte
+6fe4d1b1b00f55ac,"Rua Doutor Vicente de Carvalho, 12",405,Parada Vicente de Carvalho - N165,0.66,0.66,0.66,correspondencia_forte
+6fe561b1b00f55ac,"Rua Visconde de Sabóia, 265",409,Parada Emílio de Menezes - N169,1.1,1.1,1.1,correspondencia_forte
+610565a1b00f55ac,"Rua Barão de Cocáis, 219",410,Parada Barão de Cocáis - N170,0.25,0.25,0.25,correspondencia_forte
+6e52177ee1bf55ac,"Rua Doutor Álvaro Ozório de Almeida, 296",392,Parada Mariluz - N152,0.78,0.78,0.78,correspondencia_forte
+6e53a77ee1bf55ac,"Rua General Solon, 184",417,Parada Ordânia - N177,0.78,0.78,0.78,correspondencia_forte
+6108e6cee1bf55ac,"Rua Doutor Carneiro Ribeiro, 332",419,Parada José Maurício - N179,0.43,0.43,0.43,correspondencia_forte
+60b21eeee1bf55ac,"Avenida Itapetinga, 2074c",489,Parada Araranguá - N249,2.37,2.37,2.37,correspondencia_forte
+60b7b2d2d00f55ac,"Avenida Itapetinga, 1818",487,Parada Embu-Guaçu - N247,3.83,3.83,3.83,correspondencia_forte
+6c88e2d2d00f55ac,"Avenida Itapetinga, 1516",485,Parada Jaciara - N245,1.26,1.26,1.26,correspondencia_forte
+6fe0c77ee1bf55ac,"Avenida Itapetinga, 1178",484,Parada Delegacia do Santarém - N244,0.86,0.86,0.86,correspondencia_forte
+6a460363600f55ac,"Avenida Itapetinga, 1178",483,Parada Biblioteca do Santarém - N243,0.99,0.99,0.99,correspondencia_forte
+6d30c363600f55ac,"Avenida Itapetinga, 1525",486,Parada Biguaçu - N246,1.0,1.0,1.0,correspondencia_forte
+6c84d1b3600f55ac,"Avenida Itapetinga, 208",488,Parada Coroaci - N248,0.56,0.56,0.56,correspondencia_forte
+689601b3600f55ac,"Avenida Itapetinga, 2141",490,Parada 12 de Março - N250,0.73,0.73,0.73,correspondencia_forte
+6c88e362d00f55ac,Av. Rio Doce,657,Parada Caratinga - N418,6.44,6.44,6.44,correspondencia_forte
+6fe4d003600f55ac,"Rua Vila Real, 41",418,Parada Vila Real - N178,0.74,0.74,0.74,correspondencia_forte
+6a460003600f55ac,"Rua Escritor Gilberto Amado, 128",416,Parada Urutaí - N176,1.12,1.12,1.12,correspondencia_forte
+68917003600f55ac,"Rua Doutor Álvaro Ozório de Almeida, 183",415,Parada Álvaro Ozório de Almeida - N175,0.57,0.57,0.57,correspondencia_forte
+6108e003600f55ac,"Rua Doutor Guilherme de Almeida, 156",407,Parada Macajuba - N167,0.45,0.45,0.45,correspondencia_forte
+6e560413600f55ac,"Rua Doutor Guilherme de Almeida, 301",408,Parada Visconde de Sabóia - N168,0.53,0.53,0.53,correspondencia_forte
+6c84d5a3600f55ac,"Rua Padre Manoel da Nóbrega, 200",406,Parada Salgueiro - N166,0.71,0.71,0.71,correspondencia_forte
+6e54d6c3600f55ac,"Rua Doutor Arnaldo Viêira de Carvalho, 255",411,Parada Canavieira - N171,0.6,0.6,0.6,correspondencia_forte
+6d39577ee1bf55ac,"Rua Doutor Arnaldo Viêira de Carvalho, 101",413,Parada Estância Velha - N173,0.72,0.72,0.72,correspondencia_forte
+6e59577ee1bf55ac,"Rua Marquês de Abrantes, 520",400,Parada 27 de Fevereiro - N160,1.17,1.17,1.17,correspondencia_forte
+6bf216c2d00f55ac,"Rua Planalto Meridional, 1108",513,Parada Rio Itapecuru - N274,0.98,0.98,0.98,correspondencia_forte
+6bf60363600f55ac,"Rua Planalto Central, 1328",516,Parada Planalto Baiano - N277,1.06,1.06,1.06,correspondencia_forte
+6bf0cf5ee1bf55ac,"Avenida Apucarana, 1451",661,Parada Apucarana - N422,0.6,0.6,0.6,correspondencia_forte
+6fe605a1b00f55ac,"Avenida Rio Doce, 3386",659,Parada Itapetinga - N420,0.42,0.42,0.42,correspondencia_forte
+13bbf4d7777ee1b3,"Av. Moema Tinoco da Cunha Lima, 3590",313,Parada Luiz Valentim - N073,6.71,6.71,6.71,correspondencia_forte
+6fe8e773600f55ac,"Rua Florinea, 180",627,Parada Mirangaba - N388,15.62,15.62,15.62,correspondencia_forte
+6a47b6c3600f55ac,"Rua Itararé, 67",629,Parada Jacupiranga - N390,19.25,19.25,19.25,correspondencia_forte
+6e57b003600f55ac,"Avenida Tocantínea, 949",631,Parada Piratininga - N392,1.21,1.21,1.21,correspondencia_forte
+6bf8e6c3600f55ac,"Avenida Tocantínea, 374",633,Parada Porto Velho - N394,0.77,0.77,0.77,correspondencia_forte
+60b7bf53600f55ac,"Avenida Rio Doce, 3101",660,Parada Cafeara - N421,0.49,0.49,0.49,correspondencia_forte
+6bf8eee3600f55ac,"Rua Atol das Rocas, 1072",517,Parada 13 de Março - N278,39.2,39.2,39.2,correspondencia_provavel
+6897b2d1b00f55ac,"Rua Planalto Central, 1328",515,Parada Planalto da Borborema - N276,0.55,0.55,0.55,correspondencia_forte
+60b3a2d1b00f55ac,"Rua Planalto Meridional, 1108",514,Parada Planalto Meridional - N275,0.59,0.59,0.59,correspondencia_forte
+6895677ee1bf55ac,"Avenida do Baião, 2939",684,Parada Jesuíno Brilhante - N445,0.56,0.56,0.56,correspondencia_forte
+6fe95eeee1bf55ac,"Avenida das Cirandas, 982",689,Parada Mestre Vitalino - N450,0.59,0.59,0.59,correspondencia_forte
+6e57b363600f55ac,"Avenida das Cirandas, 405",691,Parada Prece ao Vento - N452,47.51,47.51,47.51,correspondencia_provavel
+6e58eeeee1bf55ac,"Avenida da Chegança, 2995a",698,Parada Nova Vida - N459,0.14,0.14,0.14,correspondencia_forte
+6898eeeee1bf55ac,"Avenida da Chegança, 3073",701,Parada Sanfona - N462,0.74,0.74,0.74,correspondencia_forte
+6a4561b1b00f55ac,"Rua do Pastoril, 1059",710,Parada Fabião das Queimadas - N471,0.99,0.99,0.99,correspondencia_forte
+6c87b5a1b00f55ac,"Rua do Pastoril, 995",708,Parada Zé Menininho - N469,0.96,0.96,0.96,correspondencia_forte
+6fe562d2d00f55ac,"Rua do Fandango, 274",711,Parada Bambelô - N472,0.86,0.86,0.86,correspondencia_forte
+6bf3a77ee1bf55ac,"Rua do Fandango, 27",714,Parada Caboclinhos - N475,1.21,1.21,1.21,correspondencia_forte
+6c84df5ee1bf55ac,"Av. dos Caboclinhos, 1071",721,Parada - N482,0.68,0.68,0.68,correspondencia_forte
+6103aeeee1bf55ac,"Rua dos Tamarindos, 1181",725,Parada Tamarindos - N486,0.46,0.46,0.46,correspondencia_forte
+68960f53600f55ac,"Rua dos Mulungus, 3140",727,Parada Mulungus - N488,7.77,7.77,7.77,correspondencia_forte
+6c84d362d00f55ac,"Rua das Imbaúbas, 1281",729,Parada Imbaúbas - N490,0.77,0.77,0.77,correspondencia_forte
+6fe0c411b00f55ac,"Rua Panamá, 21",741,Parada Panamá - N502,1.4,1.4,1.4,correspondencia_forte
+6926077ee1bf55ac,"Avenida Cidade Praia, 1152",740,Parada Los Angeles - N501,0.41,0.41,0.41,correspondencia_forte
+6fe956cee1bf55ac,"Rua Portal das Dunas, 140",739,Parada Pontal das Dunas - N500,0.7,0.7,0.7,correspondencia_forte
+6e5956cee1bf55ac,"Avenida Cidade Praia, 3742",732,Parada Viaduto das Fronteiras - N493,0.55,0.55,0.55,correspondencia_forte
+6924d5a3600f55ac,"Rua Ilha de Marajó, 1427",525,Parada Ilha de Marajó - N286,0.76,0.76,0.76,correspondencia_forte
+610605a3600f55ac,"Avenida Cidade Praia, 3742",733,Parada Antônio Fagundes - N494,0.42,0.42,0.42,correspondencia_forte
+6c8176c1b00f55ac,"Avenida Cidade Praia, 3477",735,Parada Bela Vista - N496,0.89,0.89,0.89,correspondencia_forte
+6e57bf51b00f55ac,"Avenida Cidade Praia, 690",737,Parada Antônio Barros de Lima - N498,1.14,1.14,1.14,correspondencia_forte
+6a421f51b00f55ac,"Avenida Cidade Praia, 892",738,Parada 19 de Fevereiro - N499,0.59,0.59,0.59,correspondencia_forte
+60b17f51b00f55ac,"Avenida Centenário da Abolição, 850",750,Parada Triângulo Mineiro - N511,0.97,0.97,0.97,correspondencia_forte
+6e58ef51b00f55ac,"Avenida Centenário da Abolição, 1121 A",751,Parada Araruna - N512,0.92,0.92,0.92,correspondencia_forte
+6bf56ee1b00f55ac,"Rua da Araruna, 430",730,Parada Joaquim Caldas Moreira - N491,0.39,0.39,0.39,correspondencia_forte
+6920c77ee1bf55ac,"Rua da Lapinha, 3129",728,Parada Myriam Coeli - N489,0.67,0.67,0.67,correspondencia_forte
+6e58e77ee1bf55ac,"Rua da Lapinha, 3189",726,Parada Aluá - N487,0.87,0.87,0.87,correspondencia_forte
+6a44d6cee1bf55ac,"Av. dos Caboclinhos, 1026",724,Parada - N485,0.59,0.59,0.59,correspondencia_forte
+6890c77ee1bf55ac,"Av. dos Caboclinhos, 1067",722,Parada Adogoal - N483,0.37,0.37,0.37,correspondencia_forte
+6d3562d2d00f55ac,"Rua do Fandango, 3204",713,Parada Gameleiras - N474,0.49,0.49,0.49,correspondencia_forte
+6fe9577ee1bf55ac,"Rua do Fandango, 3140",712,Parada João Paulo II - N473,0.23,0.23,0.23,correspondencia_forte
+6898e77ee1bf55ac,"Rua do Pastoril, 978",707,Parada Repentistas - N468,0.3,0.3,0.3,correspondencia_forte
+6104d6cee1bf55ac,"Rua do Pastoril, 1058",709,Parada 14 de Dezembro - N470,0.72,0.72,0.72,correspondencia_forte
+610566cee1bf55ac,"Avenida da Chegança, 3056",700,Parada Xaxado - N461,0.76,0.76,0.76,correspondencia_forte
+6a43a77ee1bf55ac,"Avenida da Chegança, 2998",699,Parada Boi Barroso - N460,1.01,1.01,1.01,correspondencia_forte
+689176cee1bf55ac,"Rua dos Congos, 2906",685,Parada Ex-Votos - N446,0.79,0.79,0.79,correspondencia_forte
+6fe0c6cee1bf55ac,"Rua do Sassafrás, 922",686,Parada Maria Bonita - N447,0.79,0.79,0.79,correspondencia_forte
+6d34deeee1bf55ac,"Rua Coroado, 9",390,Parada Rio Nilo - N150,3.02,3.02,3.02,correspondencia_forte
+6890ceeee1bf55ac,"Avenida Doutor Juliano Moreira, 267",394,Parada Delegacia de Pajuçara - N154,0.4,0.4,0.4,correspondencia_forte
+6899577ee1bf55ac,"Av. Dr. Juliano Moreira, 10",396,Parada Carneiro Ribeiro - N156,3.08,3.08,3.08,correspondencia_forte
+6d33aee416c2d6cc,"Av. Dr. Juliano Moreira, 340",395,Parada Lagoa de Pajuçara - N155,3.36,3.36,3.36,correspondencia_forte
+6108e77ee1bf55ac,"Avenida Doutor Juliano Moreira, 307",393,Parada Igreja de Pajuçara - N153,1.17,1.17,1.17,correspondencia_forte
+6920cf52d002d77c,"Rua Coroado, 18",391,Parada Três Nações - N151,3.9,3.9,3.9,correspondencia_forte
+610956cee1bf55ac,"Avenida Rio Doce, 1133",664,Parada Ilha de São Vicente - N425,1.01,1.01,1.01,correspondencia_forte
+6bf7b6c3641f55ac,Av. Industrial - Terminal Alvorada IV,802,Parada Araputanga - N563,175.12,175.12,175.12,reciproca_distante_nao_associar
+6a47b6c3641f55ac,"Avenida Industrial, 18",827,Parada Dix-Huit Rosado - N589,9.34,9.34,9.34,correspondencia_forte
+6c8606c3641f55ac,"Avenida Boa Sorte, 2313",825,Parada 03 de Fevereiro - N587,11.8,11.8,11.8,correspondencia_forte
+6e5606c3641f55ac,"Avenida Boa Sorte, 2069",823,Parada 05 de Fevereiro - N585,47.14,47.14,47.14,correspondencia_provavel
+6a4606c3641f55ac,"Avenida Boa Sorte, 1791",820,Parada Andrade Frazão - N582,4.03,4.03,4.03,correspondencia_forte
+689606c3641f55ac,"Rua Nova Jerusalém, 134",817,Parada Coração de Maria - N579,8.04,8.04,8.04,correspondencia_forte
+60b606c3641f55ac,"Avenida Boa Sorte, 1312 A",815,Parada 08 de Fevereiro- N577,1.82,1.82,1.82,correspondencia_forte
+692606c3641f55ac,"Rua Tamboara, 1540",818,Parada Sagrada Família - N580,11.15,11.15,11.15,correspondencia_forte
+6d3606c3641f55ac,"Avenida Boa Sorte, 2356",826,Parada Barão de Melgaço - N588,20.19,20.19,20.19,correspondencia_forte
+6d33a6c3641f55ac,"Avenida Industrial, 944",830,Parada Comandante Costa - N592,45.41,45.41,45.41,correspondencia_provavel
+6927b6c3641f55ac,"Avenida Industrial, 805",829,Parada Manoel Maria - N591,49.62,49.62,49.62,correspondencia_provavel
+6897b6c3641f55ac,"Avenida Industrial, 2",828,Parada João Anísio - N590,2.47,2.47,2.47,correspondencia_forte
+6d360ee3600f55ac,"Rua Ilha de Marajó, 1052a",520,Parada Praça da Bíblia - N281,47.88,47.88,47.88,correspondencia_provavel
+6108ef53600f55ac,"Avenida Rio Doce, 2918",662,Parada Taubaté - N423,48.85,48.85,48.85,correspondencia_provavel
+60b8e5aee1bf55ac,"Avenida dos Caboclinhos, 41",715,Parada - N476,0.79,0.79,0.79,correspondencia_forte
+6104d002d00f55ac,"Avenida dos Caboclinhos, 934",717,Parada - N478,1.0,1.0,1.0,correspondencia_forte
+6bf4d363600f55ac,"Avenida da Chegança, 3208",704,Parada Sequilho - N465,0.53,0.53,0.53,correspondencia_forte
+6bf4d5a1b00f55ac,"Rua Joaquim Caldas Moreira, 808",744,Parada 17 de Fevereiro - N505,11.63,11.63,11.63,correspondencia_forte
+6920c6c1b00f55ac,"Rua Bela Vista, 2a",742,Parada Centenário da Abolição - N503,0.55,0.55,0.55,correspondencia_forte
+6c88e2d1b00f55ac,"Rua Bela Vista, 581",743,Parada 18 de Fevereiro - N504,0.15,0.15,0.15,correspondencia_forte
+6c80c5a3600f55ac,"Rua Bela Vista, 411",745,Parada Luiz Moura - N506,0.73,0.73,0.73,correspondencia_forte
+60b7b1b1b00f55ac,"Rua Artesão Farias, 115",748,Parada São Nestor - 509,25.56,25.56,25.56,correspondencia_forte
+6bf60773600f55ac,"Avenida das Cirandas, 1160",694,Parada Surubim - N455,0.86,0.86,0.86,correspondencia_forte
+61056001b00f55ac,"Avenida da Chegança, 3197",703,Parada Senzala - N464,4.02,4.02,4.02,correspondencia_forte
+6c88e77ee1bf55ac,"Avenida dos Caboclinhos, 903",718,Parada Xique Xique - N479,0.83,0.83,0.83,correspondencia_forte
+6bf4d6cee1bf55ac,"Avenida dos Caboclinhos, 823",716,Parada - N477,0.11,0.11,0.11,correspondencia_forte
+69295ee1b6c2deec,"Av. da Chegança, 3120",702,Parada Berlinda - N463,35.5,35.5,35.5,correspondencia_provavel
+60b7b6c3600f55ac,"Avenida do Baião, 2958",688,Parada Baião - N449,0.59,0.59,0.59,correspondencia_forte
+610602d2d00f55ac,"Avenida Guararapes, 659A",654,Parada Baurú - N415,0.53,0.53,0.53,correspondencia_forte
+6e560eeee1bf55ac,"Avenida Guararapes, 699",655,Parada Iguapé - N416,0.61,0.61,0.61,correspondencia_forte
+6fe8e2d1b00f55ac,"Avenida das Cirandas, 886",687,Parada Bandeirinhas - N448,0.85,0.85,0.85,correspondencia_forte
+610566c361b2d77c,"Avenida Nila Jales, 876",754,Parada Nina Jales - N515,51.76,51.76,51.76,revisao_manual
+14c0b0c00eef5773,"Rua dos Ganzas, 3074",706,Parada Unidade de Saúde Nova Natal - N467,34.36,34.36,34.36,correspondencia_provavel
+1610b0c00eef5773,"Rua do Coco-de-Roda, 3020",696,Parada Violeiros - N457,2.86,2.86,2.86,correspondencia_forte
+157fe4d7777ee1b3,"Av. Moema Tinoco da Cunha Lima, 3987",758,Parada Piripiri - N519,212.52,212.52,212.52,reciproca_distante_nao_associar
+161fe4d7777ee1b3,"Av. Moema Tinoco da Cunha Lima, 3895",316,Parada Tocantínea - N076,114.58,114.58,114.58,reciproca_distante_nao_associar
+60b17772d00f55ac,"Av. Felizardo Firmino Moura, 1005",1183,Parada Ponte de Ferro - O255,0.82,0.82,0.82,correspondencia_forte
+6bf60362d00f55ac,"Av. Bacharel Tomaz Landim, 720",606,Parada Cartório de Igapó - N367,11.03,11.03,11.03,correspondencia_forte
+68995412d00f55ac,"Av. Dr. João Medeiros Filho, 20 - Parada Viaduto de Igapó",291,Parada Viaduto de Igapó - N051,24.82,24.82,24.82,correspondencia_forte
+6e57b5a2d00f55ac,"Av. Dr. João Medeiros Filho, 600 - Parada Praça de Igapó",288,Parada Praça de Igapó - N048,0.69,0.69,0.69,correspondencia_forte
+6927b5a2d00f55ac,"Av. Dr. João Medeiros Filho, 904 - Parada BOPE",286,Parada BOPE - N046,0.47,0.47,0.47,correspondencia_forte
+6e58e412d00f55ac,"Av. Dr. João Medeiros Filho, 1370 - Parada Caraúbas",283,Parada Caraúbas - N043,0.52,0.52,0.52,correspondencia_forte
+6928e2d2d00f55ac,"Av. Dr. João Medeiros Filho, 1930 - Parada Claudionor Amaro de Oliveira",281,Parada Claudionor Amaro de Oliveira - N041,0.3,0.3,0.3,correspondencia_forte
+6e521362d00f55ac,"Av. Dr. João Medeiros Filho, 5614 - Parada Shopping Estação",278,Parada Shopping Estação - N038,0.46,0.46,0.46,correspondencia_forte
+68995362d00f55ac,"Av. Dr. João Medeiros Filho, 2940 - Parada Ingazeiro",276,Parada Ingazeiro - N036,0.04,0.04,0.04,correspondencia_forte
+6bf216cee1bf55ac,"Av. Dr. João Medeiros Filho, 2489 - Parada Partage Shopping",277,Parada Partage Shopping - N037,0.28,0.28,0.28,correspondencia_forte
+6c895412d00f55ac,"Av. Dr. João Medeiros Filho, 2201 - Parada Delegacia de Plantão Zona Norte",279,Parada CDP Zona Norte - N039,8.56,8.56,8.56,correspondencia_forte
+6fe3a6cee1bf55ac,"Av. Dr. João Medeiros Filho, 1969 - Parada Policlínica Zona Norte",280,Parada Policlínica Zona Norte - N040,0.78,0.78,0.78,correspondencia_forte
+6920c1b2d00f55ac,"Av. Dr. João Medeiros Filho, 1395 - Parada Iapissara Aguiar",282,Parada Praça Iapssara Aguiar - N042,1.15,1.15,1.15,correspondencia_forte
+6c8176cee1bf55ac,"Av. Dr. João Medeiros Filho, 1563 - Parada Alto Santo",284,Parada Alto Santo - N044,0.57,0.57,0.57,correspondencia_forte
+6d30c6cee1bf55ac,"Av. Dr. João Medeiros Filho, 905 - Parada Área de Lazer do Panatis",285,Parada Área de Lazer do Panatis - N045,1.04,1.04,1.04,correspondencia_forte
+6fe4d412d00f55ac,"Av. Dr. João Medeiros Filho, 755 - Parada Santa Luzia",287,Parada Santa Luzia - N047,0.49,0.49,0.49,correspondencia_forte
+6e57bf5ee1bf55ac,"Av. Dr. João Medeiros Filho, 501 - Parada Santo Agostinho",289,Parada Santo Agostinho - N049,0.73,0.73,0.73,correspondencia_forte
+6d30c412d00f55ac,"Av. Dr. João Medeiros Filho, 201 - Parada Isabel de Brito Lima",290,Parada Isabel de Brito Lima - N050,0.83,0.83,0.83,correspondencia_forte
+6fe7beeee1bf55ac,"Av. Bacharel Tomaz Landim, 1018 - Hapclínica",607,Parada Hospital Hapivida - N368,0.44,0.44,0.44,correspondencia_forte
+6c860f5ee1bf55ac,"Av. Felizardo Firmino Moura, 1005",1186,Parada Ponte de Igapó - O258,0.85,0.85,0.85,correspondencia_forte
+6fe0c6c1b00f55ac,"Avenida Santarém, 1360",853,Parada José Torres - N615,0.61,0.61,0.61,correspondencia_forte
+6bf6077ee1bf55ac,"Rua José Tôrres, 314",881,Parada Eucalipto - N643,0.56,0.56,0.56,correspondencia_forte
+6100c6cee1bf55ac,"Rua José Tôrres, 493",883,Parada Miguel Filgueira - N645,0.38,0.38,0.38,correspondencia_forte
+6bf17f5ee1bf55ac,"Rua Maria do Carmo de Souza, 37",879,Parada Walter Varela - N641,0.37,0.37,0.37,correspondencia_forte
+69260eeee1bf55ac,"Rua Maria do Carmo de Souza, 1",877,Parada Noel Costa - N639,0.74,0.74,0.74,correspondencia_forte
+610562d2d00f55ac,"Rua Artesão Dary Miranda, 870",875,Parada 14 de janeiro- N637,1.03,1.03,1.03,correspondencia_forte
+6e5952d2d00f55ac,"Rua Noel Costa, 827",873,Parada São Severino dos Ramos - N635,1.24,1.24,1.24,correspondencia_forte
+60b3a2d0000f55ac,"Rua Noel Costa, 459",849,Parada 26 de Janeiro - N611,51.04,51.04,51.04,revisao_manual
+6d33a362d00f55ac,"Avenida Santarém, 785",846,Parada Tempo de Milagres - N608,21.14,21.14,21.14,correspondencia_forte
+6e50c362d00f55ac,"Avenida Santarém, 649 A",845,Parada São Jorge - N607,0.86,0.86,0.86,correspondencia_forte
+689561b2d00f55ac,"Rua Dionísio Lopes, 122",843,Parada 28 de Janeiro - N605,0.73,0.73,0.73,correspondencia_forte
+6c8171b2d00f55ac,"Avenida Santarém, 307",841,Parada Mirian Freitas - N603,0.78,0.78,0.78,correspondencia_forte
+6a417776ceeee77c,"Rua Vivaldo Cavalcante, 1035",894,Parada 09 de Janeiro - N656,43.79,43.79,43.79,correspondencia_provavel
+6bf0c6c2d002d77c,"Rua Vivaldo Cavalcante, 768",906,Parada Colegio Encanto- N668,27.57,27.57,27.57,correspondencia_forte
+6fe7bf52d00f55ac,"Rua Santa Luzia, 2022",904,Parada Vulpiano Cavalcante - N666,1.27,1.27,1.27,correspondencia_forte
+68917002d00f55ac,"Rua Santa Luzia, 1820",903,Parada 06 de Janeiro - N664,0.84,0.84,0.84,correspondencia_forte
+6894d412d00f55ac,"Rua Santa Luzia, 1603",900,Parada São Miguel - N662,0.62,0.62,0.62,correspondencia_forte
+6c860ee2d00f55ac,"Rua Santa Luzia, 1355",898,Parada João Rodrigues da Silva - N660,0.78,0.78,0.78,correspondencia_forte
+6a4956cee1bf55ac,"Rua Pres. Médici, 1934",887,Parada João Rodrigues da Silva - N649,2.62,2.62,2.62,correspondencia_forte
+6d30cf5ee1bf55ac,"Rua Pres. Médici, 179",888,Parada 10 de Janeiro - N650,7.21,7.21,7.21,correspondencia_forte
+60b4deeee1bf55ac,"Av. Bacharel Tomaz Landim, 2831",614,Parada Assaí - N375,101.42,101.42,101.42,reciproca_distante_nao_associar
+6bf56eeee1bf55ac,"Av. Bacharel Tomaz Landim, 1557",929,Parada Aluísio Alves - N692,21.21,21.21,21.21,correspondencia_forte
+69256eeee1bf55ac,"Av. Bacharel Tomaz Landim, 535",610,Parada União - N371,0.54,0.54,0.54,correspondencia_forte
+6d37beeee1bf55ac,Av. Bacharel Tomaz Landim - Embaixo do Viaduto de Igapó,608,Parada Ítalo Pinheiro - N369,3.75,3.75,3.75,correspondencia_forte
+692171b2d00f55ac,"Av. Bacharel Tomaz Landim, 2300",611,Parada José Morais - N372,1.92,1.92,1.92,correspondencia_forte
+6e50c6c3600f55ac,"Rua Pastor Joaquim Batista de Macedo, 487",892,Parada Presidente Médici - N654,0.37,0.37,0.37,correspondencia_forte
+6fe606cee1bf55ac,"Rua Henrique Dias, 1544",837,Parada Irmã Vitória - N599,143.41,143.41,143.41,reciproca_distante_nao_associar
+69217776ceeee77c,"Rua Henrique Dias, 2222",896,Parada 08 de Janeiro - N658,65.1,65.1,65.1,revisao_manual
+6e53a771b00f55ac,"Avenida Santarém, 443",842,Parada Dionísio Lopes - N604,0.56,0.56,0.56,correspondencia_forte
+60b21362d00f55ac,"Avenida Santarém, 819",847,Parada 27 de Janeiro - N609,8.36,8.36,8.36,correspondencia_forte
+6923a2d0000f55ac,"Rua Noel Costa, 501",870,Parada Sebastiana Andrade - N632,45.99,45.99,45.99,correspondencia_provavel
+6a47b6c1b00f55ac,"Rua Noel Costa, 1285",876,Parada Maria do Carmo de Souza - N638,0.11,0.11,0.11,correspondencia_forte
+610216c1b00f55ac,"Rua Maria do Carmo de Souza, 20",878,Parada Elsbão de Macedo - N640,0.18,0.18,0.18,correspondencia_forte
+6c856f51b00f55ac,"Rua José Tôrres, 697",886,Parada 11 de Janeiro - N648,0.63,0.63,0.63,correspondencia_forte
+6bf60f51b00f55ac,"Rua José Tôrres, 525",884,Parada Dionisio Gomes - N646,1.08,1.08,1.08,correspondencia_forte
+60b3af51b00f55ac,"Travessa Nelson Gonçalves, 51",882,Parada 13 de Janeiro - N644,0.74,0.74,0.74,correspondencia_forte
+6d395f51b00f55ac,"Rua José Tôrres, 177",880,Parada São Silvestre - N642,0.98,0.98,0.98,correspondencia_forte
+60b9577ee1bf55ac,"Avenida Itapetinga, 842",481,Parada Cambará - N241,0.71,0.71,0.71,correspondencia_forte
+6d356eeee1bf55ac,"Rua Votorantin, 205",482,Parada Igreja de Santarém - N242,0.71,0.71,0.71,correspondencia_forte
+6105677ee1bf55ac,Rua sem nome,930,Parada Alto da Gloria - N681,3.84,3.84,3.84,correspondencia_forte
+6d360002d00f55ac,"Av. Pedro Álvares Cabral, 108",918,Parada Indígena - N680,6.71,6.71,6.71,correspondencia_forte
+6c83a772d00f55ac,"Av. Pedro Álvares Cabral, 436",917,Parada Ilha do Príncipe - N679,13.06,13.06,13.06,correspondencia_forte
+6bf95772d00f55ac,"Av. Pedro Álvares Cabral, 640 - Paratodos",912,Parada Jardim Esperança - N674,36.34,36.34,36.34,correspondencia_provavel
+6a43a6c2d00f55ac,"Rua Jardim Esperança, 447",911,Parada Jardineira - N673,12.58,12.58,12.58,correspondencia_forte
+6c87bf5ee1bf55ac,"Av. dos Expedicionários, 605",921,Parada Jardim Tropical - N684,0.83,0.83,0.83,correspondencia_forte
+6897bf5ee1bf55ac,"Av. dos Expedicionários, 393",923,Parada Foz do Jordão - N686,0.68,0.68,0.68,correspondencia_forte
+6d360f5ee1bf55ac,"Av. dos Expedicionários, 95",925,Parada Estrela do Leste - N688,1.9,1.9,1.9,correspondencia_forte
+6bf60f5ee1bf55ac,"Av. dos Expedicionários, 30",927,Parada Ana Júlia Mousinho - N690,0.65,0.65,0.65,correspondencia_forte
+692606c3600f55ac,"Av. Bacharel Tomaz Landim, 874",625,Parada Hospital Maria Alice Fernandes - N386,23.87,23.87,23.87,correspondencia_forte
+6923a77ee1bf55ac,Av. Bacharel Tomaz Landim,626,Parada Pedro Álvares Cabral - N387,0.95,0.95,0.95,correspondencia_forte
+6bf4df5ee1bf55ac,Av. Bacharel Tomaz Landim,624,Parada Maurício de Oliveira - N385,6.21,6.21,6.21,correspondencia_forte
+6a421f5ee1bf55ac,Av. Bacharel Tomaz Landim,622,Parada Prof. Luiz Soares - N383,9.02,9.02,9.02,correspondencia_forte
+61021f5ee1bf55ac,"Av. Bacharel Tomaz Landim, 3971",620,Parada Libanês - N381,1.0,1.0,1.0,correspondencia_forte
+6fe3af5ee1bf55ac,"Av. Bacharel Tomaz Landim, 3753",618,Parada 7 de Março - N379,5.47,5.47,5.47,correspondencia_forte
+120d38e1b4141363,"Av. Bacharel Tomaz Landim, 2000 - Parada das Mangueiras",615,Parada São Paulo - N376,77.35,77.35,77.35,revisao_manual
+6a460412d00f55ac,"Av. Bacharel Tomaz Landim, 3750",617,Parada Sebastião Gonçalves - N378,3.36,3.36,3.36,correspondencia_forte
+6a4215a2d00f55ac,Av. Bacharel Tomaz Landim,623,Parada Vivaldo Cavalcante - N384,0.72,0.72,0.72,correspondencia_forte
+6bf21771b00f55ac,"Rua dos Jangadeiros, 276",928,Parada Jangadeiros - N691,0.63,0.63,0.63,correspondencia_forte
+69217771b00f55ac,"Av. dos Expedicionários, 180",926,Parada Miracema do Norte - N689,0.45,0.45,0.45,correspondencia_forte
+6c88e771b00f55ac,"Av. dos Expedicionários, 285",924,Parada Maragogi - N687,0.88,0.88,0.88,correspondencia_forte
+689566c1b00f55ac,"Av. dos Expedicionários, 638",922,Parada Pico da Tijuca - N685,0.54,0.54,0.54,correspondencia_forte
+6d3216c1b00f55ac,"Rua Jardim Esperança, 570",909,Parada Marinho Chagas - N671,0.74,0.74,0.74,correspondencia_forte
+6bf176c1b00f55ac,"Av. Pedro Álvares Cabral, 679",913,Parada Cascatinha - N675,7.24,7.24,7.24,correspondencia_forte
+6a47bf51b00f55ac,"Av. Pedro Álvares Cabral, 435",914,Parada Guanaris - N676,0.91,0.91,0.91,correspondencia_forte
+60b21f51b00f55ac,"Av. Pedro Álvares Cabral, 203",915,Parada Belas Artes - N677,0.61,0.61,0.61,correspondencia_forte
+6e55677ee1bf55ac,"Avenida Pico do Cabugi, 446",500,Parada Serra Negra - N261,0.87,0.87,0.87,correspondencia_forte
+6d321002d00f55ac,"Rua Serra da Canastra, 1143",511,Parada Centro Desportivo do Soledade - N272,0.62,0.62,0.62,correspondencia_forte
+6d38e2d1b00f55ac,"Rua Serra da Canastra, 1143",512,Parada Serra da Canastra - N273,0.77,0.77,0.77,correspondencia_forte
+6e57b361b00f55ac,"Avenida Pico do Cabugi, 1184",501,Parada Pedra da Gávea - N262,0.24,0.24,0.24,correspondencia_forte
+69217f5ee1bf55ac,"Rua Serra Negra, 430",523,Parada Serra de Martins - N284,0.62,0.62,0.62,correspondencia_forte
+6d321eeee1bf55ac,"Rua Jose Augusto, 767",522,Parada Pico do Cabugi - N283,0.99,0.99,0.99,correspondencia_forte
+6e57b2d2d00f55ac,"Av. Sr. do Bonfim, 2226",539,Parada Romelandia - N300,0.97,0.97,0.97,correspondencia_forte
+6a4952d2d00f55ac,"Av. Sr. do Bonfim, 2114",536,Parada Santa Cecília - N297,7.72,7.72,7.72,correspondencia_forte
+6c860362d00f55ac,"Avenida Senhor do Bonfim, 3017",535,Parada UPA do Potengi - N296,0.68,0.68,0.68,correspondencia_forte
+6a40c362d00f55ac,"Rua Paranduva, 2925",529,Parada Malvina Cosme - N290,0.78,0.78,0.78,correspondencia_forte
+6fe8e772d00f55ac,"Rua Paranduva, 2848",531,Parada Parada Florianópolis - N292,0.65,0.65,0.65,correspondencia_forte
+6bf171b2d00f55ac,"Av. Guadalupe, 1900",567,Parada Nordestão Santa Catarina - N328,0.47,0.47,0.47,correspondencia_forte
+60b95411b00f55ac,"Av. Guadalupe, 1915",568,Parada Ilhéus - N329,0.39,0.39,0.39,correspondencia_forte
+6c83a5a1b00f55ac,"Rua Paranduva, 2864",530,Parada SESC Zona Norte - N291,0.37,0.37,0.37,correspondencia_forte
+6a40c5a1b00f55ac,"Rua Paranduva, 2925",528,Parada Macaé - N289,0.3,0.3,0.3,correspondencia_forte
+6a43a771b00f55ac,"Avenida Senhor do Bonfim, 2085",534,Parada Juçara - N295,0.87,0.87,0.87,correspondencia_forte
+6d37b771b00f55ac,"Av. Sr. do Bonfim, 2115",537,Parada Riacho de Santana - N298,0.69,0.69,0.69,correspondencia_forte
+6e521771b00f55ac,"Av. Sr. do Bonfim, 2195",538,Parada Monte Santo - N299,0.79,0.79,0.79,correspondencia_forte
+6bf0c003600f55ac,"Rua Jequiriçá, 2771",502,Parada Jequiriçá - N263,0.39,0.39,0.39,correspondencia_forte
+6894d413600f55ac,"Rua Serra da Canastra, 1208b",521,Parada Unidade de Saúde Soledade - N282,0.9,0.9,0.9,correspondencia_forte
+6d321413600f55ac,"Rua Serra Negra, 382",524,Parada Atol das Rocas - N285,0.92,0.92,0.92,correspondencia_forte
+68956411b00f55ac,"Avenida Paulistana, 1927",592,Parada Hipócrates Zona Norte - N353,0.83,0.83,0.83,correspondencia_forte
+6e521411b00f55ac,"Avenida Paulistana, 2007",593,Parada Maria José Lira - N354,0.89,0.89,0.89,correspondencia_forte
+6fe17411b00f55ac,"Avenida Paulistana, 2105",595,Parada Itainópolis - N356,0.87,0.87,0.87,correspondencia_forte
+69295411b00f55ac,"Avenida Paulistana, 2287",597,Parada Acelúsio Borges Gomes - N358,0.38,0.38,0.38,correspondencia_forte
+6a4602d3600f55ac,"Avenida das Fronteiras, 698",768,Parada Ibiapina - N529,0.4,0.4,0.4,correspondencia_forte
+610172d3600f55ac,"Avenida das Fronteiras, 1000",766,Parada José Francisco da Silva - N527,0.22,0.22,0.22,correspondencia_forte
+6c8605a2d00f55ac,"Avenida Maranguape, 1221a",591,Parada 8 de Março - N352,0.81,0.81,0.81,correspondencia_forte
+60b175a2d00f55ac,"Avenida Maranguape, 973",589,Parada 9 de Março - N350,0.29,0.29,0.29,correspondencia_forte
+6fe4d772d00f55ac,"Avenida Maranguape, 711",586,Parada Itapagé - N347,1.04,1.04,1.04,correspondencia_forte
+6fe17771b00f55ac,"Avenida Maranguape, 449",584,Parada Jaecy Cabral de Oliveira - N345,0.51,0.51,0.51,correspondencia_forte
+69295771b00f55ac,"Avenida Maranguape, 359",582,Parada Murilo Alberto Viana da Silva - N343,0.73,0.73,0.73,correspondencia_forte
+6d34d77ee1bf55ac,"Av. Sr. do Bonfim, 2285",540,Parada Itapitanga - N301,0.5,0.5,0.5,correspondencia_forte
+6897b002d00f55ac,"Av. Blumenau, 2986",544,Parada Ilhota - N305,0.22,0.22,0.22,correspondencia_forte
+6a4216c1b00f55ac,"Av. Blumenau, 2870",546,Parada Praça do Coqueiral - N307,4.25,4.25,4.25,correspondencia_forte
+6bf3af53600f55ac,"Av. Florianópolis, 2294",559,Parada Estádio Piabão - N320,5.29,5.29,5.29,correspondencia_forte
+6bf561b1b00f55ac,"Av. Florianópolis, 2162",557,Parada Piratuba - N318,0.2,0.2,0.2,correspondencia_forte
+17aa43a771b1b773,"Av. Florianópolis, 2030",554,Parada Nova Friburgo - N315,4.52,4.52,4.52,correspondencia_forte
+1e3a43a771b1b773,"Av. Florianópolis, 1950",553,Parada Porto Belo - N314,4.83,4.83,4.83,correspondencia_forte
+6fe3a77ee1bf55ac,"Rua Mombaça, 2671",583,Parada Mombaça - N344,1.06,1.06,1.06,correspondencia_forte
+6d34df5ee1bf55ac,"Avenida Maranguape, 480",585,Parada 18 de Dezembro - N346,0.97,0.97,0.97,correspondencia_forte
+6bf95f5ee1bf55ac,"Avenida Maranguape, 710",587,Parada Maria Cleonice Alves Pontes - N348,0.95,0.95,0.95,correspondencia_forte
+60b3aeeee1bf55ac,"Avenida Maranguape, 970",588,Parada José Félix de Lima - N349,0.3,0.3,0.3,correspondencia_forte
+692602d2d00f55ac,"Avenida Maranguape, 1194b",590,Parada Itaueira - N351,0.72,0.72,0.72,correspondencia_forte
+6d34d362d00f55ac,"Avenida das Fronteiras, 1000",767,Parada Edras César da Silva - N528,0.75,0.75,0.75,correspondencia_forte
+6a421362d00f55ac,"Avenida das Fronteiras, 698",769,Parada Daniel Soares - N530,0.8,0.8,0.8,correspondencia_forte
+69217412d00f55ac,"Avenida das Fronteiras, 301",771,Parada Garibaldi Romano - N532,0.81,0.81,0.81,correspondencia_forte
+6106077ee1bf55ac,"Avenida das Fronteiras, 135",773,Parada Henrique Dias - N534,0.53,0.53,0.53,correspondencia_forte
+60b17ee2d00f55ac,"Avenida das Fronteiras, 2075",772,Parada Acaraú - N533,0.83,0.83,0.83,correspondencia_forte
+6898e412d00f55ac,"Avenida das Fronteiras, 344",770,Parada Bocaina - N531,0.87,0.87,0.87,correspondencia_forte
+689606c1b00f55ac,"Av. Florianópolis, 1975",552,Parada Leblon Régis - N313,1.04,1.04,1.04,correspondencia_forte
+6d3176c1b00f55ac,"Av. Florianópolis, 2075",555,Parada Salto Veloso - N316,0.94,0.94,0.94,correspondencia_forte
+6c8176c3600f55ac,"Av. Florianópolis, 2161",556,Parada Peregrino Júnior - N317,0.58,0.58,0.58,correspondencia_forte
+6a48e6c3600f55ac,"Av. Florianópolis, 2261",558,Parada Hospital Santa Catarina - N319,0.38,0.38,0.38,correspondencia_forte
+60b17f53600f55ac,"Av. Florianópolis, 2355",560,Parada João da Barra - N321,0.92,0.92,0.92,correspondencia_forte
+6890c1b3600f55ac,"Av. Blumenau, 2905",547,Parada Walter Duarte Pereira - N308,1.03,1.03,1.03,correspondencia_forte
+6d356003600f55ac,"Av. Blumenau, 2981",545,Parada Corupa - N306,3.91,3.91,3.91,correspondencia_forte
+6e521003600f55ac,"Av. Sr. do Bonfim, 2300",541,Parada Três Barras - N302,1.01,1.01,1.01,correspondencia_forte
+6fe21363600f55ac,"Avenida Fronteiras, 1052",764,Parada Guadalupe - N525,0.6,0.6,0.6,correspondencia_forte
+60b0c363600f55ac,Av. das Fronteiras,762,Parada Maternidade Leide Morais - N523,0.66,0.66,0.66,correspondencia_forte
+6104d1b3600f55ac,"Avenida das Fronteiras, 616",760,Parada José Luis da Silva - N521,0.63,0.63,0.63,correspondencia_forte
+6c88ef51b00f55ac,"Rua Cunha Porã, 2441",562,Parada Porto de Imbituba - N323,9.86,9.86,9.86,correspondencia_forte
+6894d363600f55ac,"Avenida das Fronteiras, 616",761,Parada Aladim - N522,1.1,1.1,1.1,correspondencia_forte
+6bf0c413600f55ac,Av. das Fronteiras,763,Parada Santa Rita de Cássia - N524,0.93,0.93,0.93,correspondencia_forte
+61060f53600f55ac,"Avenida Fronteiras, 1052",765,Parada Maranguape - N526,1.02,1.02,1.02,correspondencia_forte
+6d3216c3641f55ac,"Avenida Boa Sorte, 1767",814,Parada Zila Mamede - N576,10.48,10.48,10.48,correspondencia_forte
+6e5216c3641f55ac,"Avenida Boa Sorte, 927",811,Parada São Domingos - N573,10.39,10.39,10.39,correspondencia_forte
+689216c3641f55ac,"Avenida Boa Sorte, 363",807,Parada Flor de Júpiter - N568,20.38,20.38,20.38,correspondencia_forte
+610216c3641f55ac,"Avenida Boa Sorte, 22 C",805,Parada 11 de Fevereiro - N566,7.68,7.68,7.68,correspondencia_forte
+61095362d00f55ac,"Avenida Paulistana, 2286",598,Parada Pacajus - N359,0.98,0.98,0.98,correspondencia_forte
+6e50c77ee1bf55ac,"Avenida Paulistana, 2118",596,Parada Batuité - N357,1.0,1.0,1.0,correspondencia_forte
+6100c1b2d00f55ac,"Avenida Paulistana, 2006",594,Parada Redenção - N355,0.3,0.3,0.3,correspondencia_forte
+6a4216c3641f55ac,"Avenida Boa Sorte, 686",809,Parada 10 de Fevereiro - N571,44.61,44.61,44.61,correspondencia_provavel
+6bf3af51b00f55ac,"Rua Nova Russas, 2762",563,Parada Cantagalo - N324,0.81,0.81,0.81,correspondencia_forte
+6890cf51b00f55ac,"Avenida Nova Russas, 2678",565,Parada Maranguape - N326,0.76,0.76,0.76,correspondencia_forte
+6bf8e773600f55ac,"Rua Nova Russas, 2681",566,Parada Francinópolis - N327,1.03,1.03,1.03,correspondencia_forte
+6897b6c3600f55ac,"Avenida Nova Russas, 2761",564,Parada Três Rios - N325,0.95,0.95,0.95,correspondencia_forte
+6c8176c3641f55ac,"Rua Raínha do Mar, 193",1310,Parada 13 de Abril - O383,0.45,0.45,0.45,correspondencia_forte
+6bf4d1b2deef55ac,"Rua Raínha do Mar, 281",1311,Parada Félix - O384,12.01,12.01,12.01,correspondencia_forte
+6fe176c3641f55ac,"Rua Indomar, 578",1303,Parada Arco-Iris - O376,5.51,5.51,5.51,correspondencia_forte
+689176c3641f55ac,"Rua Joaquim de Castro, 1318",1307,Parada Silva - O380,10.93,10.93,10.93,correspondencia_forte
+692176c3641f55ac,"Rua Professor Coutinho, 324",1309,Parada Batistão - O382,14.66,14.66,14.66,correspondencia_forte
+60b176c3641f55ac,"Travessa Indomar, 467",1293,Parada Fundação Bradesco - O366,0.53,0.53,0.53,correspondencia_forte
+610176c3641f55ac,"Rua Professor Antônio Trigueiro, 528",1295,Parada Maristela Alves - O368,16.16,16.16,16.16,correspondencia_forte
+610606c2d00f55ac,"Avenida Nossa Senhora do Livramento, 841",1099,Parada Nossa Senhora do Rosário - O171,0.87,0.87,0.87,correspondencia_forte
+6107b363600f55ac,"Rua Manoel Machado, 562",1100,Parada - O172,1.06,1.06,1.06,correspondencia_forte
+6898e413600f55ac,"Rua Manoel Machado, 754",1101,Parada Santo Eusébio - O173,1.02,1.02,1.02,correspondencia_forte
+6fe17f53600f55ac,"Rua Manoel Machado, 9",1102,Parada 11 de Março - O174,0.78,0.78,0.78,correspondencia_forte
+6fe7b1b1b00f55ac,"Avenida Nossa Senhora do Rosário, 82",1103,Parada Unidade de Saúde Felipe Camarão - O175,1.07,1.07,1.07,correspondencia_forte
+6107b5a1b00f55ac,"Rua Nossa Senhora do Rosário, 148",1104,Parada Nossa Senhora das Dores - O176,0.74,0.74,0.74,correspondencia_forte
+6e54df51b00f55ac,"Rua Belém Câmara, 435",1031,Parada Belém Câmara - O103,1.04,1.04,1.04,correspondencia_forte
+6fe8eeeee1bf55ac,"Rua Monte Calvo, 51",1030,Parada 14 de Dezembro - O102,0.7,0.7,0.7,correspondencia_forte
+6928eeeee1bf55ac,"Rua Santa Cristina, 1024",1090,Parada Arabutan - O162,0.82,0.82,0.82,correspondencia_forte
+6c84d2d2d00f55ac,"Rua Santa Cristina, 871b",1091,Parada São Carlos - O163,0.8,0.8,0.8,correspondencia_forte
+6a44d2d2d00f55ac,"Rua Santa Cristina, 343",1093,Parada João Miranda - O165,0.76,0.76,0.76,correspondencia_forte
+6c8562d2d00f55ac,"Rua Santa Cristina, 44a",1094,Parada Pedrinho Bezerra - O166,0.76,0.76,0.76,correspondencia_forte
+6bf562d2d00f55ac,"Rua Pedrinho Bezerra, 45",1095,Parada Tamarineira - O167,10.56,10.56,10.56,correspondencia_forte
+6d30c6c3641f55ac,"Rua Professor Antônio Trigueiro, 604",1294,Parada 1º de Novembro- O367,4.08,4.08,4.08,correspondencia_forte
+6a4176c3641f55ac,"Travessa Antônio Trigueiro, 380",1308,Parada 29 de Outubro - O381,13.77,13.77,13.77,correspondencia_forte
+6a47b77ee1bf55ac,"Rua Indomar, 50",1305,Parada 12 Abril - O378,28.82,28.82,28.82,correspondencia_forte
+6e5176c3641f55ac,"Rua Itamar Maciel, 81",1302,Parada Itamar Maciel - O375,2.06,2.06,2.06,correspondencia_forte
+6a44d1b2deef55ac,"Rua Raínha do Mar, 106-A",1312,Parada 28 de Outubro - O385,1.14,1.14,1.14,correspondencia_forte
+6894d1b2deef55ac,"Rua Itamar Maciel, 241",1314,Parada 14 de Abril - O387,8.06,8.06,8.06,correspondencia_forte
+6d3561b2deef55ac,"Rua Professor Antônio Trigueiro, 90",1296,Parada Antônio Carolino - O369,5.8,5.8,5.8,correspondencia_forte
+6c8561b2deef55ac,"Rua da Igreja, 215",1301,Parada 30 de Outubro - O374,8.68,8.68,8.68,correspondencia_forte
+6fe606c2d002d77c,"Rua Mira Mangue, 503",1325,Parada 24 de Outubro - O398,5.66,5.66,5.66,correspondencia_forte
+6c8606c2d002d77c,"Rua Mira Mangue, 25",1324,Parada 17 de Abril - O397,11.13,11.13,11.13,correspondencia_forte
+6107b6c2d002d77c,"Rua Mirai, 160",1319,Parada 26 de Outubro - O392,18.87,18.87,18.87,correspondencia_forte
+6e5561b2deef55ac,"Av. Pres. Ranieri Mazzilli, 242",1343,Parada Mirim - O417,15.83,15.83,15.83,correspondencia_forte
+6bf561b2deef55ac,"Av. Pres. Ranieri Mazzilli, 3915",1315,Parada Mar e Céu - O388,140.42,140.42,140.42,reciproca_distante_nao_associar
+6a4561b2deef55ac,"Av. Pres. Ranieri Mazzilli, 416",1339,Parada Sereia - O413,23.42,23.42,23.42,correspondencia_forte
+6fe561b2deef55ac,"Av. Pres. Ranieri Mazzilli, 325",1337,Parada 29 de Dezembro - O411,3.55,3.55,3.55,correspondencia_forte
+6fe0c1b2d00f55ac,"Av. Capitão-Mor Gouveia, 82",1206,Parada 19 de Novembro - O278,9.7,9.7,9.7,correspondencia_forte
+6e5602d3600f55ac,"Av. Capitão-Mor Gouveia, 250",1208,Parada 18 de Novembro- O280,54.9,54.9,54.9,revisao_manual
+6c817f5ee1bf55ac,"Rua Bom Pastor, 1109",1188,Parada Pedro de Souza - O260,0.85,0.85,0.85,correspondencia_forte
+60b56eeee1bf55ac,"Avenida Capitão-Mor Gouveia, 175",1189,Parada Capitão-Mor Gouveia - O261,0.08,0.08,0.08,correspondencia_forte
+6c88e6cee1bf55ac,"Av. Capitão-Mor Gouveia, 1017",1207,Parada 25 de Março- O279,1.15,1.15,1.15,correspondencia_forte
+6e57b1b2deef55ac,"Av. Industrial João Francisco da Mota, 4360",1336,Parada Santa Clara - O410,71.16,71.16,71.16,revisao_manual
+6fe7b1b2deef55ac,"Rua Poti, 625",1097,Parada Poti - O169,5.85,5.85,5.85,correspondencia_forte
+6a47b1b2deef55ac,"Rua Raínha do Mar, 20",1316,Parada Conde - O389,0.99,0.99,0.99,correspondencia_forte
+6d3216c2d002d77c,"Rua Mirai, 82",1317,Parada 27 de Outubro - O390,10.3,10.3,10.3,correspondencia_forte
+60b606c2d002d77c,"Rua Mirassol, 83",1329,Parada 23 de Outubro- O402,26.9,26.9,26.9,correspondencia_forte
+6e5606c2d002d77c,"Rua Mira Mangue, 26",1323,Parada Leonardo Gama - O396,15.96,15.96,15.96,correspondencia_forte
+6a460002d00f55ac,"Rua Maristela Alves, 115b",1297,Parada 10 de Abril - O370,0.39,0.39,0.39,correspondencia_forte
+6c8172d2d00f55ac,"Rua Maristela Alves, 216",1096,Parada Antônio Trigueiro - O168,0.73,0.73,0.73,correspondencia_forte
+6bf3a6c6ceeee77c,"Av. Pres. Ranieri Mazzilli, 39",1016,Parada 16 de Dezembro - O088,6.77,6.77,6.77,correspondencia_forte
+6fe566c2d002d77c,"Av. Pres. Ranieri Mazzilli, 877",1352,Parada 16 de Outubro - O427,11.85,11.85,11.85,correspondencia_forte
+692566c2d002d77c,"Av. Pres. Ranieri Mazzilli, 1710",1355,Parada 28 de Abril - O430,3.31,3.31,3.31,correspondencia_forte
+6d37b6c2d002d77c,"Av. Pres. Ranieri Mazzilli, 2964",1348,Parada Peixe Boi - O423,8.25,8.25,8.25,correspondencia_forte
+6fe176c6ceeee77c,"Av. Industrial João Francisco da Mota, 3975",1333,Parada Pelotas - O406,12.83,12.83,12.83,correspondencia_forte
+6c8176c6ceeee77c,"Av. Pres. Ranieri Mazzilli, 250",1338,Parada 20 de Outubro- O412,12.25,12.25,12.25,correspondencia_forte
+60b3a6c6ceeee77c,"Av. Pres. Ranieri Mazzilli, 148",1344,Parada 30 de Setembro - O418,24.9,24.9,24.9,correspondencia_forte
+6923a6c6ceeee77c,"Av. Pres. Ranieri Mazzilli, 21",1346,Parada 24 de Abril - O421,44.34,44.34,44.34,correspondencia_provavel
+610566c2d002d77c,"Av. Pres. Ranieri Mazzilli, 2964",1347,Parada 18 de Outubro - O422,12.09,12.09,12.09,correspondencia_forte
+60b566c2d002d77c,"Av. Pres. Ranieri Mazzilli, 1710",1356,Parada 14 de Outubro - O431,13.87,13.87,13.87,correspondencia_forte
+689566c2d002d77c,"Av. Pres. Ranieri Mazzilli, 1158",1353,Parada 27 de Abril - O428,18.37,18.37,18.37,correspondencia_forte
+6a43a6c6ceeee77c,"Av. Pres. Ranieri Mazzilli, 183",1017,Parada 28 de Fevereiro - O089,4.76,4.76,4.76,correspondencia_forte
+692172d2d00f55ac,"Rua Maristela Alves, 503",1300,Parada 11 de Abril - O373,0.62,0.62,0.62,correspondencia_forte
+6d30c2d2d00f55ac,"Rua Antônio Carolino, 374",1330,Parada 19 de Abril - O403,0.69,0.69,0.69,correspondencia_forte
+6e50c2d2d00f55ac,"Rua Antônio Carolino, 93",1331,Parada 22 de Outubro - O404,0.65,0.65,0.65,correspondencia_forte
+6c87beeee1bf55ac,"Av. Capitão-Mor Gouveia, 400",1209,Parada Campos - O281,1.03,1.03,1.03,correspondencia_forte
+6927bee2d00f55ac,"Av. Industrial João Francisco da Mota, 3680",1267,Parada Jota Motta - O340,0.99,0.99,0.99,correspondencia_forte
+6bf17ee2d00f55ac,"Av. Industrial João Francisco da Mota, 3798",1269,Parada Rio das Fortunas - O342,0.68,0.68,0.68,correspondencia_forte
+60b8eee2d00f55ac,"Av. Industrial João Francisco da Mota, 3019",1270,Parada 8 de Novembro - O343,0.57,0.57,0.57,correspondencia_forte
+6890cf5ee1bf55ac,"Av. Industrial João Francisco da Mota, 73",1268,Parada José Flores Tavares - O341,0.92,0.92,0.92,correspondencia_forte
+6d33aeeee1bf55ac,"Av. Industrial João Francisco da Mota, 3129",1266,Parada Francisca Ferreira - O339,0.64,0.64,0.64,correspondencia_forte
+6d35677ee1bf55ac,"Rua Jatobá, 210",1277,Parada Jatobá - O350,0.67,0.67,0.67,correspondencia_forte
+6c87b002d00f55ac,"Rua Acauã, 481",1278,Parada Marciel Pinheiro - O351,1.05,1.05,1.05,correspondencia_forte
+6104dee2d002d77c,"Rua Padre Cícero, 132",1288,Parada São Vicente - O361,6.69,6.69,6.69,correspondencia_forte
+6bf56ee2d002d77c,"Rua Padre Cícero, 366",1287,Parada 7 de Abril - O360,2.16,2.16,2.16,correspondencia_forte
+61056ee2d002d77c,"Rua Todos Os Santos, 166",1283,Parada 5 de Abril- O356,7.72,7.72,7.72,correspondencia_forte
+6e57bee2d002d77c,"Rua Pai Celestial, 801",1107,Parada Pai Celestial - O179,0.92,0.92,0.92,correspondencia_forte
+6a47bee2d002d77c,"Rua Pai Celestial, 519",1111,Parada 3 de Dezembro - O183,5.34,5.34,5.34,correspondencia_forte
+6897bee2d002d77c,"Rua Pai Celestial, 195",1115,Parada Aureliano de Medeiros Filho - O187,17.35,17.35,17.35,correspondencia_forte
+60b7bee2d002d77c,"Rua Professor Aureliano de Medeiros Filho, 16",1118,Parada 14 de Março - O190,43.97,43.97,43.97,correspondencia_provavel
+6e560ee2d002d77c,"Rua Santa Clara, 430",1119,Parada 1º de Dezembro - O191,2.19,2.19,2.19,correspondencia_forte
+6d360ee2d002d77c,"Rua Santa Clara, 572",1121,Parada 15 de Março - O193,6.24,6.24,6.24,correspondencia_forte
+69260ee2d002d77c,"Rua São José, 619",1126,Parada 28 de Novembro- O198,50.54,50.54,50.54,revisao_manual
+61060ee2d002d77c,"Avenida Brasil, 400",1127,Parada Assunção - O199,8.69,8.69,8.69,correspondencia_forte
+6fe21ee2d002d77c,"Avenida Brasil, 70",1132,Parada Bogotá - O204,40.11,40.11,40.11,correspondencia_provavel
+6c821ee2d002d77c,"Rua Santiago, 3893",1130,Parada Santiago - O202,12.25,12.25,12.25,correspondencia_forte
+60b60ee2d002d77c,"Avenida Brasil, 38898",1128,Parada Córdoba - O200,5.97,5.97,5.97,correspondencia_forte
+6bf60ee2d002d77c,"Rua São José, 732",1123,Parada 16 de Março - O195,45.34,45.34,45.34,correspondencia_provavel
+6fe7bee2d002d77c,"Rua Pai Celestial, 820",1108,Parada Santa Verônica - O180,8.2,8.2,8.2,correspondencia_forte
+6d37bee2d002d77c,"Rua Nossa Senhora da Apresentação, 320",1380,Parada Jardinense - O451,1.93,1.93,1.93,correspondencia_forte
+60b56ee2d002d77c,"Rua Todos Os Santos, 661",1176,Parada 24 de Novembro - O248,1.04,1.04,1.04,correspondencia_forte
+69256ee2d002d77c,"Rua Padre Cícero, 507a",1285,Parada 6 de Abril - O358,70.2,70.2,70.2,revisao_manual
+6a456ee2d002d77c,"Rua Padre Cícero, 349",1286,Parada 5 de Novembro - O359,3.07,3.07,3.07,correspondencia_forte
+60b7b361b1b2d77c,"Rua Professor Coutinho, 2025",1086,Parada Vivendas do Planalto - O158,23.7,23.7,23.7,correspondencia_forte
+6c8602d006c2deec,"Rua Santa Cristina, 685",1092,Parada Coração de Jesus - O164,8.36,8.36,8.36,correspondencia_forte
+6a460002d1b2d77c,"Rua Cachoeira, 15",945,Parada Maria de Araújo - O015,6.88,6.88,6.88,correspondencia_forte
+69260002d1b2d77c,"Rua Senador Carlos Alberto de Souza, 2260",947,Parada Carlos Alberto - O017,5.31,5.31,5.31,correspondencia_forte
+61060002d1b2d77c,"Rua Engenheiro João Hélio Alves Rocha, 2175",949,Parada Agrestina - O019,4.61,4.61,4.61,correspondencia_forte
+6c821002d1b2d77c,"Rua Cafarnaum, 06",951,Parada Cafarnaum - O021,9.51,9.51,9.51,correspondencia_forte
+1f8107bf55aee413,"Rua Mira Mangue, 1449",982,Parada Planalto - O053,7.08,7.08,7.08,correspondencia_forte
+6897b1b2deef55ac,"Rua Mira Mangue, 1265",980,Parada 21 de Dezembro - O051,90.13,90.13,90.13,revisao_manual
+60b7b1b2deef55ac,"Rua Mira Mangue, 149a",978,Parada Plateau - O049,14.3,14.3,14.3,correspondencia_forte
+6d3601b2deef55ac,"Rua Mira Mangue, 777",977,Parada Santa Helena - O048,1.74,1.74,1.74,correspondencia_forte
+6c8601b2deef55ac,"Rua Mira Mangue, 549",975,Parada 23 de Fevereiro - O046,1.25,1.25,1.25,correspondencia_forte
+6bf601b2deef55ac,"Rua Mira Mangue, 225",973,Parada 22 de Dezembro - O044,4.47,4.47,4.47,correspondencia_forte
+6a4601b2deef55ac,"Rua Mirassol, 157",970,Parada 23 de Dezembro- O041,2.46,2.46,2.46,correspondencia_forte
+60b601b2deef55ac,"Rua Serra da Jurema, 8055",1718,Parada Serra do Bujari - S338,1.2,1.2,1.2,correspondencia_forte
+1570b4d775aee413,"Av. dos Xavantes, 274",1714,Parada Raimundo Correia - S334,15.29,15.29,15.29,correspondencia_forte
+6e560363636ee5ac,"Av. dos Xavantes, 86",1722,Parada Rio Tatuapé - S342,87.96,87.96,87.96,revisao_manual
+69295ee5a5a416cc,"Av. Rio Tamanduateí, 252",1723,Parada Rio Solimões - S343,21.67,21.67,21.67,correspondencia_forte
+14c0b4d775aee413,"Rua Serra da Jurema, 7966",1719,Parada Claudete Costa Maciel - S339,0.87,0.87,0.87,correspondencia_forte
+689601b2deef55ac,"Rua Monte Rei, 70",971,Parada 22 de fevereiro - O042,2.85,2.85,2.85,correspondencia_forte
+6fe601b2deef55ac,"Rua Mira Mangue, 256",972,Parada Santa Quitéria - O043,6.61,6.61,6.61,correspondencia_forte
+6e5601b2deef55ac,"Travessa São Diogo, 23",974,Parada 28 de Dezembro - O045,3.43,3.43,3.43,correspondencia_forte
+6fe21363636ee5ac,"Rua Engenheiro João Hélio Alves Rocha, 7",957,Parada Rainha do Mar - O027,12.44,12.44,12.44,correspondencia_forte
+6fe21002d1b2d77c,"Travessa Engenheiro João Hélio Alves Rocha, 15",953,Parada Jardim Imperial - O023,34.87,34.87,34.87,correspondencia_provavel
+60b60002d1b2d77c,"Rua Engenheiro João Hélio Alves Rocha, 1126",948,Parada Cometas - O018,8.23,8.23,8.23,correspondencia_forte
+13b107bf55aee413,"Rua Agrestina, 60",944,Parada 27 Dezembro - O014,6.58,6.58,6.58,correspondencia_forte
+6c895002d1b2d77c,"Rua Agrestina, 58",942,Parada Abreulândia - O012,1.92,1.92,1.92,correspondencia_forte
+10d107bf55aee413,"Rua Agrestina, 250",939,Parada Paracati - O009,14.16,14.16,14.16,correspondencia_forte
+157107bf55aee413,"Rua Agrestina, 310",938,Parada Village Planalto - O008,7.0,7.0,7.0,correspondencia_forte
+6e595002d1b2d77c,"Rua Agrestina, 32",936,Parada 20 de fevereiro - O006,3.84,3.84,3.84,correspondencia_forte
+6a495002d1b2d77c,"Rua Agrestina, 5",934,Parada Muritinga - O004,8.18,8.18,8.18,correspondencia_forte
+69295002d1b2d77c,"Rua Monte Rei, 919",963,Parada Iolanda Montenegro - O034,7.49,7.49,7.49,correspondencia_forte
+60b95002d1b2d77c,"Rua Monte Rei, 763",965,Parada Monte Celeste - O036,4.27,4.27,4.27,correspondencia_forte
+17a107bf55aee413,"Rua Monte Rei, 509",967,Parada 26 de Dezembro - O038,7.65,7.65,7.65,correspondencia_forte
+1e3107bf55aee413,"Rua Mira Mangue, 1448",983,Parada 24 de Fevereiro - O054,12.99,12.99,12.99,correspondencia_forte
+6d321363636ee5ac,"Travessa João Hélio, 322",955,Parada Mirassol - O025,11.39,11.39,11.39,correspondencia_forte
+60b60363636ee5ac,"Rua Raínha do Mar, 395",985,Parada Marcos Augusto Teixeira - O056,0.2,0.2,0.2,correspondencia_forte
+6e54d361b1b2d77c,"Rua Raínha do Mar, 28",987,Parada 25 de Fevereiro - O058,7.57,7.57,7.57,correspondencia_forte
+6fe4d2d775a416cc,"Rua Paracati, 545",989,Parada Rosa dos Ventos - O060,16.35,16.35,16.35,correspondencia_forte
+6bf4d361b1b2d77c,"Rua Paracati, 338",990,Parada Benedito dos Santos - O061,1.35,1.35,1.35,correspondencia_forte
+6a44d361b1b2d77c,"Rua Paracati, 91",992,Parada Solar das Estações - O063,1.65,1.65,1.65,correspondencia_forte
+6894d361b1b2d77c,"Rua Abreulândia, 84",994,Parada Albertina Bezerra - O065,30.29,30.29,30.29,correspondencia_provavel
+6924d361b1b2d77c,"Rua Engenheiro João Hélio Alves Rocha, 3468",962,Parada Ulisses Guimarães - O033,5.9,5.9,5.9,correspondencia_forte
+120d360f55aee413,"Rua Antônio Freire de Lemos, 290",997,Parada 17 de Dezembro - O068,9.85,9.85,9.85,correspondencia_forte
+6d356361b1b2d77c,"Rua Paracati, 91",993,Parada 26 de fevereiro - O064,4.68,4.68,4.68,correspondencia_forte
+6fe4d361b1b2d77c,"Rua Paracati, 338",991,Parada Vitória - O062,3.28,3.28,3.28,correspondencia_forte
+68960363636ee5ac,"Rua Paracati, 1921",988,Parada 19 de Dezembro - O059,4.36,4.36,4.36,correspondencia_forte
+6d38e002d1b2d77c,"Rua Monte Rei, 239",969,Parada 22 de Fevereiro - O040,11.74,11.74,11.74,correspondencia_forte
+60b95ee5a5a416cc,"Rua Agrestina, 550",931,Parada Santa Quitéria - O001,5.41,5.41,5.41,correspondencia_forte
+6bf95002d1b2d77c,"Rua Agrestina, 13",933,Parada Jardim do Éden - O003,10.35,10.35,10.35,correspondencia_forte
+6fe95002d1b2d77c,"Rua Agrestina, 96",935,Parada Santo Onofre - O005,11.46,11.46,11.46,correspondencia_forte
+14c107bf55aee413,"Rua Agrestina, 717",937,Parada Dom Antônio de Almeida Lustosa - O007,12.31,12.31,12.31,correspondencia_forte
+116107bf55aee413,"Rua Agrestina, 259",940,Parada Paisagem das Dunas - O010,15.14,15.14,15.14,correspondencia_forte
+120107bf55aee413,"Rua Agrestina, 13",943,Parada João Hélio Alves da Rocha - O013,5.38,5.38,5.38,correspondencia_forte
+6bf4d6c2d002d77c,"Rua da Lagoa Seca, 166",1378,Parada Petrópolis - O074,2.31,2.31,2.31,correspondencia_forte
+6924d6c2d002d77c,"Rua Novo Guarapes, 524",1007,Parada Novo Guarapes - O079,8.35,8.35,8.35,correspondencia_forte
+6c8566c2d002d77c,"Rua Novo Guarapes, 145",1011,Parada Ranieri Mazzilli - O083,4.14,4.14,4.14,correspondencia_forte
+6d3566c2d002d77c,"Rua Novo Guarapes, 202",1010,Parada 28 de Fevereiro -O082,53.9,53.9,53.9,revisao_manual
+6a44d6c2d002d77c,"Rua Novo Gúarapes, 201",1014,Parada Santos Reis - O086,5.51,5.51,5.51,correspondencia_forte
+6c860363636ee5ac,"Avenida dos Xavantes, 234",1730,Parada 04 de Janeiro - S350,1.75,1.75,1.75,correspondencia_forte
+116104d775aee413,"Av. dos Caiapós, 2880",1680,Parada Della Verita - S300,1.03,1.03,1.03,correspondencia_forte
+6bf8e2d1b1b2d77c,"Av. dos Caiapós, 3020",1681,Parada Serra do Mel - S301,2.11,2.11,2.11,correspondencia_forte
+6d3215a2d1b2d77c,"Rua Bela Vista, 24",1018,Parada Bela Vista - O090,27.02,27.02,27.02,correspondencia_forte
+6fe95f52d002d77c,"Rua da Ribeira, 150",1002,Parada Almerinda Bezerra Furtado - O073,117.49,117.49,117.49,reciproca_distante_nao_associar
+6e54dee2d002d77c,"Rua da Ribeira, 5",1000,Parada Santo Antônio - O071,176.53,176.53,176.53,reciproca_distante_nao_associar
+6897b361b1b2d77c,"Rua José Vicente, 207",1089,Parada 5 de Dezembro - O161,64.9,64.9,64.9,revisao_manual
+6107b361b1b2d77c,"Rua São Bráulio, 30",1085,Parada 6 de Dezembro - O157,10.61,10.61,10.61,correspondencia_forte
+6bf60361b1b2d77c,"Rua Bom Jesus, 65",1081,Parada Renascer - O153,3.66,3.66,3.66,correspondencia_forte
+6a460361b1b2d77c,"Rua Luiz Maranhão, 01",1079,Parada 8 de Dezembro- O151,6.12,6.12,6.12,correspondencia_forte
+6c821361b1b2d77c,"Rua Maranata, 1894",1376,Parada 6 de Outubro - O451,2.97,2.97,2.97,correspondencia_forte
+10dd356775aee413,"Rua Eng. João Hélio Alves Rocha, 98",1381,Parada Antônio de Freire de Lemos - O031,4.89,4.89,4.89,correspondencia_forte
+6fe21361b1b2d77c,"Rua Indomar, 412",960,Parada Pantanal - O030,48.39,48.39,48.39,correspondencia_provavel
+6d321361b1b2d77c,"Rua Asa Branca, 73",1077,Parada 7 de Março- O149,87.17,87.17,87.17,revisao_manual
+6c860361b1b2d77c,"Rua Bom Jesus, 405",1082,Parada 7 de Dezembro - O154,5.78,5.78,5.78,correspondencia_forte
+6d360361b1b2d77c,"Rua São Bráulio, 30",1084,Parada José Vicente - O156,7.71,7.71,7.71,correspondencia_forte
+6fe8e6c2d002d77c,"Rua Dr. Francisco de Sá, 276",1741,Parada Rodolfo de Amoedo - S361,9.49,9.49,9.49,correspondencia_forte
+6e560f51b00f55ac,"Av. Gov. Antônio de Melo e Souza, 1973",464,Parada Castelo Branco - N224,3.96,3.96,3.96,correspondencia_forte
+6d3606c2d00f55ac,"Rua Visconde de Ouro Preto, 103",404,Parada Barão de Uruguaiana - N164,0.65,0.65,0.65,correspondencia_forte
+1e3fe4d7777ee1b3,"Av. Moema Tinoco da Cunha Lima, 3393 - UPA Pajuçara",312,Parada UPA de Pajuçara - N072,11.08,11.08,11.08,correspondencia_forte
+10dbf4d7777ee1b3,"Av. Moema Tinoco da Cunha Lima, 3209",310,Parada Flor de Lis - N070,7.94,7.94,7.94,correspondencia_forte
+157bf4d7777ee1b3,"Av. Moema Tinoco da Cunha Lima, 3025",308,Parada Pioneiros - N068,25.54,25.54,25.54,correspondencia_forte
+17abf4d7777ee1b3,"Av. Moema Tinoco da Cunha Lima, 2761",306,Parada Josivaldo Gomes - N066,7.41,7.41,7.41,correspondencia_forte
+1e3bf4d7777ee1b3,"Av. Moema Tinoco da Cunha Lima, 2483",304,Parada Clodoaldo Bakker - N064,3.75,3.75,3.75,correspondencia_forte
+61060001b00f55ac,Rua Mar do Sul,353,Parada Viola - N113,39.77,39.77,39.77,correspondencia_provavel
+692606c2d00f55ac,"Rua Mar do Sul, 384",352,Parada Unidade de Saúde Parque das Dunas - N112,1.66,1.66,1.66,correspondencia_forte
+6927b363600f55ac,"Avenida Mar Mediterrâneo, 192",349,Parada Efraim Vera - N109,8.16,8.16,8.16,correspondencia_forte
+6d317f53600f55ac,Av. Mar do Caribe,356,Parada Agulha - N116,43.46,43.46,43.46,correspondencia_provavel
+6d37b1b1b00f55ac,Av. Mar do Caribe,358,Parada Mar do Norte - N118,1.08,1.08,1.08,correspondencia_forte
+6897b5a1b00f55ac,"Avenida Mar do Norte, 39a",365,Parada Ary Soares - N125,0.21,0.21,0.21,correspondencia_forte
+6108e6c1b00f55ac,Rua sem nome,367,Parada Dircinha Batista - N127,0.88,0.88,0.88,correspondencia_forte
+6d31777ee1bf55ac,"Rua do Pargo, 9",360,Parada Pargo - N120,0.64,0.64,0.64,correspondencia_forte
+6894df5ee1bf55ac,"Avenida Comunidade em Ação, 38a",348,Parada Lírio dos Vales - N108,0.99,0.99,0.99,correspondencia_forte
+6d38ef5ee1bf55ac,"Avenida Comunidade em Ação, 270",346,Parada Jardim Brasil - N106,0.54,0.54,0.54,correspondencia_forte
+6bf17eeee1bf55ac,Rua sem nome,340,Parada Açude Flechas - N100,0.47,0.47,0.47,correspondencia_forte
+6fe212d2d00f55ac,"Avenida Açude Santa Rita de Cássia, 19",336,Parada Ellyon - N096,0.69,0.69,0.69,correspondencia_forte
+6894d362d00f55ac,Rua sem nome,335,Parada Açude Trairí - N095,0.96,0.96,0.96,correspondencia_forte
+6a48e362d00f55ac,Rua sem nome,295,Parada Gentil Firmino Nunes - N055,5.57,5.57,5.57,correspondencia_forte
+610601b2d00f55ac,"Avenida Moema Tinoco da Cunha Lima, 2038",294,Parada Jorge Varela Santiago - N054,1.49,1.49,1.49,correspondencia_forte
+6a4951b2d00f55ac,"Avenida Moema Tinoco da Cunha Lima, 99",292,Parada Jorge Tavares da Silva - N052,0.98,0.98,0.98,correspondencia_forte
+6896077ee1bf55ac,"Av. Dr. João Medeiros Filho, 5743",259,Parada João Alves de Santana - N019,8.69,8.69,8.69,correspondencia_forte
+6c8956cee1bf55ac,"Av. Dr. João Medeiros Filho, 5321",261,Parada Pinheiro da Luz - N021,1.03,1.03,1.03,correspondencia_forte
+6a460f53600f55ac,"Av. Dr. João Medeiros Filho, 7771",249,Parada Ulisses Guimarães - N009,0.72,0.72,0.72,correspondencia_forte
+6a48e361b00f55ac,"Av. Dr. João Medeiros Filho, 7441",251,Parada Cícero Romão - N011,0.83,0.83,0.83,correspondencia_forte
+6bf0c6cee1bf55ac,"Av. Dr. João Medeiros Filho, 6861",255,Parada África - N015,0.92,0.92,0.92,correspondencia_forte
+6bf7bf5ee1bf55ac,"Av. Dr. João Medeiros Filho, 6265",257,Parada Gumercindo Saraiva - N017,0.2,0.2,0.2,correspondencia_forte
+6d38e77ee1bf55ac,"Av. Dr. João Medeiros Filho, 2932",260,Parada Avenças - N020,1.1,1.1,1.1,correspondencia_forte
+6c80c77ee1bf55ac,"Av. Dr. João Medeiros Filho, 5740",258,Parada Sol Nascente - N018,0.39,0.39,0.39,correspondencia_forte
+689566cee1bf55ac,"Av. Dr. João Medeiros Filho, 6870",256,Parada Rio Doce - N016,0.9,0.9,0.9,correspondencia_forte
+6897b6cee1bf55ac,"Av. Dr. João Medeiros Filho, 7020",252,Parada Maruim - N012,0.71,0.71,0.71,correspondencia_forte
+689606cee1bf55ac,"Av. Dr. João Medeiros Filho, 7910",250,Parada Cajú - N010,0.92,0.92,0.92,correspondencia_forte
+6d37b363600f55ac,"Rua Doutor Antônio Machado de Alcântara, 193",401,Parada Visconde de Laguna - N161,0.68,0.68,0.68,correspondencia_forte
+6fe605a3600f55ac,"Rua Marquês de Abrantes, 105",398,Parada Águas Claras - N158,0.61,0.61,0.61,correspondencia_forte
+60b8e5a3600f55ac,"Rua Doutor Júlio de Mesquita, 43",397,Parada Barão de Grajaú - N157,0.64,0.64,0.64,correspondencia_forte
+6d30c773600f55ac,"Rua Visconde de Ouro Preto, 12",403,Parada Álvares de Azevedo - N163,0.25,0.25,0.25,correspondencia_forte
+6a40c002d00f55ac,Entrada da Ponte Newton Navarro,254,Parada Viaduto da Redinha - N014,35.68,35.68,35.68,correspondencia_provavel
+6d33a5aee1bf55ac,Rua Cronista Ernani Lopes - Terminal Parque das Dunas,362,Parada Manoel Leonardo Nogueira - N122,24.58,24.58,24.58,correspondencia_forte
+6e54d003600f55ac,Rua sem nome,296,Parada Maria das Dores Rabelo - N056,10.48,10.48,10.48,correspondencia_forte
+6d3956c2d002d77c,"Rua Acude Santa Rita De Cassia, 214",334,Parada Açude do Alívio - N094,3.2,3.2,3.2,correspondencia_forte
+6e58ef53600f55ac,"Avenida Açude Santa Rita de Cássia, 551",337,Parada Açude de Angicos - N097,0.73,0.73,0.73,correspondencia_forte
+6e57bee3600f55ac,"Avenida Barragem Armando Ribeiro, 632",338,Parada Açude Castelo Branco - N098,0.76,0.76,0.76,correspondencia_forte
+6a43aee3600f55ac,"Avenida Barragem Armando Ribeiro, 16",339,Parada Açude Mendobim - N099,0.98,0.98,0.98,correspondencia_forte
+69295ee3600f55ac,"Avenida Comunidade em Ação, 263",345,Parada José Miranda da Silva - N105,0.86,0.86,0.86,correspondencia_forte
+610562d1b00f55ac,"Avenida Comunidade em Ação, 15",347,Parada Mar Mediterrâneo - N107,0.88,0.88,0.88,correspondencia_forte
+60b3a772d00f55ac,Rua sem nome,359,Parada Anequim - N119,1.15,1.15,1.15,correspondencia_forte
+6c88e772d00f55ac,Rua sem nome,368,Parada Carmem Miranda - N128,1.0,1.0,1.0,correspondencia_forte
+6e5176c2d00f55ac,Rua sem nome,366,Parada Elizeth Cardoso - N126,1.15,1.15,1.15,correspondencia_forte
+61021361b00f55ac,"Av. Mar do Caribe, 948",357,Parada Xaréu - N117,7.05,7.05,7.05,correspondencia_forte
+6e53a1b1b00f55ac,"Av. Mar do Caribe, 282",355,Parada Pescada - N115,49.83,49.83,49.83,correspondencia_provavel
+6bf956c2d002d77c,"Rua Mar do Sul, 435",363,Parada Mar do Sul - N123,43.45,43.45,43.45,correspondencia_provavel
+6bf8e001b00f55ac,Av. Mar do Norte,361,Parada Lagoa Parque das Dunas - N121,1.21,1.21,1.21,correspondencia_forte
+13ba44d7777ee1b3,"Av. Moema Tinoco da Cunha Lima, 2105",302,Parada Santa Vitória - N062,67.21,67.21,67.21,revisao_manual
+14ca44d7777ee1b3,"Av. Moema Tinoco da Cunha Lima, 1022",298,Parada Cemitério do Pajuçara - N058,14.98,14.98,14.98,correspondencia_forte
+60b956c2d002d77c,"Av. Moema Tinoco da Cunha Lima, 1670",300,Parada Francisco Teixeira - N060,117.77,117.77,117.77,reciproca_distante_nao_associar
+1f8bf4d7777ee1b3,"Av. Moema Tinoco da Cunha Lima, 2400 - Trevo para Genipabu",303,Parada Estrada de Genipabú - N063,9.28,9.28,9.28,correspondencia_forte
+161bf4d7777ee1b3,"Av. Moema Tinoco da Cunha Lima, 2708",305,Parada Shalom - N065,3.61,3.61,3.61,correspondencia_forte
+14cbf4d7777ee1b3,"Av. Moema Tinoco da Cunha Lima, 2912",307,Parada Tenente Souza - N067,17.33,17.33,17.33,correspondencia_forte
+116bf4d7777ee1b3,"Av. Moema Tinoco da Cunha Lima, 3150",309,Parada Getsêmane - N069,19.58,19.58,19.58,correspondencia_forte
+120bf4d7777ee1b3,"Av. Moema Tinoco da Cunha Lima, 3400 - oposto UPA Pajuçara",311,Parada Tainara Barreto - N071,1.58,1.58,1.58,correspondencia_forte
+69295413600f55ac,"Rua Jorge Taváres da Silva, 100",332,Parada Luiz Cordeiro - N092,35.31,35.31,35.31,correspondencia_provavel
+6e53af53600f55ac,"Rua Desportista José Augusto de Freitas, 168",333,Parada José Augusto de Freitas - N093,16.44,16.44,16.44,correspondencia_forte
+6e5605a1b00f55ac,"Rua dos Imigrantes, 1468",380,Parada Bom Samaritano - N140,0.47,0.47,0.47,correspondencia_forte
+6a44df51b00f55ac,"Rua dos Imigrantes, 1245",382,Parada Rancho Verde - N142,0.6,0.6,0.6,correspondencia_forte
+6101777ee1bf55ac,"Rua Guarandi, 1257",386,Parada Guarandi - N146,0.41,0.41,0.41,correspondencia_forte
+68956f5ee1bf55ac,"Rua dos Imigrantes, 677",388,Parada Esplanada - N148,0.14,0.14,0.14,correspondencia_forte
+6e5566cee1bf55ac,"Rua dos Imigrantes, 660",389,Parada Dragão do Mar - N149,3.8,3.8,3.8,correspondencia_forte
+6e57b6cee1bf55ac,"Rua dos Imigrantes, 870",387,Parada Itarantim - N147,0.34,0.34,0.34,correspondencia_forte
+6d34df52d002d77c,"Rua dos Imigrantes, 1084",385,Parada Lagoa Real - N145,2.26,2.26,2.26,correspondencia_forte
+6e5216cee1bf55ac,"Rua dos Imigrantes, 1280",383,Parada Roseiral - N143,0.69,0.69,0.69,correspondencia_forte
+6c83a6cee1bf55ac,Rua sem nome,381,Parada Sabrina Tavares da Silva - N141,0.88,0.88,0.88,correspondencia_forte
+68917002d1b2d77c,"Av. Prudente de Morais, 759",113,Parada Jundiaí - L113,0.54,0.54,0.54,correspondencia_forte
+6a495362d00f55ac,"Av. Prudente de Morais, 259",110,Parada Otávio Lamartine - L110,1.02,1.02,1.02,correspondencia_forte
+6a40c1b2d00f55ac,"Rua General Gustavo Cordeiro de Faria, 315",80,Parada Le Rivage - L080,0.83,0.83,0.83,correspondencia_forte
+6bf8eee1b00f55ac,"Rua Almino Afonso, 55",71,Parada Almino Afonso - L071,0.85,0.85,0.85,correspondencia_forte
+6fe562d0000f55ac,"Rua Pereira Simões, 6",62,Parada José Varela - L062,0.05,0.05,0.05,correspondencia_forte
+6bf9577ee1bf55ac,"Rua Pereira Simões, 42",61,Parada Donzelas - L061,0.5,0.5,0.5,correspondencia_forte
+6923a363636ee5ac,"Av. Prudente de Morais, 510",112,Parada 07 de Junho - L112,1.49,1.49,1.49,correspondencia_forte
+60b0c77ee1bf55ac,"Av. Deodoro da Fonseca, 811",133,Parada Marista - L133,0.89,0.89,0.89,correspondencia_forte
+6fe8e77ee1bf55ac,"Av. Deodoro da Fonseca, 601",131,Parada Mossoró - L131,0.37,0.37,0.37,correspondencia_forte
+6894d6cee1bf55ac,"Rua Mossoró, 441",108,Parada Porto Seguro - L108,0.77,0.77,0.77,correspondencia_forte
+6103af5ee1bf55ac,"Av. Duque de Caxias, 182",70,Parada José Alexandre Garcia - L070,0.47,0.47,0.47,correspondencia_forte
+610602d0000f55ac,Praça Augusto Severo,144,Parada Praça Augusto Severo Plataforma Zona Sul - L144,3.07,3.07,3.07,correspondencia_forte
+6c817412d00f55ac,"Rua Câmara Cascudo, 390",149,Parada Ulisses de Góis - L149,0.25,0.25,0.25,correspondencia_forte
+6c84d77ee1bf55ac,"Rua Padre João Manoel, 48",150,Parada Metropolitana Plataforma Zona Oeste - L150,16.62,16.62,16.62,correspondencia_forte
+6e556002d00f55ac,"Rua Padre João Manoel, 630",153,Parada Laranjeira - L153,32.25,32.25,32.25,correspondencia_provavel
+689175a2d00f55ac,"Rua Padre Pinto, 232",154,Parada Padre Pinto - L154,0.89,0.89,0.89,correspondencia_forte
+6bf0c6c3641f55ac,"Av. Deodoro da Fonseca, 359",127,Parada Seridó - L127,8.2,8.2,8.2,correspondencia_forte
+6a48e362deef55ac,"Rua Doutor Manoel Dantas, 276",82,Parada Manoel Gonçalves Ribeiro - L082,0.52,0.52,0.52,correspondencia_forte
+6898e362deef55ac,"Av. Deodoro da Fonseca, 480",130,Parada Hospital Varela Santiago - L130,12.32,12.32,12.32,correspondencia_forte
+6104d1b2deef55ac,"Av. Deodoro da Fonseca, 630",132,Parada Coronel Cascudo - L132,23.84,23.84,23.84,correspondencia_forte
+6c821362d00f55ac,"Av. Rio Branco, 673 - Parada João Pessoa",140,Parada João Pessoa - L140,0.96,0.96,0.96,correspondencia_forte
+10d924d7777ee1b3,"Av. Duque de Caxias, 124",69,Parada Ferreira Chaves - L069,5.87,5.87,5.87,correspondencia_forte
+116924d7777ee1b3,Av. Duque de Caxias - Terminal das Rocas,67,Parada Feira das Rocas - L067,3.92,3.92,3.92,correspondencia_forte
+1f8894d7777ee1b3,Av. Duque de Caxias - oposto Mercado das Rocas,66,Parada Mercado das Rocas - L066,2.76,2.76,2.76,correspondencia_forte
+13b924d7777ee1b3,"Av. Duque de Caxias, 221",68,Parada Silva Jardim - L068,1.58,1.58,1.58,correspondencia_forte
+6e521412d00f55ac,"Av. Rio Branco, 479 - Parada Winston Churchill",138,Parada Winston Churchill - L138,0.73,0.73,0.73,correspondencia_forte
+6c84d2d3600f55ac,"Av. Rio Branco, 303",137,Parada Henrique Castriciano - L137,6.08,6.08,6.08,correspondencia_forte
+69221f5ee1bf55ac,"Rua Ferreira Itajubá, 139",59,Parada 26 de Agosto - L059,0.86,0.86,0.86,correspondencia_forte
+6a4951b3600f55ac,"Rua São João de Deus, 69",63,Parada Pescadores - L063,0.48,0.48,0.48,correspondencia_forte
+6d3601b2d00f55ac,"Av. Dr. João Medeiros Filho, 2900 - Parada Sapotizeiro",274,Parada Sapotizeiro - N034,0.73,0.73,0.73,correspondencia_forte
+6924d1b2d00f55ac,"Av. Dr. João Medeiros Filho, 3420 - Parada Jaqueira",273,Parada Jaqueira - N033,0.47,0.47,0.47,correspondencia_forte
+6897b772d00f55ac,"Av. Dr. João Medeiros Filho, 3550 - Parada Mamoeiro",271,Parada Mamoeiro - N031,0.87,0.87,0.87,correspondencia_forte
+6d321f52d00f55ac,Praça Pres. Juscelino Kubitschek - Parada Taguatinga,454,Parada Taguatinga - N214,0.58,0.58,0.58,correspondencia_forte
+6920cf52d00f55ac,"Rua do Catetinho, 15",455,Parada Catetinho - N215,0.5,0.5,0.5,correspondencia_forte
+6e556ee2d00f55ac,"Av. Gov. Antônio de Melo e Souza, 1287",458,Parada Vale do Sol - N218,1.12,1.12,1.12,correspondencia_forte
+60b21ee2d00f55ac,"Av. Gov. Antônio de Melo e Souza, 1453",459,Parada Caio Galvão de Lima - N219,0.81,0.81,0.81,correspondencia_forte
+6bf95ee2d00f55ac,"Av. Gov. Antônio de Melo e Souza, 1709 - Parada do Peixe",461,Parada São Expedito - N221,5.58,5.58,5.58,correspondencia_forte
+69260f5ee1bf55ac,"Av. Dr. João Medeiros Filho, 5101",263,Parada Amaro Ienaga - N023,0.24,0.24,0.24,correspondencia_forte
+6c83a77ee1bf55ac,"Av. Dr. João Medeiros Filho, 4627",265,Parada Pedro Lopes Cardoso - N025,1.24,1.24,1.24,correspondencia_forte
+60b8e6cee1bf55ac,"Av. Dr. João Medeiros Filho, 4171",267,Parada Santa Inês - N027,0.83,0.83,0.83,correspondencia_forte
+60b21f5ee1bf55ac,"Av. Dr. João Medeiros Filho, 4161 - Parada Juscelino Kubitschek",269,Parada Juscelino Kubitschek - N029,0.41,0.41,0.41,correspondencia_forte
+6e53af5ee1bf55ac,"Av. Dr. João Medeiros Filho, 3545 - Parada Augusto Cesino Monteiro de Medeiros",270,Parada Augusto Cesino Monteiro de Medeiros - N030,1.16,1.16,1.16,correspondencia_forte
+6a4602d2d00f55ac,"Av. Dr. João Medeiros Filho, 3419 - Parada UERN",272,Parada UERN - N032,0.27,0.27,0.27,correspondencia_forte
+6bf606cee1bf55ac,"Av. Dr. João Medeiros Filho, 2881 - Parada José Revoredo",275,Parada José Revoredo - N035,0.75,0.75,0.75,correspondencia_forte
+6920c1b3600f55ac,"Av. Rio Branco, 601 - Parada Ulisses Caldas",139,Parada Ulisses Caldas - L139,0.89,0.89,0.89,correspondencia_forte
+6fe21002d00f55ac,"Av. Gov. Antônio de Melo e Souza, 1782",462,Parada Cerro Azul - N222,4.62,4.62,4.62,correspondencia_forte
+6a495002d00f55ac,"Av. Gov. Antônio de Melo e Souza, 1512",460,Parada 11 de Março - N220,1.28,1.28,1.28,correspondencia_forte
+6927b412d00f55ac,"Av. Gov. Antônio de Melo e Souza, 1062",456,Parada Três Poderes - N216,0.73,0.73,0.73,correspondencia_forte
+6e57bee6c5aeeeec,Praça Pres. Juscelino Kubitscheck - Parada Ceilândia,453,Parada Ceilândia - N213,11.54,11.54,11.54,correspondencia_forte
+6928e5aee1bf55ac,"Rua Francisco Ivo, 182",241,Parada Igreja de Pedra - N001,5.85,5.85,5.85,correspondencia_forte
+60b4d002d00f55ac,"Rua José Herôncio de Melo, 92",242,Parada Clóvis Aragão - N002,0.79,0.79,0.79,correspondencia_forte
+6fe566c2d00f55ac,"Av. Dr. João Medeiros Filho, 8839",243,Parada José Jerônimo de Melo - N003,1.02,1.02,1.02,correspondencia_forte
+6e54d363600f55ac,"Av. Dr. João Medeiros Filho, 8591",245,Parada Manoel Alves Cardoso - N005,0.54,0.54,0.54,correspondencia_forte
+6d30c413600f55ac,"Avenida Doutor João Medeiros Filho, 8269",247,Parada Ginga & Tapioca- N007,0.6,0.6,0.6,correspondencia_forte
+6a40ceeee1bf55ac,"Av. Dr. João Medeiros Filho, 4020 - Parada Severino Bezerra",268,Parada Severino Bezerra - N028,0.84,0.84,0.84,correspondencia_forte
+6fe3a2d2d00f55ac,"Av. Dr. João Medeiros Filho, 4350",266,Parada Jeová Adonai - N026,0.72,0.72,0.72,correspondencia_forte
+60b0ceeee1bf55ac,"Av. Dr. João Medeiros Filho, 4640",264,Parada Rio Salgado - N024,0.81,0.81,0.81,correspondencia_forte
+6a40c77ee1bf55ac,"Av. Dr. João Medeiros Filho, 5130",262,Parada Cândido Portinari - N022,0.81,0.81,0.81,correspondencia_forte
+689216cee1bf55ac,"Av. Dr. João Medeiros Filho, 8320",248,Parada Quadra - N008,1.0,1.0,1.0,correspondencia_forte
+6a43a6cee1bf55ac,"Av. Dr. João Medeiros Filho, 8650",246,Parada Cemitério da Redinha - N006,1.09,1.09,1.09,correspondencia_forte
+6fe176cee1bf55ac,"Av. Dr. João Medeiros Filho, 8840",244,Parada Cruzeiro - N004,0.93,0.93,0.93,correspondencia_forte
+6c84d6cee1bf55ac,"Avenida Itapetinga, 482",479,Parada Vinhaedo - N239,0.93,0.93,0.93,correspondencia_forte
+6bf566cee1bf55ac,"Avenida Itapetinga, 304",477,Parada Iguatú - N237,1.02,1.02,1.02,correspondencia_forte
+6bf7b6cee1bf55ac,"Avenida Itapetinga, 264",475,Parada Unidade de Saúde Potengi - N235,0.65,0.65,0.65,correspondencia_forte
+6893af5ee1bf55ac,"Avenida Itapetinga, 515",476,Parada João Chaves - N236,0.37,0.37,0.37,correspondencia_forte
+6d317f5ee1bf55ac,"Avenida Itapetinga, 337",478,Parada Taquaritinga - N238,0.83,0.83,0.83,correspondencia_forte
+6924deeee1bf55ac,"Avenida Itapetinga, 1142",480,Parada Curitiba - N240,0.69,0.69,0.69,correspondencia_forte
+17a894d7777ee1b3,Rua Prof. José Melquíades - Vila Militar Casa 14,45,Parada Distrito Naval - L045,15.07,15.07,15.07,correspondencia_forte
+60b3a363636ee5ac,"Praça Engenheiro Wilsom Miranda, 89",48,Parada Wilson Miranda - L048,1.56,1.56,1.56,correspondencia_forte
+1e3894d7777ee1b3,"Rua São João de Deus, 14",65,Parada Mercado do Peixe - L065,5.93,5.93,5.93,correspondencia_forte
+6c817363636ee5ac,"Praça Engenheiro Wilsom Miranda, 31",47,Parada Otoniel Menezes - L047,1.4,1.4,1.4,correspondencia_forte
+161924d7777ee1b3,Rua Prof. José Melquíades - oposto Vila Militar,46,Parada Josefa Sampaio - L046,3.05,3.05,3.05,correspondencia_forte
+6bf17363636ee5ac,"Rua Ulisses Caldas, 60 - Parada 7 de Setembro",142,Parada 07 de setembro - L142,6.6,6.6,6.6,correspondencia_forte
+120fe4d2d5af51b3,Rua Jaraguá,325,Parada Jaraguá - N085,76.75,76.75,76.75,revisao_manual
+68917363600f55ac,"Av. Gov. Antônio de Melo e Souza, 664",318,Parada Antônio Pires - N078,0.89,0.89,0.89,correspondencia_forte
+6928e363600f55ac,"Rua das Prímulas, 206",319,Parada Altamira Bastos - N079,0.91,0.91,0.91,correspondencia_forte
+6fe601b3600f55ac,"Rua das Prímulas, 352",320,Parada Alto da Torre - N080,0.44,0.44,0.44,correspondencia_forte
+689171b3600f55ac,Tv. Construtor Severino Bezerra,321,Parada Ilha das Flores - N081,0.27,0.27,0.27,correspondencia_forte
+6108e1b3600f55ac,Tv. Construtor Severino Bezerra,322,Parada Vista Bela - N082,96.36,96.36,96.36,revisao_manual
+6a44df52d002d77c,"Rua Cristais de Gelo, 42",324,Parada Canoeiros - N084,32.4,32.4,32.4,correspondencia_provavel
+6c80c6c2d00f55ac,"Rua Ulisses Caldas, 130 - Parada Vaz Gondim",141,Parada Vaz Gondim - L141,0.63,0.63,0.63,correspondencia_forte
+6108eee361b2d77c,"Rua Trairi, 363 - Praça Cívica",106,Parada Palácio dos Esportes - L106,0.23,0.23,0.23,correspondencia_forte
+6c84d361b1b2d77c,"Rua Apodi, 997",143,Parada Princesa Isabel - L143,4.53,4.53,4.53,correspondencia_forte
+6e5211beef5ee77c,Praça Augusto Severo,148,Parada Praça Augusto Severo Plataforma Museu - L148,10.63,10.63,10.63,correspondencia_forte
+6d34d2d1b1b2d77c,"Rua Potengi, 430 - Praça Cívica",102,Parada Praça Cívica - L102,1.31,1.31,1.31,correspondencia_forte
+6c84d2d1b1b2d77c,"Av. Prudente de Morais, 870",111,Parada Anísio Teixeira - L111,2.07,2.07,2.07,correspondencia_forte
+1f8fe56004141363,Natal,146,Parada Praça Augusto Severo Plataforma Zona Norte - L146,39.13,39.13,39.13,correspondencia_provavel
+1e30b0c004141363,"Av. Rio Branco, 759 - Parada IFRN Cidade Alta",238,Parada IFRN Cidade Alta - L238,22.53,22.53,22.53,correspondencia_forte
+68995f51b772deec,"Av. Deodoro da Fonseca, 279",126,Parada Manoel Dantas - L126,8.17,8.17,8.17,correspondencia_forte
+61017003600f55ac,Av. Sen. Salgado Filho - Praça de Potilândia,1652,Parada Potilândia - S272,0.74,0.74,0.74,correspondencia_forte
+6e53a5a1b00f55ac,"Av. Prudente de Morais, 4567",1784,Parada Morton Farias - S403,0.49,0.49,0.49,correspondencia_forte
+6890c5a1b00f55ac,"Av. Prudente de Morais, 4125",1785,Parada Verano - S404,1.02,1.02,1.02,correspondencia_forte
+6d34d771b00f55ac,"Av. Prudente de Morais, 3815",1787,Parada CEI - S406,0.61,0.61,0.61,correspondencia_forte
+6c87b771b00f55ac,"Av. Prudente de Morais, 3345",1790,Parada Orlando Garcia - S409,0.93,0.93,0.93,correspondencia_forte
+68921363636ee5ac,"Av. Prudente de Morais, 2841",124,Parada Souza Pinto - L124,8.86,8.86,8.86,correspondencia_forte
+60b21363636ee5ac,"Av. Prudente de Morais, 2357",122,Parada Georgino Avelino - L122,2.13,2.13,2.13,correspondencia_forte
+6d33a363636ee5ac,"Av. Prudente de Morais, 2133",121,Parada Virgílio Dantas - L121,3.37,3.37,3.37,correspondencia_forte
+61021363636ee5ac,"Av. Prudente de Morais, 1847",119,Parada Joaquim Fagundes - L119,6.35,6.35,6.35,correspondencia_forte
+6fe3a363636ee5ac,"Av. Prudente de Morais, 1231",116,Parada Ceará-Mirim - L116,0.98,0.98,0.98,correspondencia_forte
+6893a363636ee5ac,"Av. Prudente de Morais, 1001",114,Parada Apodi - L114,0.77,0.77,0.77,correspondencia_forte
+6a43a363636ee5ac,"Av. Prudente de Morais, 1000",115,Parada Palladio - L115,0.55,0.55,0.55,correspondencia_forte
+6bf3a363636ee5ac,"Av. Prudente de Morais, 1350",117,Parada Hospital da Polícia Militar - L117,32.37,32.37,32.37,correspondencia_provavel
+6e53a363636ee5ac,"Av. Prudente de Morais, 1742",118,Parada Alberto Maranhão - L118,4.49,4.49,4.49,correspondencia_forte
+69221363636ee5ac,"Av. Prudente de Morais, 2480",123,Parada Corpo de Bombeiros - L123,0.83,0.83,0.83,correspondencia_forte
+6a421363636ee5ac,"Av. Prudente de Morais, 2920",125,Parada Alberto Silva - L125,1.16,1.16,1.16,correspondencia_forte
+6928e6c3600f55ac,"Av. Prudente de Morais, 3458",1789,Parada Albino Fernandes Borges - S408,0.73,0.73,0.73,correspondencia_forte
+6e54dee3600f55ac,"Av. Prudente de Morais, 4150",1786,Parada Alliance - S405,0.56,0.56,0.56,correspondencia_forte
+6d30c5a3600f55ac,"Av. Prudente de Morais, 4588",1783,Parada Francisco Borges de Oliveira - S402,4.11,4.11,4.11,correspondencia_forte
+6108e1b2d00f55ac,Av. Sen. Salgado Filho - Centro Administrativo do Governo do Estado do RN,1653,Parada Centro Administrativo - S273,7.68,7.68,7.68,correspondencia_forte
+6d395002d00f55ac,"Av. Sen. Salgado Filho, 3450",1650,Parada Militão Chaves - S270,0.62,0.62,0.62,correspondencia_forte
+6e556f5ee1bf55ac,"Avenida Solange Nunes do Nascimento, 363",1024,Parada Divisão - O096,2.78,2.78,2.78,correspondencia_forte
+6c80c6c3641f55ac,"Avenida Solange Nunes do Nascimento, 259",1026,Parada Luiz Maranhão Filho - O098,4.53,4.53,4.53,correspondencia_forte
+6bf562d006c2deec,"Av. Rio Grande do Norte, 127",1045,Parada Piauí - O117,4.57,4.57,4.57,correspondencia_forte
+6fe0c6c3641f55ac,"Rua Igarassu, 33",1047,Parada Fazenda Nova - O119,0.36,0.36,0.36,correspondencia_forte
+6a48eeeee1bf55ac,"Avenida Rio Grande do Norte, 3a",1049,Parada Pernambuco - O121,0.79,0.79,0.79,correspondencia_forte
+6890c363636ee5ac,"Avenida Paraíba, 91",1058,Parada Paraíba - O130,0.68,0.68,0.68,correspondencia_forte
+6920c363636ee5ac,"Rua Conceição, 26",1059,Parada Conceição - O131,1.29,1.29,1.29,correspondencia_forte
+6e595eeee1bf55ac,"Av. Capitão-Mor Gouveia, 1550 - Terminal Rodoviário de Natal",1216,Parada Souza - O288,0.32,0.32,0.32,correspondencia_forte
+6a495eeee1bf55ac,"Av. Capitão-Mor Gouveia, 1240",1218,Parada Patos - O290,1.0,1.0,1.0,correspondencia_forte
+6d38e772d00f55ac,"Av. Capitão-Mor Gouveia, 2100",1219,Parada Degepol - O291,0.87,0.87,0.87,correspondencia_forte
+6fe56361b1b2d77c,"Rua dos Potiguares, 42",1852,Parada - 2 de Setembro S471,11.98,11.98,11.98,correspondencia_forte
+6bf56361b1b2d77c,"Rua São José de Mipibu, 1464",1853,Parada São José de Mipibu - S472,2.41,2.41,2.41,correspondencia_forte
+6a456361b1b2d77c,"Rua dos Potiguares, 2347",1855,Parada Rômulo Jorge - S474,0.74,0.74,0.74,correspondencia_forte
+68956361b1b2d77c,"Avenida Amintas Barros, 1988",1837,Parada José Aurino Rocha - S456,45.27,45.27,45.27,correspondencia_provavel
+60b56361b1b2d77c,"Av. Nascimento de Castro, 1615",1845,Parada Cícero Pinto - S464,10.42,10.42,10.42,correspondencia_forte
+61056361b1b2d77c,"Av. Nascimento de Castro, 1307",1846,Parada Alice Grilo - S465,0.98,0.98,0.98,correspondencia_forte
+1571095366cf51b3,"Av. Nascimento de Castro, 9999",1220,Parada Martins Correia - O293,4.23,4.23,4.23,correspondencia_forte
+689215a2d1b2d77c,"Avenida Interventor Mário Câmara, 1792",1152,Parada 19 de Março - O224,2.54,2.54,2.54,correspondencia_forte
+692215a2d1b2d77c,"Av. Interventor Mário Câmara, 1825",1151,Parada Baraúnas - O223,1.71,1.71,1.71,correspondencia_forte
+610215a2d1b2d77c,"Avenida Interventor Mário Câmara, 1641",208,Parada Leão Veloso - L208,8.17,8.17,8.17,correspondencia_forte
+6c83a5a2d1b2d77c,"Rua dos Canindés, 1483",206,Parada 23 de Agosto - L206,153.74,153.74,153.74,reciproca_distante_nao_associar
+68921f51b00f55ac,"Av. Pres. Bandeira, 683",219,Parada 22 de Agosto - L219,0.69,0.69,0.69,correspondencia_forte
+61017f51b00f55ac,"Av. Pres. Bandeira, 489",221,Parada Coronel Estevam Plataforma Zona Leste - L221,0.85,0.85,0.85,correspondencia_forte
+6fe602d2d00f55ac,"Av. Cel. Estevam, 193",159,Parada Brasília - L159,1.09,1.09,1.09,correspondencia_forte
+6924d2d0000f55ac,"Av. Deodoro da Fonseca, 955 - Viaduto do Baldo",135,Parada Mermoz - L135,0.66,0.66,0.66,correspondencia_forte
+6bf21ee3600f55ac,Rua Mermoz - Viaduto do Baldo,155,Parada Viaduto do Baldo - L155,8.45,8.45,8.45,correspondencia_forte
+10d1095366cf51b3,"Rua Fonseca e Silva, 245",166,Parada Dom Pedro II Plataforma Rafael Fernandes - L166,3.89,3.89,3.89,correspondencia_forte
+6c80c772d00f55ac,"Rua Amaro Barreto, 1274 - Parada Luiz Dutra",209,Parada Luiz Dutra - L209,0.94,0.94,0.94,correspondencia_forte
+61060773600f55ac,"Av. Pres. Bandeira, 542",220,Parada Coronel Estevam Plataforma Zona Sul - L220,6.02,6.02,6.02,correspondencia_forte
+69217773600f55ac,"Av. Pres. Bandeira, 638",218,Parada Canindés - L218,0.61,0.61,0.61,correspondencia_forte
+60b8e362deef55ac,"Rua Pastor Antônio Andrade, 155",203,Parada 8 de Junho - L203,135.45,135.45,135.45,reciproca_distante_nao_associar
+6d33a5a2d1b2d77c,"Avenida Interventor Mário Câmara, 1652",207,Parada 10 de Junho - L207,8.17,8.17,8.17,correspondencia_forte
+60b215a2d1b2d77c,"Av. Interventor Mário Câmara, 1800 - Praça Zamenhof",1150,Parada 27 de Novembro - O222,3.05,3.05,3.05,correspondencia_forte
+6e595eef5f5ee77c,"Av. Antônio Basílio, 1402",1221,Parada José Fernandes - O294,5.01,5.01,5.01,correspondencia_forte
+6c87b361b1b2d77c,"Av. Antônio Basílio, 1860",1850,Parada Brandão - S469,86.06,86.06,86.06,revisao_manual
+6e57b361b1b2d77c,"Rua dos Potiguares, 58",1187,Parada APAE - O259,3.58,3.58,3.58,correspondencia_forte
+60b8e2d1b00f55ac,"Avenida Miguel Castro, 2370b",1185,Parada Virgílio Trindade - O257,0.77,0.77,0.77,correspondencia_forte
+6d360361b00f55ac,"Rua dos Potiguares, 2479",1184,Parada Lima e Silva - O256,0.84,0.84,0.84,correspondencia_forte
+6fe17361b00f55ac,"Rua dos Potiguares, 2566",1182,Parada Jardim Brasília - O254,0.93,0.93,0.93,correspondencia_forte
+6fe3a6c3641f55ac,"Av. Jerônimo Câmara, 1427",1222,Parada Olímpio de Moura - O295,2.88,2.88,2.88,correspondencia_forte
+116e58e1b4141363,"Av. Jerônimo Câmara, 1002",1223,Parada Abílio Deodato do Nascimento - O296,2.41,2.41,2.41,correspondencia_forte
+6bf3a6c3641f55ac,"Av. Jerônimo Câmara, 831",1224,Parada Tupinambá - O297,50.96,50.96,50.96,revisao_manual
+610952d3600f55ac,"Av. Capitão-Mor Gouveia, 1635 - Terminal Rodoviário de Natal",1217,Parada Rodoviária - O289,0.48,0.48,0.48,correspondencia_forte
+6fe17363600f55ac,"Avenida Rio Grande do Sul, 922",1072,Parada Porto Alegre - O144,0.82,0.82,0.82,correspondencia_forte
+6a49577ee1bf55ac,"Rua Gramado, 52",1071,Parada Gramado - O143,0.85,0.85,0.85,correspondencia_forte
+6fe3a5a2d1b2d77c,"Avenida Paraíba, 130",1057,Parada Cajazeiras - O129,2.26,2.26,2.26,correspondencia_forte
+68917413600f55ac,"Avenida Rio Grande do Norte, 40",1050,Parada Macaíba - O122,0.41,0.41,0.41,correspondencia_forte
+6898e2d3600f55ac,"Avenida Rio Grande do Norte, 62",1048,Parada Recife - O120,1.04,1.04,1.04,correspondencia_forte
+6a4562d006c2deec,"Av. Rio Grande do Norte, 122",1046,Parada Perimetral Sul - O118,9.39,9.39,9.39,correspondencia_forte
+6e50c6c3641f55ac,"Avenida Solange Nunes do Nascimento, 254",1027,Parada Norte - O099,4.1,4.1,4.1,correspondencia_forte
+6d34d1b2deef55ac,"Avenida Solange Nunes do Nascimento, 350",1025,Parada Poeta Pedro Jacob de Medeiros - O097,6.71,6.71,6.71,correspondencia_forte
+6a41777ee1bf55ac,"Rua Monte Calvo, 870",1029,Parada Solange Nunes do Nascimento - O101,0.23,0.23,0.23,correspondencia_forte
+6924d6c2d00f55ac,"Avenida Ceará, 11",1061,Parada Fortaleza - O133,0.42,0.42,0.42,correspondencia_forte
+6e54d002d00f55ac,"Avenida Ceará, 75",1062,Parada Icó - O134,0.19,0.19,0.19,correspondencia_forte
+6d37b002d00f55ac,"Avenida Rio Grande do Sul, 103a",1068,Parada Luís Gomes - O140,0.51,0.51,0.51,correspondencia_forte
+6a47b6c2d00f55ac,"Rua Gramado, 52",1070,Parada Campina Grande - O142,0.45,0.45,0.45,correspondencia_forte
+6a456363600f55ac,"Avenida Rio Grande do Sul, 922",1073,Parada São Francisco - O145,0.41,0.41,0.41,correspondencia_forte
+60b21f53600f55ac,"Av. Coronel Estevam, 4149",1135,Parada CEMURE - O207,0.2,0.2,0.2,correspondencia_forte
+60b4d1b1b00f55ac,"Av. Coronel Estevam, 3749",1136,Parada Tiradentes - O208,0.72,0.72,0.72,correspondencia_forte
+6bf565a1b00f55ac,"Av. Coronel Estevam, 2267",1138,Parada INSS Nazaré - O210,0.67,0.67,0.67,correspondencia_forte
+692956c1b00f55ac,"Av. Coronel Estevam, 3415",1140,Parada Ary Barroso - O212,1.19,1.19,1.19,correspondencia_forte
+6922177ee1bf55ac,"Av. Coronel Estevam, 3101",1142,Parada Amintas Barros - O214,4.57,4.57,4.57,correspondencia_forte
+6bf8e6cee1bf55ac,"Av. Coronel Estevam, 2911",1143,Parada José Moura dos Santos - O215,4.29,4.29,4.29,correspondencia_forte
+60b0cf5ee1bf55ac,"Av. Coronel Estevam, 2077",1145,Parada Floresta - O217,0.91,0.91,0.91,correspondencia_forte
+6e53aeeee1bf55ac,"Av. Coronel Estevam, 1789",1147,Parada Lia Campos - O219,0.49,0.49,0.49,correspondencia_forte
+6e5602d2d00f55ac,"Avenida Coronel Estevam, 1993",164,Parada Augusto Monteiro - L164,0.76,0.76,0.76,correspondencia_forte
+6a48e2d2d00f55ac,"Avenida Coronel Estevam, 1760",163,Parada Presidente Mascarenhas - L163,0.34,0.34,0.34,correspondencia_forte
+6a48e6cee1bf55ac,"Av. Cel. Estevam, 645",162,Parada Presidente Sarmento - L162,0.31,0.31,0.31,correspondencia_forte
+6100cf5ee1bf55ac,"Av. Cel. Estevam, 1017",161,Parada José Bento - L161,4.6,4.6,4.6,correspondencia_forte
+6fe3aeeee1bf55ac,"Av. Cel. Estevam, 433 - Parada Centro Clínico da PM",160,Parada Central do Cidadão Alecrim - L160,0.72,0.72,0.72,correspondencia_forte
+60b4d1b2deef55ac,Rua Olinto Meira - Viaduto do Baldo,136,Parada Ernani da Silveira - L136,4.5,4.5,4.5,correspondencia_forte
+10d0b3a2d77415a3,"Rua Olinto Meira, 1036",157,Parada Segundo Wanderley - L157,6.43,6.43,6.43,correspondencia_forte
+6928e362deef55ac,"Rua Olinto Meira, 1190",158,Parada Joaquim das Virgens - L158,1.93,1.93,1.93,correspondencia_forte
+6924d1b2deef55ac,"Rua dos Canindés, 1308",202,Parada Presidente Quaresma - L202,143.11,143.11,143.11,reciproca_distante_nao_associar
+6bf21f52d00f55ac,"Rua dos Caicós, 1807",226,Parada Joaquim Honório - L226,0.8,0.8,0.8,correspondencia_forte
+6d395f52d00f55ac,"Rua dos Caicós, 1923",1148,Parada Teodósio Paiva - O220,0.92,0.92,0.92,correspondencia_forte
+68956ee2d00f55ac,"Av. Antônio Basílio, 787",1149,Parada Luís Soares - O221,0.96,0.96,0.96,correspondencia_forte
+6e53aee2d00f55ac,"Av. Coronel Estevam, 2086",1144,Parada Vicente Feola - O216,0.55,0.55,0.55,correspondencia_forte
+60b95ee2d00f55ac,"Av. Coronel Estevam, 3172",1141,Parada Raimundo Filgueira - O213,0.98,0.98,0.98,correspondencia_forte
+6d37b2d3600f55ac,"Av. Coronel Estevam, 3418",1139,Parada Miguel Castro - O211,0.91,0.91,0.91,correspondencia_forte
+6a43a2d3600f55ac,"Av. Coronel Estevam, 3664",1137,Parada Marcos Falcão - O209,1.23,1.23,1.23,correspondencia_forte
+60b8e77ee1bf55ac,"Travessa Santa Maria, 10",1069,Parada Santa Maria - O141,0.55,0.55,0.55,correspondencia_forte
+6c8566cee1bf55ac,"Avenida Rio Grande do Sul, 207",1067,Parada DETRAN - O139,17.39,17.39,17.39,correspondencia_forte
+6fe4d2d2d00f55ac,"Avenida Ceará, 70",1063,Parada Jaguaribe - O135,0.18,0.18,0.18,correspondencia_forte
+6108eeeee1bf55ac,"Avenida Ceará, 3",1064,Parada Rio Grande do Norte - O136,1.11,1.11,1.11,correspondencia_forte
+6103a6c2d412d77c,"Rua Monte Calvo, 373",1028,Parada - O100,15.73,15.73,15.73,correspondencia_forte
+6fe60eeee1bf55ac,"Rua Bom Pastor, 56",1190,Parada Bom Pastor - O262,0.95,0.95,0.95,correspondencia_forte
+6a4562d2d00f55ac,"Rua Bom Pastor, 1178b",1193,Parada 22 Novembro - O265,0.58,0.58,0.58,correspondencia_forte
+60b0c2d2d00f55ac,"Rua Bom Pastor, 1138",1194,Parada Cemitério do Bom Pastor - O266,1.04,1.04,1.04,correspondencia_forte
+6bf7b362d00f55ac,"Rua Bom Pastor, 120",1197,Parada Raimundo Filgueira - O269,0.38,0.38,0.38,correspondencia_forte
+60b17362d00f55ac,"Rua Bom Pastor, 4579",1198,Parada 02 de Janeiro - O270,0.59,0.59,0.59,correspondencia_forte
+6e5561b2d00f55ac,"Rua Santa Tereza, 9",1234,Parada José Neves - O307,0.75,0.75,0.75,correspondencia_forte
+6923a1b2d00f55ac,"Rua Manoel Miranda, 2595a",1235,Parada Osório Tenório - O308,0.45,0.45,0.45,correspondencia_forte
+6c821002d00f55ac,"Avenida Antônio Basílio, 2326",1238,Parada 13 de Novembro - O311,0.49,0.49,0.49,correspondencia_forte
+6fe95002d00f55ac,"Rua Doutor Manoel Miranda, 1951",1240,Parada Pastor Pires - O313,1.27,1.27,1.27,correspondencia_forte
+6a47b412d00f55ac,"Rua dos Paiatis, 1927",1241,Parada 30 de Março - O314,47.78,47.78,47.78,correspondencia_provavel
+6104d1b1b00f55ac,"Rua dos Paiatis, 1854",1243,Parada Cariolando - O316,65.64,65.64,65.64,revisao_manual
+6a4565a1b00f55ac,"Rua dos Paiatis, 1785",1244,Parada 12 de Novembro - O317,0.83,0.83,0.83,correspondencia_forte
+60b956c1b00f55ac,"Rua dos Paiatis, 1745",1246,Parada 11 de Novembro - O319,0.58,0.58,0.58,correspondencia_forte
+60b2177ee1bf55ac,"Rua Pres. Leão Veloso, 508",228,Parada 13 de Junho - L228,0.9,0.9,0.9,correspondencia_forte
+6898e2d2d00f55ac,"Rua Coronel José Bernardo, 1351 - Viaduto do Baldo",156,Parada Praça Marquês de Tamandaré - L156,0.6,0.6,0.6,correspondencia_forte
+60b0c5a3600f55ac,"Rua Fonseca e Silva, 195 - Igreja de São Pedro",165,Parada Dom Pedro II Plataforma Tocantins - L165,0.81,0.81,0.81,correspondencia_forte
+6d30c772d00f55ac,"Rua Doutor Manoel Miranda, 189",210,Parada Praça Gentil Ferreira - L210,0.56,0.56,0.56,correspondencia_forte
+6fe4d6c2d00f55ac,"Rua Dr. Manoel Miranda, 658",224,Parada 21 de Agosto - L224,0.76,0.76,0.76,correspondencia_forte
+6d356f52d00f55ac,"Rua Dr. Manoel Miranda, 1080",225,Parada 12 de Junho - L225,0.2,0.2,0.2,correspondencia_forte
+6a421f52d00f55ac,"Rua dos Paiatis, 1760",1247,Parada 1º de Abril - O320,3.61,3.61,3.61,correspondencia_forte
+6c895f52d00f55ac,"Avenida 11, 1796",1245,Parada 31 de Março - O318,0.82,0.82,0.82,correspondencia_forte
+69256ee2d00f55ac,"Rua dos Paiatis, 1808",1242,Parada São Geraldo - O315,0.75,0.75,0.75,correspondencia_forte
+610561b2deef55ac,"Rua Doutor Manoel Miranda, 1958",1239,Parada Coqueiral - O312,1.98,1.98,1.98,correspondencia_forte
+6d37b1b2deef55ac,"Rua Doutor Manoel Miranda, 2322",1237,Parada Manoel Miranda - O310,2.23,2.23,2.23,correspondencia_forte
+60b561b2deef55ac,"Rua Doutor Manoel Miranda, 2554",1236,Parada 29 de Março - O309,7.67,7.67,7.67,correspondencia_forte
+60b3af5ee1bf55ac,"Rua Bom Pastor, 122",1199,Parada Igreja do Bom Pastor - O271,0.55,0.55,0.55,correspondencia_forte
+6894deeee1bf55ac,"Rua Bom Pastor, 118A",1196,Parada Ferreiro Velho - O268,0.93,0.93,0.93,correspondencia_forte
+6104deeee1bf55ac,"Rua Bom Pastor, 1136",1195,Parada Poeta Camões - O267,1.07,1.07,1.07,correspondencia_forte
+6e556eeee1bf55ac,"Rua Bom Pastor, 1184",1192,Parada 23 de Março - O264,0.56,0.56,0.56,correspondencia_forte
+6a456eeee1bf55ac,"Rua Tenente Petronilo Diogo Silva, 1",1191,Parada Petronilo Diogo da Silva - O263,0.82,0.82,0.82,correspondencia_forte
+6893a5aee1bf55ac,"Avenida Perimetral Sul, 116",1065,Parada 10 de Dezembro - O137,31.54,31.54,31.54,correspondencia_provavel
+6c88e5aee1bf55ac,"Avenida Ceará, 90a",1066,Parada Ceará - O138,6.19,6.19,6.19,correspondencia_forte
+6898e6c2d00f55ac,"Av. Capitão-Mor Gouveia, 1484",1820,Parada SESI - S439,0.93,0.93,0.93,correspondencia_forte
+6c860f52d00f55ac,"Av. Capitão-Mor Gouveia, 2461",1819,Parada Anísio de Souza - S438,0.97,0.97,0.97,correspondencia_forte
+69217f52d00f55ac,"Av. Capitão-Mor Gouveia, 3578",1818,Parada Mandacaru - S437,0.43,0.43,0.43,correspondencia_forte
+6928eee3600f55ac,"Av. Prudente de Morais, 5400",1778,Parada DED - S398,0.9,0.9,0.9,correspondencia_forte
+60b7b2d1b00f55ac,"Avenida Prudente de Morais, 5823",1777,Parada Raimundo Chaves - S397,0.85,0.85,0.85,correspondencia_forte
+6d3172d1b00f55ac,"Avenida Prudente de Morais, 80",1775,Parada Santa Tereza D'Ávila - S395,0.13,0.13,0.13,correspondencia_forte
+6a417411b00f55ac,"Avenida Prudente de Morais, 5883",1776,Parada Madre Vasconcelos - S396,0.3,0.3,0.3,correspondencia_forte
+61095411b00f55ac,"Av. Prudente de Morais, 5163",1781,Parada Arena das Dunas - S400,0.56,0.56,0.56,correspondencia_forte
+6fe4d2d1b00f55ac,"Av  Miguel Castro, 1189",1828,Parada Complexo Tático - S447,19.75,19.75,19.75,correspondencia_forte
+61060771b00f55ac,"Av. Jerônimo Câmara, 1237",1821,Parada Joaquim Victor de Holanda - S440,0.84,0.84,0.84,correspondencia_forte
+1e3104d775aee413,"Av. Jerônimo Câmara, 1805",1822,Parada Xingu - S441,48.65,48.65,48.65,correspondencia_provavel
+6c817771b00f55ac,"Av. Jerônimo Câmara, 1749",1823,Parada Tororós - S442,22.86,22.86,22.86,correspondencia_forte
+6bf95771b00f55ac,"Av. Jerônimo Câmara, 1493",1824,Parada Joaquim Torres - S443,41.8,41.8,41.8,correspondencia_provavel
+6bf2177ee1bf55ac,Mário Câmara N/S,1367,Parada Mário Câmara - O442,0.78,0.78,0.78,correspondencia_forte
+6d38e6cee1bf55ac,Manoel Felipe N/S,1368,Parada Manoel Felipe Plataforma Zona Sul - O443,0.75,0.75,0.75,correspondencia_forte
+6893af52d00f55ac,Rocha Pombo N/S,1861,Parada Rocha Pombo Plataforma Zona Sul - S480,0.9,0.9,0.9,correspondencia_forte
+61021eeee1bf55ac,Aurora N/S,1860,Parada Aurora Plataforma Zona Sul - S479,1.15,1.15,1.15,correspondencia_forte
+6107b2d2d00f55ac,Romualdo Galvão N/S,1859,Parada Romualdo Galvão - S478,0.79,0.79,0.79,correspondencia_forte
+6e58e2d2d00f55ac,"Av. Bernardo Vieira, 4000 - Midway Mall",1858,Parada Salgado Filho - S477,0.88,0.88,0.88,correspondencia_forte
+6bf17362d00f55ac,"Av. Sen. Salgado Filho, 1680",1659,Parada ITC - S279,0.75,0.75,0.75,correspondencia_forte
+60b4d1b2d00f55ac,"Av. Sen. Salgado Filho, 1788",1657,Parada Portugal Center - S277,0.42,0.42,0.42,correspondencia_forte
+6fe3a1b2d00f55ac,"Av. Sen. Salgado Filho, 2070",1656,Parada João Damasceno - S276,0.15,0.15,0.15,correspondencia_forte
+6fe56773600f55ac,"Av. Sen. Salgado Filho, 2077",1655,Parada Igreja Universal - S275,0.49,0.49,0.49,correspondencia_forte
+6bf21773600f55ac,"Av. Sen. Salgado Filho, 1773",1658,Parada Saudade - S278,0.93,0.93,0.93,correspondencia_forte
+6e50c773600f55ac,"Av. Sen. Salgado Filho, 1601",1660,Parada Faculdade de Odontologia - S280,1.13,1.13,1.13,correspondencia_forte
+6bf4d6c3600f55ac,"Av. Antônio Basílio, 3974",1847,Parada Júlio Resende - S466,5.33,5.33,5.33,correspondencia_forte
+6d3602d1b00f55ac,"Av. Bernardo Vieira, 4165 - IFRN campus Central",230,Parada Rui Barbosa - L230,11.59,11.59,11.59,correspondencia_forte
+6d34df53600f55ac,"Av. Bernardo Vieira, 3921 - Midway Mall",231,Parada Midway Mall - L231,2.78,2.78,2.78,correspondencia_forte
+6fe0cf53600f55ac,Prudente de Morais S/N,232,Parada Prudente de Morais - L232,0.41,0.41,0.41,correspondencia_forte
+6a44dee3600f55ac,Aurora S/N,233,Parada Aurora Plataforma Zona Norte - L233,1.22,1.22,1.22,correspondencia_forte
+68960ee3600f55ac,Rocha Pombo S/N,234,Parada Rocha Pombo Plataforma Zona Norte - L234,0.33,0.33,0.33,correspondencia_forte
+6c860361b00f55ac,Manoel Felipe S/N,235,Parada Manoel Felipe Plataforma Zona Norte - L235,0.41,0.41,0.41,correspondencia_forte
+6d34d2d1b00f55ac,Caicós S/N,236,Parada Caicós - L236,0.79,0.79,0.79,correspondencia_forte
+6d30ceeee1bf55ac,"Rua Belém Câmara, 16b",1032,Parada Augusto Calheiro - O104,3.19,3.19,3.19,correspondencia_forte
+60b212d2d00f55ac,"Avenida Norte, 145",1034,Parada Santa Célia - O106,10.6,10.6,10.6,correspondencia_forte
+60b4d361b00f55ac,Manoel Miranda S/N,1365,Parada Manoel Miranda - O440,0.75,0.75,0.75,correspondencia_forte
+6bf211b2d00f55ac,Paiatis S/N,1363,Parada Paiatis Plataforma Zona Norte - O438,0.75,0.75,0.75,correspondencia_forte
+6d38e1b2d00f55ac,Ipanema S/N,1362,Parada Ipanema Plataforma Zona Norte - O437,0.55,0.55,0.55,correspondencia_forte
+6a421eeee1bf55ac,"Av. Felizardo Firmino Moura, 2111",1146,Parada Adriano Nobre - O218,0.83,0.83,0.83,correspondencia_forte
+6a47b2d2d00f55ac,"Av. Felizardo Firmino Moura, 1828",1180,Parada 23 de Novembro- O252,0.92,0.92,0.92,correspondencia_forte
+60b952d2d00f55ac,"Av. Felizardo Firmino Moura, 3600",1181,Parada Mosquito - O253,1.22,1.22,1.22,correspondencia_forte
+6a460f5ee1bf55ac,"Av. Felizardo Firmino Moura, 601",1225,Parada Compal - O298,0.61,0.61,0.61,correspondencia_forte
+61060f5ee1bf55ac,"Rua Jandira, 801",1226,Parada Jandira - O299,1.04,1.04,1.04,correspondencia_forte
+6e521f5ee1bf55ac,Ipanema N/S,1361,Parada Ipanema Plataforma Zona Sul - O436,2.13,2.13,2.13,correspondencia_forte
+68921f5ee1bf55ac,Paiatis N/S,1364,Parada Paiatis Plataforma Zona Sul - O439,1.08,1.08,1.08,correspondencia_forte
+6890cee2d00f55ac,Paianazes N/S,1366,Parada Paianazes - O441,1.72,1.72,1.72,correspondencia_forte
+6c87b6cee1bf55ac,"Rua Santa Célia, 172",1037,Parada 12 de Dezembro - O109,5.49,5.49,5.49,correspondencia_forte
+6c8216cee1bf55ac,"Rua Belém Câmara, 291",1036,Parada 3 de Março - O108,6.68,6.68,6.68,correspondencia_forte
+6bf7beeee1bf55ac,"Av. Capitão-Mor Gouveia, 960",1211,Parada 17 de Novembro - O283,0.29,0.29,0.29,correspondencia_forte
+6927beeee1bf55ac,"Av. Capitão-Mor Gouveia, 1122",1213,Parada CAERN Zona Oeste - O285,0.5,0.5,0.5,correspondencia_forte
+6d360eeee1bf55ac,"Av. Capitão-Mor Gouveia, 1136",1214,Parada 27 de Março - O286,0.77,0.77,0.77,correspondencia_forte
+6890c6cee1bf55ac,"Av. Capitão-Mor Gouveia, 875",1212,Parada Barão de Mauá - O284,0.17,0.17,0.17,correspondencia_forte
+6e50c412d00f55ac,"Rua Doutor Mario Negócio, 2277",1256,Parada Luis Sampaio - O329,1.61,1.61,1.61,correspondencia_forte
+6104d5a2d00f55ac,"Rua Doutor Mario Negócio, 2015",1254,Parada 3 de Abril - O327,0.59,0.59,0.59,correspondencia_forte
+6bf215a2d00f55ac,"Rua Doutor Mario Negócio, 1939",1252,Parada 9 de Novembro - O325,0.22,0.22,0.22,correspondencia_forte
+6100c5a2d00f55ac,"Rua Doutor Mario Negócio, 1885",1250,Parada 02 de Abril - O323,1.04,1.04,1.04,correspondencia_forte
+68956772d00f55ac,"Rua Pres. Leão Veloso, 364",1248,Parada Pegas - O321,0.97,0.97,0.97,correspondencia_forte
+1161095366cf51b3,"Rua Fonseca e Silva, 411 - Instituto Padre Miguelinho",168,Parada Padre Miguelinho Plataforma Alberto Gomes - L168,7.15,7.15,7.15,correspondencia_forte
+6e5171b3600f55ac,"Rua Dr. Mario Negócio, 1453 - Parada Picolé",222,Parada João Carlos - L222,4.66,4.66,4.66,correspondencia_forte
+6898e1b3600f55ac,"Rua Doutor Mario Negócio, 1638",223,Parada 11 de Junho - L223,2.24,2.24,2.24,correspondencia_forte
+6bf60ee2d00f55ac,"Rua Doutor Mario Negócio, 1742",1249,Parada 10 de Novembro - O322,0.78,0.78,0.78,correspondencia_forte
+61056ee2d00f55ac,"Rua Doutor Mario Negócio, 1894",1251,Parada Feliciano do Nascimento - O324,0.77,0.77,0.77,correspondencia_forte
+6d32177ee1bf55ac,"Rua Doutor Mario Negócio, 1988",1253,Parada Napoleão Medeiros Sobrinho - O326,32.71,32.71,32.71,correspondencia_provavel
+689956cee1bf55ac,"Rua Doutor Mario Negócio, 2064",1255,Parada Tomaz Xavier - O328,1.01,1.01,1.01,correspondencia_forte
+6c80cf5ee1bf55ac,"Rua Doutor Mario Negócio, 2127",1257,Parada Francisco Coelho - O330,0.86,0.86,0.86,correspondencia_forte
+6927b6cee1b2d77c,"Av. Bernardo Vieira, 4206",1857,Parada Igreja do Nazareno - S476,9.46,9.46,9.46,correspondencia_forte
+692176c2d002d77c,"Av. Rui Barbosa, 855",196,Parada Unicat - L196,7.68,7.68,7.68,correspondencia_forte
+6bf956c2d00f55ac,"Av. Industrial João Francisco da Mota, 2252",1258,Parada Luiz XV - O331,0.95,0.95,0.95,correspondencia_forte
+61056f52d00f55ac,"Av. Industrial João Francisco da Mota, 3460",1260,Parada Henrique de Coimbra - O333,0.61,0.61,0.61,correspondencia_forte
+6a43af52d00f55ac,"Av. Industrial João Francisco da Mota, 202",1263,Parada Estevam Machado - O336,1.17,1.17,1.17,correspondencia_forte
+6c88ef52d00f55ac,"Av. Industrial João Francisco da Mota, 3463",1264,Parada Nossa Senhora da Glória - O337,0.56,0.56,0.56,correspondencia_forte
+6c821003600f55ac,"Avenida Interventor Mário Câmara, 239",1163,Parada Jerônimo Câmara - O235,0.21,0.21,0.21,correspondencia_forte
+6fe0c003600f55ac,"Rua Professor Pedro Alexandrino, 3",1161,Parada Luiz Cúrcio Cabral - O233,0.9,0.9,0.9,correspondencia_forte
+6a44d413600f55ac,"Avenida Miguel Castro, 5",1159,Parada 25 de Novembro - O231,0.32,0.32,0.32,correspondencia_forte
+61060413600f55ac,"Avenida Amintas Barros, 1580",1157,Parada 20 de Março - O229,0.34,0.34,0.34,correspondencia_forte
+6894d5a3600f55ac,"Avenida Amintas Barros, 2472",1836,Parada José Claudinho Leite - S455,0.93,0.93,0.93,correspondencia_forte
+60b605a3600f55ac,"Avenida Amintas Barros, 2952",1834,Parada Joaquim Victor de Holanda - S453,0.96,0.96,0.96,correspondencia_forte
+6c80cee3600f55ac,"Rua Morais Navarro, 2082",1826,Parada Quartier - S445,0.77,0.77,0.77,correspondencia_forte
+6bf602d1b00f55ac,"Av. Miguel Castro, 2548",1829,Parada Marcílio Furtado - S448,0.85,0.85,0.85,correspondencia_forte
+689172d1b00f55ac,"Av. Miguel Castro, 1102",1831,Parada Edgar Barbosa - S450,0.67,0.67,0.67,correspondencia_forte
+6d3602d2d00f55ac,"Av. Industrial João Francisco da Mota, 5934",1265,Parada Potycret - O338,0.91,0.91,0.91,correspondencia_forte
+6fe8e2d2d00f55ac,"Av. Industrial João Francisco da Mota, 1601",1262,Parada Aristófanes Fernandes - O335,0.83,0.83,0.83,correspondencia_forte
+60b60362d00f55ac,"Av. Industrial João Francisco da Mota, 1900",1261,Parada Célio Petrovich - O334,0.94,0.94,0.94,correspondencia_forte
+6893a2d3600f55ac,"Rua Luiz XV, 371",1271,Parada Monteiro Silva - O344,0.81,0.81,0.81,correspondencia_forte
+6e595362d00f55ac,"Rua Luiz XV, 258",1272,Parada Mira Torres - O345,0.98,0.98,0.98,correspondencia_forte
+6897b1b2d00f55ac,"Rua Luiz XV, 275",1273,Parada Norte - O346,1.21,1.21,1.21,correspondencia_forte
+6c80c1b2d00f55ac,"Rua Alto da Bela Vista, 585",1274,Parada Tomé de Souza - O347,0.41,0.41,0.41,correspondencia_forte
+6d317ee416c2d6cc,"Rua São Bento, 437",1275,Parada Gutemberg Freire - O348,3.36,3.36,3.36,correspondencia_forte
+6bf565a2d00f55ac,"Avenida Apipucos, 629",1276,Parada Buriti - O349,0.13,0.13,0.13,correspondencia_forte
+6893a002d00f55ac,"Rua São Bento, 809",1279,Parada São Bento - O352,0.99,0.99,0.99,correspondencia_forte
+610215a2d00f55ac,"Rua Tomé de Souza, 61",1281,Parada 7 de Novembro - O354,0.78,0.78,0.78,correspondencia_forte
+6d395413600f55ac,"Rua Tomé de Souza, 402",1282,Parada Alfredo Edetrudes - O355,0.74,0.74,0.74,correspondencia_forte
+60b60f51b00f55ac,"Rua dos Pegas, 1991",1369,Parada 10 de Outubro - O444,0.57,0.57,0.57,correspondencia_forte
+6a417ee3600f55ac,"Av. Prudente de Morais, 5050",1782,Parada Angicos - S401,0.91,0.91,0.91,correspondencia_forte
+6c87b5a2d1b2d77c,"Av. Hermes da Fonseca, 1230",92,Parada Esmeralda - L092,0.84,0.84,0.84,correspondencia_forte
+6e57b5a2d1b2d77c,"Av. Hermes da Fonseca, 1306",94,Parada Museu Câmara Cascudo - L094,0.25,0.25,0.25,correspondencia_forte
+6fe7b5a2d1b2d77c,"Av. Hermes da Fonseca, 1582",96,Parada Alexandrino de Alencar - L096,1.69,1.69,1.69,correspondencia_forte
+6bf7b5a2d1b2d77c,"Av. Hermes da Fonseca, 1560",99,Parada Bernardo Vieira - L099,6.82,6.82,6.82,correspondencia_forte
+1610b8ef577ee1b3,"Av. Sen. Salgado Filho, 1611",1661,Parada UnP Salgado Filho - S281,4.75,4.75,4.75,correspondencia_forte
+60b8e2d1b1b2d77c,"Av. Hermes da Fonseca, 1551",98,Parada Hospital Walfredo Gurgel - L098,33.01,33.01,33.01,correspondencia_provavel
+6e58e002d1b2d77c,"Av. Hermes da Fonseca, 1735",97,Parada Nossa Senhora de Lourdes - L097,17.12,17.12,17.12,correspondencia_forte
+6fe8e002d1b2d77c,"Av. Hermes da Fonseca, 1411",95,Parada Hospital de Guarnição - L095,1.04,1.04,1.04,correspondencia_forte
+6bf8e002d1b2d77c,"Av. Hermes da Fonseca, 1317",93,Parada Oliveira Galvão - L093,0.53,0.53,0.53,correspondencia_forte
+6bf215a2d1b2d77c,"Avenida Interventor Mário Câmara, 2081",1154,Parada Nascimento de Castro - O226,4.79,4.79,4.79,correspondencia_forte
+6a4215a2d1b2d77c,"Avenida Interventor Mário Câmara, 2042a",1153,Parada 26 de Novembro - O225,23.26,23.26,23.26,correspondencia_forte
+6fe215a2d1b2d77c,"Avenida Interventor Mário Câmara, 2106",1155,Parada Elizabete - O227,1.59,1.59,1.59,correspondencia_forte
+6e53a5a2d1b2d77c,"Avenida Interventor Mário Câmara, 2249 B",1158,Parada Centro de Oncologia da LIGA - O230,1.55,1.55,1.55,correspondencia_forte
+6897b363636ee5ac,"Av  Miguel Castro, 1551 - DER-RN",1827,Parada DER - S446,18.49,18.49,18.49,correspondencia_forte
+1f81060f5f5772d3,"Av. Interventor Mário Câmara, 2660",1167,Parada Manoel Ferreira Filho - O239,56.3,56.3,56.3,revisao_manual
+13bd321f5f5772d3,"Av. Interventor Mário Câmara, 2450",1168,Parada Xavier Fernandes - O240,23.02,23.02,23.02,correspondencia_forte
+120d321f5f5772d3,"Av. Interventor Mário Câmara, 630",1169,Parada Belo Monte - O241,21.28,21.28,21.28,correspondencia_forte
+6d356f52d002d77c,"Avenida Interventor Mário Câmara, 2249",1170,Parada Solar das Nações - O242,4.07,4.07,4.07,correspondencia_forte
+6c856f52d002d77c,"Rua da Floresta, 351",1171,Parada Brasilia - O243,1.64,1.64,1.64,correspondencia_forte
+6e556f52d002d77c,"Rua da Floresta, 450",1172,Parada São Sebastião Pinheiro - O244,3.94,3.94,3.94,correspondencia_forte
+6fe56f52d002d77c,"Rua dos Potiguares, 133",1177,Parada Josebias Costa Barreto - O249,15.71,15.71,15.71,correspondencia_forte
+6bf56f52d002d77c,"Rua Manoel de Castro, 446",1178,Parada Otávio Rodrigues - O250,2.16,2.16,2.16,correspondencia_forte
+116d321f5f5772d3,"Rua Adolfo Gordo, 1339",1052,Parada Adolfo Gordo - O124,217.18,217.18,217.18,reciproca_distante_nao_associar
+157d321f5f5772d3,"Rua Adolfo Gordo, 2191",1055,Parada Pombal - O127,88.35,88.35,88.35,revisao_manual
+69221ee2d002d77c,"Rua Santa Maria, 67",1134,Parada 18 de Março - O206,35.64,35.64,35.64,correspondencia_provavel
+1f80b7bf55aee413,"Av. Alm. Alexandrino de Alencar, 1366",174,Parada Dalton Cunha - L174,7.85,7.85,7.85,correspondencia_forte
+6a417771b00f55ac,"Rua Alberto Silva, 1386",239,Parada Joaquim Inácio - L239,0.86,0.86,0.86,correspondencia_forte
+6c8211beef5ee77c,"Av. Bernardo Vieira, 4535",1856,Parada Planaltina - S475,28.85,28.85,28.85,correspondencia_forte
+6893a6c3641f55ac,"Rua Fonseca e Silva, 365 - Cemitério do Alecrim",167,Parada Padre Miguelinho Plataforma 02 de novembro - L167,7.11,7.11,7.11,correspondencia_forte
+6108e773600f55ac,"Av. Pres. Bandeira, 846",216,Parada Francisco Alves - L216,0.19,0.19,0.19,correspondencia_forte
+6107b6c3600f55ac,"Av. Pres. Bandeira, 978",214,Parada Acari - L214,0.98,0.98,0.98,correspondencia_forte
+6fe176c3600f55ac,"Av. Pres. Bandeira, 1260",212,Parada Padre Antônio - L212,1.28,1.28,1.28,correspondencia_forte
+6bf566c1b00f55ac,"Av. Presidente Bandeira, 2265",211,Parada Secretaria de Obras - L211,3.19,3.19,3.19,correspondencia_forte
+60b606c1b00f55ac,"Av. Pres. Bandeira, 1161",213,Parada Currais Novos - L213,1.17,1.17,1.17,correspondencia_forte
+6e5176c1b00f55ac,"Av. Pres. Bandeira, 907",215,Parada Presidente Gonçalves - L215,0.23,0.23,0.23,correspondencia_forte
+6fe7bf51b00f55ac,"Av. Pres. Bandeira, 1065",217,Parada Ministério do Trabalho - L217,2.47,2.47,2.47,correspondencia_forte
+6fe17363636ee5ac,"Av. Almirante Alexandrino de Alencar, 547",186,Parada Pajeús - L186,9.27,9.27,9.27,correspondencia_forte
+69295f51b6c2deec,"Rua Coronel Norton Chaves, 2256 - Saída do Viaduto",1611,Parada Carvão de Pedra - S231,17.48,17.48,17.48,correspondencia_forte
+6fe0c363636ee5ac,"Rua Coronel Norton Chaves, 1965",1609,Parada Feldspato - S229,5.16,5.16,5.16,correspondencia_forte
+6fe0c772d002d77c,"Rua Coronel Norton Chaves, 41",1608,Parada Djalma Maranhão - S228,1.04,1.04,1.04,correspondencia_forte
+6924d6c3600f55ac,"Rua Djalma Maranhão, 478",1605,Parada Hotel de Trânsito - S225,1.27,1.27,1.27,correspondencia_forte
+6920cf53600f55ac,"Avenida Xavier da Silveira, 499",1618,Parada Almeida Barreto - S238,2.01,2.01,2.01,correspondencia_forte
+6104dee3600f55ac,"Avenida Xavier da Silveira, 222",1622,Parada Antônio Basílio - S242,0.2,0.2,0.2,correspondencia_forte
+6fe21771b00f55ac,"Rua Alberto Silva, 1278",240,Parada Aristides Lobo - L240,14.31,14.31,14.31,correspondencia_forte
+6fe95eef5f5ee77c,"Av. Antônio Basílio, 2336",1849,Parada Agostinho Almeida - S468,26.81,26.81,26.81,correspondencia_forte
+6e5562d1b1b2d77c,"Av. Antônio Basílio, 2750",1848,Parada - 3 de Setembro S467,12.79,12.79,12.79,correspondencia_forte
+6a460f52d002d77c,"Rua Jaguarari, 6996",1808,Parada - 26 de Maio S427,2.03,2.03,2.03,correspondencia_forte
+6a47b2d006c2deec,"Av. Almirante Alexandrino de Alencar, 959",180,Parada Régulo Tinoco - L180,2.28,2.28,2.28,correspondencia_forte
+14cbf601b4141363,"Av. Almirante Alexandrino de Alencar, 917",182,Parada Uruassu - L182,22.76,22.76,22.76,correspondencia_forte
+6927b2d006c2deec,"Av. Almirante Alexandrino de Alencar, 695",184,Parada Paula Antunes - L184,15.05,15.05,15.05,correspondencia_forte
+120927b1b4141363,"Av. Almirante Alexandrino de Alencar, 101 - Parada Intermunicipal",187,Parada Fonseca e Silva - L187,2.41,2.41,2.41,correspondencia_forte
+1200b3a2d77415a3,"Av. Alm. Alexandrino de Alencar, 542",185,Parada Senac - L185,3.62,3.62,3.62,correspondencia_forte
+17a897b36f56c003,"Av. Almirante Alexandrino de Alencar, 908",181,Parada Juvino Barreto - L181,4.59,4.59,4.59,correspondencia_forte
+1e3897b36f56c003,"Av. Almirante Alexandrino de Alencar, 1118",177,Parada Antônio China - L177,2.4,2.4,2.4,correspondencia_forte
+1f8897b36f56c003,"Av. Almirante Alexandrino de Alencar, 1326",175,Parada Tirol Way - L175,6.28,6.28,6.28,correspondencia_forte
+14ca421004141363,"Av. Rui Barbosa, 1260",1839,Parada Antônio Campos - S458,115.35,115.35,115.35,reciproca_distante_nao_associar
+161a421004141363,"Av. Nascimento de Castro, 1805",1842,Parada José Guimarães - S461,8.48,8.48,8.48,correspondencia_forte
+17aa421004141363,"Av. Nascimento de Castro, 1641",1843,Parada Horácio - S462,12.06,12.06,12.06,correspondencia_forte
+6a421002d1b2d77c,Rua Serra dos Carajás com Rua Serra do Caturité,1700,Parada Serra do Caturité - S320,0.74,0.74,0.74,correspondencia_forte
+68921002d1b2d77c,Rua Serra dos Carajás com Rua Serra Camapuã,1699,Parada Serra Camapuã - S319,0.64,0.64,0.64,correspondencia_forte
+69221002d1b2d77c,Rua Serra dos Carajás com Rua Serra Macaé,1698,Parada Serra Macaé - S318,2.03,2.03,2.03,correspondencia_forte
+60b21002d1b2d77c,Rua Serra dos Carajás com Rua Serra das Cruzes,1697,Parada Serra das Araras - S317,2.56,2.56,2.56,correspondencia_forte
+61021002d1b2d77c,"Av. Rio Tamanduateí, 1890",1693,Parada Salgueiro - S313,56.01,56.01,56.01,revisao_manual
+6bf8e6c2d002d77c,"Av. Rio Tamanduateí, 1910",1692,Parada Bétula - S312,1.41,1.41,1.41,correspondencia_forte
+6c83a002d1b2d77c,"Av. Rio Tamanduateí, 1950",1691,Parada Jacarandá - S311,1.17,1.17,1.17,correspondencia_forte
+6e53a002d1b2d77c,"Av. Rio Tamanduateí, 1980",1690,Parada Alfredo Volpi - S310,27.36,27.36,27.36,correspondencia_forte
+6fe3a002d1b2d77c,"Av. Rio Tamanduateí, 2020",1689,Parada Caju-Açu - S309,0.65,0.65,0.65,correspondencia_forte
+6bf3a002d1b2d77c,"Av. Rio Tamanduateí, 2050",1688,Parada Canto dos Pássaros - S308,1.58,1.58,1.58,correspondencia_forte
+13b0b4d775aee413,"Rua da Gameleira, 2118",1687,Parada - 10 de Setembro S307,4.89,4.89,4.89,correspondencia_forte
+6a43a002d1b2d77c,"Rua Oiti, 201",1667,Parada Tilias - S287,12.83,12.83,12.83,correspondencia_forte
+6893a002d1b2d77c,"Rua Cidade do Sol, 2183",1663,Parada Boanerges Soares - S283,0.49,0.49,0.49,correspondencia_forte
+1f8924d775aee413,"Av. Dão Silveira, 7000 - Havan",1628,Parada -12 de Setembro S248,8.19,8.19,8.19,correspondencia_forte
+6e517002d1b2d77c,"Av. Dão Silveira, 5951",1629,Parada - 21 de Maio S249,87.54,87.54,87.54,revisao_manual
+610601beef5ee77c,"Av. Dão Silveira, 7951",1631,Parada Alto do Monte Belo - S251,81.25,81.25,81.25,revisao_manual
+120d34d1b4141363,"Av. Dão Silveira, 5301",1633,Parada José Lúcio da Silva - S253,35.16,35.16,35.16,correspondencia_provavel
+13bd317004141363,"Av. Dão Silveira, 2775",1635,Parada Central Park - S255,130.01,130.01,130.01,reciproca_distante_nao_associar
+6d321362d1b2d77c,"Av. Dão Silveira, 4401 - Praça de Neópolis",1638,Parada Acácias - S258,51.64,51.64,51.64,revisao_manual
+120a456004141363,"Av. Dão Silveira, 3665 - Caoa",1641,Parada -22 de Maio S261,19.71,19.71,19.71,correspondencia_forte
+6e50c772d002d77c,"Av. Sen. Salgado Filho, 3701 - Parada Verbenas",1645,Parada Verbenas - S265,18.32,18.32,18.32,correspondencia_forte
+6c856413600f55ac,"Av. Sen. Salgado Filho, 2630 - Natal Shopping",1647,Parada Natal Shopping - S267,0.88,0.88,0.88,correspondencia_forte
+6100c363636ee5ac,"Av. Dão Silveira, 3540 - Unidas Seminovos",1642,Parada Tarcísio de Vasconcelos Maia - S262,29.76,29.76,29.76,correspondencia_forte
+10dbf561b4141363,"Av. Dão Silveira, 3860 - Tok&Stok",1639,Parada -11 de Setembro S259,43.93,43.93,43.93,correspondencia_provavel
+6e595363636ee5ac,"Av. Dão Silveira, 4404 - Condomínio Parque das Pedras",1637,Parada Parque das Pedras - S257,14.28,14.28,14.28,correspondencia_forte
+6c895363636ee5ac,"Av. Dão Silveira, 4500 - Sam’s Club",1636,Parada Marieta Guerra - S256,5.1,5.1,5.1,correspondencia_forte
+157fe4d5a6c2d2d3,"Av. Dão Silveira, 7796 - Atacadão",1632,Parada Barão de Lucena - S252,18.95,18.95,18.95,correspondencia_forte
+6920c002d1b2d77c,Rua Oiti oposto Rua do Pereiro,1669,Parada Pereiro - S289,15.48,15.48,15.48,correspondencia_forte
+60b0c002d1b2d77c,"Av. dos Xavantes, 2095",1701,Parada Emanoel Bezerra - S321,1.16,1.16,1.16,correspondencia_forte
+1200b4d775aee413,"Av. dos Xavantes, 2017",1702,Parada Piquá - S322,7.57,7.57,7.57,correspondencia_forte
+6100c002d1b2d77c,"Av. dos Xavantes, 1967",1703,Parada Figueira - S323,2.75,2.75,2.75,correspondencia_forte
+10d0b4d775aee413,"Av. dos Xavantes, 1931",1704,Parada Nogueiras - S324,17.16,17.16,17.16,correspondencia_forte
+6d395002d1b2d77c,"Av. dos Xavantes, 1895",1705,Parada Açaí - S325,0.34,0.34,0.34,correspondencia_forte
+1160b4d775aee413,"Av. dos Xavantes, 1573",1707,Parada Niquelandia - S327,2.25,2.25,2.25,correspondencia_forte
+60b7b363636ee5ac,"Av. dos Xavantes, 1551",1708,Parada Guaramirim - S328,0.7,0.7,0.7,correspondencia_forte
+6107b363636ee5ac,"Av. dos Xavantes, 1159",1709,Parada Foz do Iguaçu - S329,1.76,1.76,1.76,correspondencia_forte
+69256363636ee5ac,"Av. dos Xavantes, 925",1710,Parada Nicolandia - S330,5.97,5.97,5.97,correspondencia_forte
+6e556363636ee5ac,"Av. dos Xavantes, 813",1713,Parada Joaquim Cardoso - S333,2.09,2.09,2.09,correspondencia_forte
+6e5215a2d1b2d77c,"Rua Padre Cícero, 1074",1020,Parada Padre Cicero - O092,11.94,11.94,11.94,correspondencia_forte
+6c8215a2d1b2d77c,"Avenida Solange Nunes do Nascimento, 459",1022,Parada União do Povo - O094,1.28,1.28,1.28,correspondencia_forte
+6bf3a5a2d1b2d77c,"Avenida Solange Nunes do Nascimento, 486",1023,Parada Monte Calvo - O095,8.55,8.55,8.55,correspondencia_forte
+6a43a5a2d1b2d77c,"Avenida Solange Nunes do Nascimento, 594",1021,Parada 1º de Março- O093,14.55,14.55,14.55,correspondencia_forte
+6e58e2d1b00f55ac,"Avenida Prudente de Morais, 6282",1773,Parada 6 de Setembro - S393,0.91,0.91,0.91,correspondencia_forte
+6bf7b361b00f55ac,"Avenida Prudente de Morais, 6612",1771,Parada Ernesto Nazareth - S391,0.39,0.39,0.39,correspondencia_forte
+6923a361b00f55ac,"Rua Manhã Parnasiana, 3570",1758,Parada Marechal Rondon - S378,0.86,0.86,0.86,correspondencia_forte
+60b0c363636ee5ac,"Rua Ataulfo Alves, 1916 - Ouvidoria CAERN",1769,Parada Paulo Lira - S389,44.77,44.77,44.77,correspondencia_provavel
+6897b1b3600f55ac,"Rua Leôncio Etelvino de Medeiros, 2835",1643,Parada Monte Sinai - S263,0.68,0.68,0.68,correspondencia_forte
+6bf8e1b3600f55ac,"Av. Senador Salgado Filho, 3901",1644,Parada Passeio das Rosas - S264,1.06,1.06,1.06,correspondencia_forte
+689605aee1bf55ac,"Av. Sen. Salgado Filho, 1405 - Parada Via Direta",1648,Parada Via Direta - S268,1.05,1.05,1.05,correspondencia_forte
+60b56411b00f55ac,"Rua Bento Gonçalves, 164",1762,Parada Ana Angelina de Macedo - S382,0.88,0.88,0.88,correspondencia_forte
+6bf21411b00f55ac,"Avenida Prudente de Morais, 6133",1774,Parada Santa Cecília - S394,0.62,0.62,0.62,correspondencia_forte
+6e521362d1b2d77c,"Av. Eng. Roberto Freire, 230",1431,Parada Ayrton Senna - S050,0.81,0.81,0.81,correspondencia_forte
+6fe21362d1b2d77c,"Av. Eng. Roberto Freire, 370",1430,Parada Shopping Cidade Jardim - S049,1.86,1.86,1.86,correspondencia_forte
+6bf21362d1b2d77c,"Av. Eng. Roberto Freire, 958",1427,Parada Orlando de Azevedo - S046,1.8,1.8,1.8,correspondencia_forte
+60b0c361b1b2d77c,"Av. Eng. Roberto Freire, 701",1428,Parada Levi Higino Jales - S047,1.26,1.26,1.26,correspondencia_forte
+6100c361b1b2d77c,"Av. Eng. Roberto Freire, 501",1429,Parada CCAB Sul - S048,6.24,6.24,6.24,correspondencia_forte
+6a44d363636ee5ac,"Rua Rio Sanhoá, 7739",1720,Parada Rio Sanhoá - S340,28.87,28.87,28.87,correspondencia_forte
+1610b4d775aee413,"Rua Escritor Alceu Amoroso Lima, 326",1728,Parada Janilson Soares Barbosa - S348,11.73,11.73,11.73,correspondencia_forte
+6894d363636ee5ac,"Rua Escritor Alceu Amoroso Lima, 17",1729,Parada Porto Itapoana - S349,1.9,1.9,1.9,correspondencia_forte
+6924d363636ee5ac,"Rua Pintor Pedro Américo, 101",1733,Parada Irapuã - S353,5.75,5.75,5.75,correspondencia_forte
+6d356363636ee5ac,"Rua Engenheiro Joaquim Cardoso, 446",1726,Parada Igreja Santa Clara - S346,1.63,1.63,1.63,correspondencia_forte
+6bf56363636ee5ac,"Rua Engenheiro Joaquim Cardoso, 670",1724,Parada Jurema - S344,11.51,11.51,11.51,correspondencia_forte
+6fe56363636ee5ac,"Av. dos Xavantes, 716",1712,Parada Tamboara - S332,3.73,3.73,3.73,correspondencia_forte
+60b56363636ee5ac,"Rua Rio Paranapanema, 7913",1721,Parada Antônio Pinto de Medeiros - S341,0.8,0.8,0.8,correspondencia_forte
+1e30b4d775aee413,"Av. Rio Tamanduateí, 1100",1696,Parada Rio Pardo - S316,36.3,36.3,36.3,correspondencia_provavel
+6a48e2d1b1b2d77c,"Av. Rio Tamanduateí, 1400",1695,Parada Rio Curuá - S315,1.38,1.38,1.38,correspondencia_forte
+6898e2d1b1b2d77c,"Av. Rio Tamanduateí, 1560",1694,Parada Rio Mearim - S314,62.05,62.05,62.05,revisao_manual
+61056363636ee5ac,"Rua Rio Gramame, 7761",1742,Parada Rio Gramame - S362,1.73,1.73,1.73,correspondencia_forte
+6c87b363636ee5ac,Av. Pref. Omar O’Grady,1744,Parada Sest/Senat - S364,0.92,0.92,0.92,correspondencia_forte
+6e57b363636ee5ac,Av. Pref. Omar O’Grady,1745,Parada 24 de Maio - S365,3.16,3.16,3.16,correspondencia_forte
+6bf7b363636ee5ac,"Av. Pref. Omar O’Grady, 8955",1749,Parada 25 de Maio - S369,0.45,0.45,0.45,correspondencia_forte
+6fe7b363636ee5ac,Av. Pref. Omar O’Grady - Parque da Cidade Dom Nivaldo Monte,1747,Parada Parque da Cidade - S367,7.95,7.95,7.95,correspondencia_forte
+6d37b363636ee5ac,Av. Pref. Omar O’Grady,1743,Parada 09 de Setembro - S363,3.96,3.96,3.96,correspondencia_forte
+6104d363636ee5ac,"Rua Deputado Marcílio Furtado, 403",1736,Parada Marquês de Aracati - S356,2.43,2.43,2.43,correspondencia_forte
+17a0b4d775aee413,"Rua Pintor Pedro Américo, 164",1732,Parada Visconde de Abaeté - S352,9.05,9.05,9.05,correspondencia_forte
+6d360363636ee5ac,"Rua Rianópolis, 211",1731,Parada Rianopólis - S351,5.91,5.91,5.91,correspondencia_forte
+6e58e2d1b1b2d77c,"Av. dos Caiapós, 2037",1677,Parada Serra das Cruzes - S297,8.37,8.37,8.37,correspondencia_forte
+6c88e2d1b1b2d77c,"Av. dos Caiapós, 2259",1678,Parada Serra do Japi - S298,3.86,3.86,3.86,correspondencia_forte
+6fe8e2d1b1b2d77c,Av. dos Caiapós com Rua Serra do Salitre,1679,Parada Serra da Raiz - S299,51.0,51.0,51.0,revisao_manual
+60b605a2d1b2d77c,"Rua Padre Cícero, 1226",1040,Parada 11 de Dezembro- O112,16.69,16.69,16.69,correspondencia_forte
+13bd356775aee413,"Rua São Miguel, 572",1041,Parada Santo Amaro - O113,7.08,7.08,7.08,correspondencia_forte
+6923a5a2d1b2d77c,"Rua Bela Vista, 152a",1043,Parada 5 de Março - O115,0.78,0.78,0.78,correspondencia_forte
+120d356775aee413,"Rua Pres. Kennedy, 119",1042,Parada Vivaldo Pereira de Araújo - O114,4.49,4.49,4.49,correspondencia_forte
+6a495361b1b2d77c,"Av. Ayrton Senna, 2454",1485,Parada -11 de Maio S104,4.49,4.49,4.49,correspondencia_forte
+60b95361b1b2d77c,"Av. Ayrton Senna, 22",1488,Parada - 12 de Maio S107,2.32,2.32,2.32,correspondencia_forte
+61095361b1b2d77c,"Av. Ayrton Senna, 3037",1489,Parada Caparaó - S108,0.86,0.86,0.86,correspondencia_forte
+6c88e361b1b2d77c,"Av. Ayrton Senna, 4891",1492,Parada Campo Belo - S111,4.27,4.27,4.27,correspondencia_forte
+6fe8e361b1b2d77c,"Av. Ayrton Senna, 6569",1495,Parada Palmeira dos Índios - S114,1.51,1.51,1.51,correspondencia_forte
+6a460362d1b2d77c,"Av. Ayrton Senna, 1251",1497,Parada - 20 de Setembro S116,1.91,1.91,1.91,correspondencia_forte
+6898e361b1b2d77c,"Rua Doutor Orlando de Azevedo, 77",1504,Parada Gunnar Vingren - S123,1.63,1.63,1.63,correspondencia_forte
+6928e361b1b2d77c,"Rua Missionário Gunnar Vingren, 600",1507,Parada Gipse Montenegro - S126,98.28,98.28,98.28,revisao_manual
+60b8e361b1b2d77c,"Av. Ayrton Senna, 254",1503,Parada Parque das Flores - S122,2.88,2.88,2.88,correspondencia_forte
+6108e361b1b2d77c,"Av. Ayrton Senna, 414",1502,Parada Ipês - S121,30.19,30.19,30.19,correspondencia_provavel
+6d34d1b1b1b2d77c,"Av. Ayrton Senna, 850",1501,Parada Rio de Janeiro - S120,1.02,1.02,1.02,correspondencia_forte
+6c84d1b1b1b2d77c,"Av. Ayrton Senna, 4630",1500,Parada - 13 de Maio S119,4.8,4.8,4.8,correspondencia_forte
+6bf8e361b1b2d77c,"Av. Ayrton Senna, 1362",1498,Parada Delmiro Gouveia - S117,7.93,7.93,7.93,correspondencia_forte
+6a48e361b1b2d77c,"Av. Ayrton Senna, 3852",1494,Parada Alagoas - S113,0.2,0.2,0.2,correspondencia_forte
+6e58e361b1b2d77c,"Av. Ayrton Senna, 15",1491,Parada Furnas - S110,0.5,0.5,0.5,correspondencia_forte
+6d38e361b1b2d77c,"Av. Ayrton Senna, 2944",1490,Parada Divinópolis - S109,9.22,9.22,9.22,correspondencia_forte
+69295361b1b2d77c,"Av. Ayrton Senna, 3066",1487,Parada Letícia Garcia - S106,1.83,1.83,1.83,correspondencia_forte
+68995361b1b2d77c,"Av. Ayrton Senna, 4712",1486,Parada - 21 de Setembro S105,0.96,0.96,0.96,correspondencia_forte
+6fe95363636ee5ac,"Av. das Alagoas, 392",1536,Parada Sebastião Gomes de Carvalho - S156,2.09,2.09,2.09,correspondencia_forte
+69256362d1b2d77c,"Avenida das Alagoas, 93",1535,Parada União dos Palmares - S155,5.56,5.56,5.56,correspondencia_forte
+6d395772d002d77c,"Avenida das Alagoas, 01",1532,Parada - 18 de Setembro S152,1.64,1.64,1.64,correspondencia_forte
+6c895772d002d77c,"Avenida das Alagoas, 1513",1529,Parada Camaducaia - S149,2.12,2.12,2.12,correspondencia_forte
+6e595772d002d77c,"Avenida das Alagoas, 2900",1527,Parada Caxambu - S147,1.54,1.54,1.54,correspondencia_forte
+6bf95772d002d77c,"Rua Caparaó, 4975",1520,Parada -19 de Setembro S140,8.78,8.78,8.78,correspondencia_forte
+6a495772d002d77c,"Rua da Conquista, 1",1522,Parada Congonhas - S142,3.18,3.18,3.18,correspondencia_forte
+68995772d002d77c,"Rua Furnas, 4851",1513,Parada Itacambira - S133,0.28,0.28,0.28,correspondencia_forte
+69295772d002d77c,"Rua Furnas, 4743",1514,Parada Itaúna - S134,0.2,0.2,0.2,correspondencia_forte
+60b95772d002d77c,"Rua Furnas, 4685",1515,Parada Centro de Saúde Pirangi - S135,0.33,0.33,0.33,correspondencia_forte
+61095772d002d77c,"Av. São Miguel dos Caribés, 4500",1546,Parada Marilac - S166,1.42,1.42,1.42,correspondencia_forte
+6d38e772d002d77c,"Avenida São Miguel dos Caribés, 62",1543,Parada São João Del Rey - S163,0.24,0.24,0.24,correspondencia_forte
+6c88e772d002d77c,"Av. São João del Rey, 2929",1509,Parada Silvanópolis - S128,0.85,0.85,0.85,correspondencia_forte
+6e58e772d002d77c,"Av. São João del Rey, 418",1511,Parada Porto de Pedras - S130,0.19,0.19,0.19,correspondencia_forte
+6fe8e772d002d77c,"Av. Porto de Pedras, 4627",1551,Parada João Pinheiro - S171,2.45,2.45,2.45,correspondencia_forte
+6bf8e772d002d77c,"Av. Porto de Pedras, 4419",1554,Parada Mojiana Mineira - S174,1.57,1.57,1.57,correspondencia_forte
+6a48e772d002d77c,"Rua Juiz de Fora, 2866",1518,Parada Monjolos - S138,8.13,8.13,8.13,correspondencia_forte
+6898e772d002d77c,"Rua Juiz de Fora, 293",1516,Parada Igreja de Pirangi - S136,1.78,1.78,1.78,correspondencia_forte
+6928e772d002d77c,"Avenida São Miguel dos Caribés, 785",1548,Parada Lagoa de Pirangi - S168,12.25,12.25,12.25,correspondencia_forte
+60b8e772d002d77c,"Avenida São Miguel dos Caribés, 11",1549,Parada Lourdes Guilherme - S169,2.11,2.11,2.11,correspondencia_forte
+6bf60362d1b2d77c,"Rua Arapiraca, 25",1862,Parada Carlos Belo Moreno - S481,4.91,4.91,4.91,correspondencia_forte
+69260362d1b2d77c,"Rua Santa Catarina, 331",1540,Parada Santa Catarina - S160,4.25,4.25,4.25,correspondencia_forte
+60b60362d1b2d77c,"Rua Brasília, 229",1541,Parada Brasília - S161,12.29,12.29,12.29,correspondencia_forte
+61060362d1b2d77c,"Rua Amambaí, 334",1542,Parada Aquidauana - S162,1.28,1.28,1.28,correspondencia_forte
+6d34d6c2d002d77c,"Rua Delmiro Gouveia, 95",1865,Parada -1 de Setembro S484,30.75,30.75,30.75,correspondencia_provavel
+6c84d6c2d002d77c,"Rua Arapiraca, 57",1863,Parada Maravilha - S482,0.84,0.84,0.84,correspondencia_forte
+60b56362d1b2d77c,"Avenida São Miguel dos Caribés, 4320",1547,Parada Lagoa Dourada - S167,2.34,2.34,2.34,correspondencia_forte
+6c87b362d1b2d77c,"Rua Juiz de Fora, 2871",1519,Parada Miradouro - S139,7.77,7.77,7.77,correspondencia_forte
+6fe7b362d1b2d77c,"Av. São João del Rey, 1",1510,Parada Teófilo Otoní - S129,8.74,8.74,8.74,correspondencia_forte
+6bf7b362d1b2d77c,"Av. São João del Rey, 672",1508,Parada Serrânia - S127,3.31,3.31,3.31,correspondencia_forte
+6a47b362d1b2d77c,"Av. São Miguel dos Caribés, 4581",1544,Parada Poços de Caldas - S164,1.9,1.9,1.9,correspondencia_forte
+6897b362d1b2d77c,"Av. São Miguel dos Caribés, 4503",1545,Parada Jequitibá - S165,0.47,0.47,0.47,correspondencia_forte
+6927b362d1b2d77c,"Rua Inconfidentes, 4448",1512,Parada Iguatama - S132,0.53,0.53,0.53,correspondencia_forte
+60b7b362d1b2d77c,"Rua Inconfidentes, 4794",1779,Parada Estrela do Indaiá - S131,2.92,2.92,2.92,correspondencia_forte
+6107b362d1b2d77c,"Rua da Conquista, 1",1523,Parada - 14 de Maio S143,1.58,1.58,1.58,correspondencia_forte
+6d360362d1b2d77c,"Rua Caparaó, 4963a",1521,Parada Belo Horizonte - S141,1.18,1.18,1.18,correspondencia_forte
+6e560362d1b2d77c,"Avenida das Alagoas, 2901",1526,Parada Baependi - S146,0.81,0.81,0.81,correspondencia_forte
+6e54d6c2d002d77c,"Rua Ouro Branco, 205",1533,Parada Ouro Branco - S153,2.0,2.0,2.0,correspondencia_forte
+6107b1b1b00f55ac,"Rua Moysés Sesyon, 3541",1757,Parada Ana Djanira - S377,0.96,0.96,0.96,correspondencia_forte
+6103a1b1b00f55ac,"Rua Moysés Sesyon, 3641",1756,Parada Brancas Dunas - S376,0.71,0.71,0.71,correspondencia_forte
+610951b1b00f55ac,"Alameda das Mansões, 2190",1755,Parada João Alves Flor - S375,0.36,0.36,0.36,correspondencia_forte
+689212d0000f55ac,"Alameda Marechal Sucupira, 286",1763,Parada Marechal Sucupira - S383,0.33,0.33,0.33,correspondencia_forte
+6a460001b00f55ac,"Av. das Brancas Dunas, 565",1764,Parada Beatriz Ramalho - S384,0.25,0.25,0.25,correspondencia_forte
+1579260361b365a3,"Rua Valdir Targino, 3593",1760,Parada Caramuru - S380,2.95,2.95,2.95,correspondencia_forte
+6fe17001b00f55ac,"Rua Valdir Targino, 3501",1761,Parada Igreja de Candelária - S381,0.9,0.9,0.9,correspondencia_forte
+14cfe951b415a2d3,Av. Pref. Omar O’Grady,1746,Parada 08 de Setembro - S366,10.63,10.63,10.63,correspondencia_forte
+61021f52d002d77c,"Rua Serra Acaraí, 8082",1716,Parada Serra do Acaraí - S336,50.43,50.43,50.43,revisao_manual
+60b21f52d002d77c,"Rua do Ferreiro, 8033",1715,Parada Ferreiro - S335,18.92,18.92,18.92,correspondencia_forte
+6d33af52d002d77c,Rua dos Pintassilgos com Rua do Melro,1686,Parada Melro - S306,1.59,1.59,1.59,correspondencia_forte
+6c83af52d002d77c,"Rua dos Pintassilgos, 1194",1685,Parada Cisnes - S305,6.12,6.12,6.12,correspondencia_forte
+6e53af52d002d77c,Rua dos Pintassilgos com Rua do Rouxinol,1684,Parada Cardeais - S304,1.13,1.13,1.13,correspondencia_forte
+6fe3af52d002d77c,Rua dos Pintassilgos com Rua do Condor,1683,Parada Condor - S303,0.91,0.91,0.91,correspondencia_forte
+6bf3af52d002d77c,Rua dos Pintassilgos com Rua dos Concrizes,1682,Parada Concrizes - S302,1.03,1.03,1.03,correspondencia_forte
+10d104d775aee413,"Rua Dep. Marcílio Furtado, 126",1734,Parada Cecília Meireles - S354,7.28,7.28,7.28,correspondencia_forte
+120104d775aee413,"Rua Dep. Marcílio Furtado, 155",1735,Parada Pedro Ernesto - S355,2.11,2.11,2.11,correspondencia_forte
+6e58e6c2d002d77c,"Rua Dr. Francisco de Sá, 283",1740,Parada Analândia - S360,2.73,2.73,2.73,correspondencia_forte
+6c8566cf51b3677c,"Av. Sen. Salgado Filho, 2700",1649,Parada Túlio Bezerra de Melo - S269,23.27,23.27,23.27,correspondencia_forte
+161d3951b4141363,"Av. Senador Salgado Filho, 2981 - Túnel da UFRN",1580,Parada DEART - S200,126.92,126.92,126.92,reciproca_distante_nao_associar
+689215a3600f55ac,"Av. Prudente de Morais, 137 - Praça Cívica",109,Parada Potengi - L109,0.36,0.36,0.36,correspondencia_forte
+6107b1b2d00f55ac,"Rua General Gustavo Cordeiro de Faria, 663",78,Parada Aderbal de Figueiredo - L078,0.86,0.86,0.86,correspondencia_forte
+6928e77ee1bf55ac,"Rua do Areal, 364",60,Parada General Glicério - L060,0.87,0.87,0.87,correspondencia_forte
+6d3566cee1bf55ac,"Rua Pedro Afonso, 117",55,Parada Feliciano Dias - L055,0.55,0.55,0.55,correspondencia_forte
+6d37b6cee1bf55ac,"Rua Rodrigues Dias, 328",54,Parada 6 de Junho - L054,1.12,1.12,1.12,correspondencia_forte
+69217002d1b2d77c,"Avenida 25 de Dezembro, 774",40,Parada Mascarenha Homem - L040,1.9,1.9,1.9,correspondencia_forte
+60b17002d1b2d77c,"Rua do Motor, 671",39,Parada Laura Maia - L039,1.15,1.15,1.15,correspondencia_forte
+6100c6c3641f55ac,"Rua Fabrício Pedroza, 105",37,Parada 5 de Junho - L037,4.03,4.03,4.03,correspondencia_forte
+6c8956c3641f55ac,"Av. Gov. Silvio Pedroza, 200",10,Parada Atalaia - L010,13.66,13.66,13.66,correspondencia_forte
+6fe0c002d1b2d77c,"Rua João XXIII, 319",28,Parada Florestal - L028,2.9,2.9,2.9,correspondencia_forte
+6bf0c002d1b2d77c,"Rua Trairi, 795",105,Parada Benício Filho - L105,1.14,1.14,1.14,correspondencia_forte
+692606cee1bf55ac,"Av. Hermes da Fonseca, 907",83,Parada Mercado de Petrópolis - L083,5.82,5.82,5.82,correspondencia_forte
+6a40c5a3600f55ac,"Rua Coronel Joaquim Manoel, 616",76,Parada João Virgílio de Miranda - L076,1.06,1.06,1.06,correspondencia_forte
+692566cee1bf55ac,"Rua Mossoró, 590",107,Parada Rodrigues Alves - L107,0.18,0.18,0.18,correspondencia_forte
+6927b6cee1bf55ac,"Av. Hermes da Fonseca, 501",84,Parada Trairi - L084,0.79,0.79,0.79,correspondencia_forte
+6c821412d1b2d77c,"Rua Tuiuti, 824",104,Parada Renato Dantas - L104,1.25,1.25,1.25,correspondencia_forte
+14c1095366cf51b3,"Rua Teófilo Brandão, 465",34,Parada Teófilo Brandão - L034,32.45,32.45,32.45,correspondencia_provavel
+1611095366cf51b3,"Rua Guanabara, 334",33,Parada Capela de Mãe Luíza - L033,9.62,9.62,9.62,correspondencia_forte
+6e595412d1b2d77c,"Rua Guanabara, 710",32,Parada Klebson Nascimento - L032,6.79,6.79,6.79,correspondencia_forte
+6a40c6c3641f55ac,"Rua General Gustavo Cordeiro de Faria, 272",79,Parada Hospital de Pediatria - L079,4.02,4.02,4.02,correspondencia_forte
+6a4216c2d002d77c,"Avenida Nilo Peçanha, 619 A",73,Parada Hospital Onofre Lopes - L073,14.63,14.63,14.63,correspondencia_forte
+6920c6c3641f55ac,"Avenida Presidente Getúlio Vargas, 690",74,Parada Tribunal de Contas - L074,2.94,2.94,2.94,correspondencia_forte
+6d3956c3641f55ac,"Av. Gov. Silvio Pedroza, 251",11,Parada Palazzio Conca D'Oro - L011,2.13,2.13,2.13,correspondencia_forte
+6e58e362deef55ac,"Rua Pinto Martins, 317",35,Parada Atlântico Master - L035,46.34,46.34,46.34,correspondencia_provavel
+6fe8e362deef55ac,"Rua Pinto Martins, 864",36,Parada Antônio Santa Cruz - L036,2.19,2.19,2.19,correspondencia_forte
+6bf8e362deef55ac,"Avenida Nilo Peçanha, 360",81,Parada Maternidade Januário Cicco - L081,0.66,0.66,0.66,correspondencia_forte
+6d3216cee1bf55ac,"Av. Pres. Café Filho, 878",17,Parada Praça dos Herois - N017,0.79,0.79,0.79,correspondencia_forte
+6bf95361b1b2d77c,"Av. Pres. Café Filho, 752",18,Parada 29 de Agosto - L018,31.7,31.7,31.7,correspondencia_provavel
+6d33a6cee1bf55ac,"Av. Pres. Café Filho, 45",19,Parada Monumento à Bíblia - L019,0.23,0.23,0.23,correspondencia_forte
+6e5562d3600f55ac,"Av. Pres. Café Filho, 36",20,Parada Esperança - L020,7.71,7.71,7.71,correspondencia_forte
+689212d3600f55ac,"Av. 25 de Dezembro, 32",42,Parada Jordanes - L042,0.79,0.79,0.79,correspondencia_forte
+6fe7bf5ee1bf55ac,"Rua Túlio Fernandes, 50",52,Parada 25 de dezembro - L052,1.09,1.09,1.09,correspondencia_forte
+6927bf5ee1bf55ac,"Rua Rodrigues Dias, 51",53,Parada 27 de Agosto - L053,0.88,0.88,0.88,correspondencia_forte
+68960f5ee1bf55ac,"Rua Belo Horizonte, 295",57,Parada Luiz Gonzaga - L057,0.73,0.73,0.73,correspondencia_forte
+6fe21f5ee1bf55ac,"Rua Ferreira Itajubá, 243",58,Parada Cauby Barroca - L058,0.93,0.93,0.93,correspondencia_forte
+161894d7777ee1b3,Rua Prof. José Melquíades - oposto nº 27,43,Parada Viaduto de Santos Reis - L043,0.98,0.98,0.98,correspondencia_forte
+17a924d7777ee1b3,"Rua Prof. José Melquíades, 27",44,Parada Estrela - L044,3.84,3.84,3.84,correspondencia_forte
+6890c6c3641f55ac,"Rua Coronel Joaquim Manoel, 621",77,Parada Manoel Machado - L077,2.64,2.64,2.64,correspondencia_forte
+689565a2d1b2d77c,"Rua Coronel Joaquim Manoel, 780",75,Parada Praça das Flores - L075,2.81,2.81,2.81,correspondencia_forte
+692565a2d1b2d77c,"Av. Hermes da Fonseca, 554",85,Parada Mipibu - L085,1.11,1.11,1.11,correspondencia_forte
+60b565a2d1b2d77c,"Av. Hermes da Fonseca, 640",86,Parada Açu - L086,1.38,1.38,1.38,correspondencia_forte
+692216cee1bf55ac,"Avenida Presidente Café Filho, 1814",14,Parada Ladeira do Sol - L014,0.79,0.79,0.79,correspondencia_forte
+6bf176cee1bf55ac,"Avenida Presidente Café Filho, 700",15,Parada 03 de Junho - L015,0.6,0.6,0.6,correspondencia_forte
+6e50c6cee1bf55ac,"Av. Presidente Café Filho, 193",16,Parada Feliciano Coelho - L016,0.35,0.35,0.35,correspondencia_forte
+6e595361b1b2d77c,"Rua Miramar, 448",56,Parada Miramar - L056,29.32,29.32,29.32,correspondencia_forte
+1200b176cf52d5a3,"Rua Desembargador Dionísio Filgueira, 797",72,Parada Alto do Juruá - L072,3.75,3.75,3.75,correspondencia_forte
+6bf956c3641f55ac,"Av. Sen. Dinarte de Medeiros Mariz, 500 - SENAC Barreira Roxa",4,Parada Oceanografia - L004,100.15,100.15,100.15,reciproca_distante_nao_associar
+692956c3641f55ac,"Av. Sen. Dinarte de Medeiros Mariz, 800",2,Parada 31 de Agosto - L002,10.71,10.71,10.71,correspondencia_forte
+61017002d1b2d77c,"Decima Travessa Joao XXIII, 700",21,Parada Largo do Farol - L021,2.2,2.2,2.2,correspondencia_forte
+6d30c002d1b2d77c,"Rua João XXIII, 1287",25,Parada Padre Sabino - L025,75.6,75.6,75.6,revisao_manual
+6c80c002d1b2d77c,"Rua João XXIII, 869",26,Parada Unidade de Saúde de Mãe Luíza - L026,64.28,64.28,64.28,revisao_manual
+6e50c002d1b2d77c,"Rua João XXIII, 144",27,Parada Parada Alfredo Pegado - L027,2.34,2.34,2.34,correspondencia_forte
+6e5565a2d1b2d77c,"Rua Novo Mundo, 271",30,Parada Camaragibe - L030,4.52,4.52,4.52,correspondencia_forte
+6fe565a2d1b2d77c,"Rua Camaragibe, 21",29,Parada José Come - L029,2.28,2.28,2.28,correspondencia_forte
+6fe956c3641f55ac,"Av. Gov. Silvio Pedroza, 299",7,Parada Relógio de Sol - L007,4.2,4.2,4.2,correspondencia_forte
+6e5606c3600f55ac,"Av. Xavier da Silveira, 399",1623,Parada Antônio Serejo - S243,5.56,5.56,5.56,correspondencia_forte
+60b176c2d002d77c,"Av. Alm. Alexandrino de Alencar, 1402 - Funasa",171,Parada Funasa - L171,2.21,2.21,2.21,correspondencia_forte
+610176c2d002d77c,"Av. Alm. Alexandrino de Alencar, 1700 - Hospital Dr. João Machado",170,Parada Hemonorte - L170,0.72,0.72,0.72,correspondencia_forte
+6d30c6c2d002d77c,"Av. Alm. Alexandrino de Alencar, 1801",169,Parada Tenente Cerqueira - L169,1.91,1.91,1.91,correspondencia_forte
+6c80c6c2d002d77c,"Av. Alm. Alexandrino de Alencar, 832",172,Parada Frei Orlando - L172,5.41,5.41,5.41,correspondencia_forte
+610565a2d1b2d77c,"Av. Hermes da Fonseca, 890",89,Parada Maxaranguape - L089,2.8,2.8,2.8,correspondencia_forte
+6d37b5a2d1b2d77c,"Av. Hermes da Fonseca, 1080",91,Parada Plabo Neruda - L091,1.33,1.33,1.33,correspondencia_forte
+6108e2d1b1b2d77c,"Av. Hermes da Fonseca, 841",88,Parada Ezequias Pegado - L088,16.47,16.47,16.47,correspondencia_forte
+689606c3600f55ac,"Rua Djalma Maranhão, 306",1607,Parada Dinarte Mariz Neto - S227,16.0,16.0,16.0,correspondencia_forte
+6d30c6c3600f55ac,"Rua da Saudade, 1228",1612,Parada Jardim Morro Branco - S232,7.19,7.19,7.19,correspondencia_forte
+6890c361b1b2d77c,"Av. Eng. Roberto Freire, 1512",1425,Parada Neuza Farache - S044,1.07,1.07,1.07,correspondencia_forte
+6bf0c361b1b2d77c,"Av. Eng. Roberto Freire, 1196",1423,Parada Joel Carlson - S042,0.67,0.67,0.67,correspondencia_forte
+6e50c361b1b2d77c,"Av. Eng. Roberto Freire, 1700",1422,Parada José Gomes da Costa - S041,0.77,0.77,0.77,correspondencia_forte
+6c80c361b1b2d77c,"Av. Eng. Roberto Freire, 1414",1421,Parada UnP Roberto Freire - S040,5.89,5.89,5.89,correspondencia_forte
+60b17361b1b2d77c,"Av. Eng. Roberto Freire, 2700",1418,Parada Hernani Hugo Gomes - S037,0.77,0.77,0.77,correspondencia_forte
+69217361b1b2d77c,Av. Eng. Roberto Freire - Praia Shopping,1416,Parada Praia Shopping - S035,4.89,4.89,4.89,correspondencia_forte
+6920c772d002d77c,"Av. Eng. Roberto Freire, 4090 - Vilarte",1412,Parada Palestina - S031,5.36,5.36,5.36,correspondencia_forte
+60b0c772d002d77c,"Av. Eng. Roberto Freire, 4520",1410,Parada Miguel Godeiro Primo - S029,5.39,5.39,5.39,correspondencia_forte
+6bf0c772d002d77c,"Av. Eng. Roberto Freire, 4495",1411,Parada Laércio Bezerra de Araújo - S030,1.58,1.58,1.58,correspondencia_forte
+6a40c772d002d77c,"Av. Eng. Roberto Freire, 4085",1413,Parada Skal - S032,8.03,8.03,8.03,correspondencia_forte
+6a417361b1b2d77c,Av. Eng. Roberto Freire,1415,Parada José Américo de Carvalho - S034,6.59,6.59,6.59,correspondencia_forte
+68917361b1b2d77c,Av. Eng. Roberto Freire - Praia Shopping,1417,Parada Francisco Fausto de Souza - S036,0.3,0.3,0.3,correspondencia_forte
+61017361b1b2d77c,"Av. Eng. Roberto Freire, 2631",1419,Parada Alexandre Câmara - S038,2.39,2.39,2.39,correspondencia_forte
+6d30c361b1b2d77c,"Av. Eng. Roberto Freire, 2281",1420,Parada Énico Monteiro - S039,0.41,0.41,0.41,correspondencia_forte
+6fe0c361b1b2d77c,"Av. Eng. Roberto Freire, 1197",1424,Parada Antônio Farache - S043,3.02,3.02,3.02,correspondencia_forte
+6a40c361b1b2d77c,"Av. Eng. Roberto Freire, 1511",1706,Parada Mauricio de Nassau - S326,9.4,9.4,9.4,correspondencia_forte
+6920c361b1b2d77c,"Av. Eng. Roberto Freire, 1435",1426,Parada Américo Soares Wanderley - S045,1.58,1.58,1.58,correspondencia_forte
+6fe95772d002d77c,"Rua Barbacena, 152",1525,Parada Barbacena - S145,0.85,0.85,0.85,correspondencia_forte
+6c860362d1b2d77c,"Rua Araxá, 2977",1524,Parada Barzópolis - S144,5.8,5.8,5.8,correspondencia_forte
+6d395361b1b2d77c,"Av. Praia de Tibau, 2090",1453,Parada Cabo de São Roque - S072,3.92,3.92,3.92,correspondencia_forte
+6e517361b1b2d77c,"Rua Praia de Areia Branca, 8904",1448,Parada Praia do Sagi - S067,73.7,73.7,73.7,revisao_manual
+6fe17361b1b2d77c,"Avenida Praia de Genipabú, 2200",1456,Parada Lagoa de Ponta Negra - S075,13.75,13.75,13.75,correspondencia_forte
+6bf17361b1b2d77c,"Avenida Praia de Genipabú, 247",1454,Parada Praia de Caraúbas - S073,26.06,26.06,26.06,correspondencia_forte
+6c895361b1b2d77c,"Rua Praia da Pipa, 2218",1447,Parada Praia do Cajueiro - S066,103.67,103.67,103.67,reciproca_distante_nao_associar
+6fe216c2d002d77c,"Rua Praia de Cotovelo, 2230",1438,Parada Praia de Itamaracá - S057,33.92,33.92,33.92,correspondencia_provavel
+6bf3a361b1b2d77c,"Avenida Praia de Búzios, 9128",1435,Parada Praia de Pajuçara - S054,1.91,1.91,1.91,correspondencia_forte
+60b3a6c2d002d77c,"Av. Sen. Dinarte de Medeiros Mariz, 5550",1586,Parada Geofísica - S206,1341.65,1341.65,1341.65,reciproca_distante_nao_associar
+6893a361b1b2d77c,"Avenida Praia de Búzios, 9031",1436,Parada Baía das Canárias - S055,3.44,3.44,3.44,correspondencia_forte
+689176c2d002d77c,"Avenida Praia de Tibau, 2173",1439,Parada Praia de Jacumã - S058,6.95,6.95,6.95,correspondencia_forte
+116bf0cee1bee363,"Av. Praia de Tibau, 2091",1452,Parada Praia de Camurupim - S071,2.39,2.39,2.39,correspondencia_forte
+61021361b1b2d77c,"Rua Vereador Manoel Sátiro, 350",1408,Parada Cemitério de Ponta Negra - S027,0.54,0.54,0.54,correspondencia_forte
+60b21361b1b2d77c,"Rua Ver. Manoel Coringa de Lemos, 200 - Praça do Cruzeiro",1401,Parada Afonso Magalhães - S020,2.84,2.84,2.84,correspondencia_forte
+68921361b1b2d77c,"Rua Ver. Manoel Coringa de Lemos, 451",1399,Parada Praça Irmã Magalhães - S018,0.91,0.91,0.91,correspondencia_forte
+69221361b1b2d77c,"Rua Ver. Manoel Coringa de Lemos, 199 - Praça do Cruzeiro",1400,Parada José Medeiros - S019,0.8,0.8,0.8,correspondencia_forte
+6d33a361b1b2d77c,"Av. Eng. Roberto Freire, 675",1409,Parada Tívoli - S028,2.79,2.79,2.79,correspondencia_forte
+6103a5a2d1b2d77c,"Rua Joaquim Eduardo de Farias, 25",1484,Parada - 22 de Setembro S103,48.95,48.95,48.95,correspondencia_provavel
+6d3175a2d1b2d77c,"Rua Arenópolis, 15",1483,Parada Eulício Farias de Lacerda - S102,3.13,3.13,3.13,correspondencia_forte
+6e54d1b1b1b2d77c,"Rua Desportista Jeremias Pinheiro da Câmara Filho, 277",1480,Parada Vila Park - S099,62.18,62.18,62.18,revisao_manual
+6c83a361b1b2d77c,"Avenida Estrela do Mar, 2218",1432,Parada Praia de Pirangi - S051,1.15,1.15,1.15,correspondencia_forte
+6bf176c2d002d77c,"Rua Praía dos Coqueiros, 2229",1433,Parada Praia dos Coqueiros - S052,3.67,3.67,3.67,correspondencia_forte
+6893a1beef5ee77c,"Av. Deputado Antônio Florêncio de Queiroz, 2559",1405,Parada -29 de Setembro S024,370.8,370.8,370.8,reciproca_distante_nao_associar

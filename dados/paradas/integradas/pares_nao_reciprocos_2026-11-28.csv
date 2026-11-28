@@ -1,0 +1,468 @@
+﻿fonte_origem,id_origem,nome_origem,fonte_destino,id_destino,nome_destino,distancia_metros,classificacao_origem
+BUS2,6920c6c2d002d77c,"Avenida Maranguape, 3617",GeoNatal,858,Parada 22 de Janeiro - N620,78.24,revisao_manual
+BUS2,60b8e2d3600f55ac,"Rua Atibaia, 288 - Parada 16 de Dezembro",GeoNatal,642,Parada 16 de Dezembro - N403,11.69,possivel_correspondencia_forte
+BUS2,6e54d362d00f55ac,"Av. Guararapes, 350 - Parada Itariri (Ginásio Nélio Dias)",GeoNatal,652,Parada Itariri - N413,19.48,possivel_correspondencia_forte
+BUS2,6d30c362d00f55ac,"Av. Gov. Antônio de Melo e Souza, 2314",GeoNatal,467,Parada Oceano Pacífico - N227,55.84,revisao_manual
+BUS2,6fe0cf5ee1bf55ac,"Rua General Solon, 89",GeoNatal,416,Parada Urutaí - N176,80.56,revisao_manual
+BUS2,6d34d5a3600f55ac,"Rua Atol das Rocas, 1081",GeoNatal,517,Parada 13 de Março - N278,46.05,possivel_correspondencia
+BUS2,69217f53600f55ac,"Avenida das Fronteiras, 1037",GeoNatal,663,Parada Baía de São José - N424,66.82,revisao_manual
+BUS2,6a4956c2d002d77c,"Avenida Tocantínea, 1096",GeoNatal,629,Parada Jacupiranga - N390,35.51,possivel_correspondencia
+BUS2,6920ceeee1bf55ac,"Rua Visconde de Ouro Preto, 25",GeoNatal,628,Parada Visconde de Ouro Preto - N389,24.76,possivel_correspondencia_forte
+BUS2,60b17ee1b6c2deec,"Av. das Fronteiras, 3241",GeoNatal,658,Parada Unidade de Saúde Santarém - N419,77.83,revisao_manual
+BUS2,68921001b00f55ac,"Av. dos Caboclinhos, 937",GeoNatal,723,Parada Pontal do Norte - N484,60.2,revisao_manual
+BUS2,61021411b00f55ac,"Avenida Cidade Praia, 1301",GeoNatal,731,Parada Estação Nova Natal - N492,71.06,revisao_manual
+BUS2,689605a1b00f55ac,"Avenida Cidade Praia, 1211",GeoNatal,750,Parada Triângulo Mineiro - N511,86.94,revisao_manual
+BUS2,6bf955a1b00f55ac,"Avenida Cidade Praia, 695",GeoNatal,737,Parada Antônio Barros de Lima - N498,18.1,possivel_correspondencia_forte
+BUS2,6894d771b00f55ac,"Avenida Cidade Praia, 272",GeoNatal,735,Parada Bela Vista - N496,72.28,revisao_manual
+BUS2,6d38e1b1b00f55ac,"Rua do Pastoril, 1094",GeoNatal,701,Parada Sanfona - N462,34.08,possivel_correspondencia
+BUS2,610606cee1bf55ac,"Avenida das Cirandas, 422",GeoNatal,692,Parada Amuletos - N453,66.06,revisao_manual
+BUS2,6923a6cee1bf55ac,"Avenida das Cirandas, 995",GeoNatal,690,Parada Congos - N451,84.49,revisao_manual
+BUS2,6fe172d2d00f55ac,"Rua dos Congos, 2930",GeoNatal,685,Parada Ex-Votos - N446,77.99,revisao_manual
+BUS2,6100c2d4100f5eec,"Rua do Coco-de-Roda, 3023",GeoNatal,696,Parada Violeiros - N457,14.99,possivel_correspondencia_forte
+BUS2,6c8952d4100f5eec,"Rua dos Ganzas, 3081",GeoNatal,706,Parada Unidade de Saúde Nova Natal - N467,43.41,possivel_correspondencia
+BUS2,60b7b6c3641f55ac,"Avenida Industrial, 174",GeoNatal,829,Parada Manoel Maria - N591,56.84,revisao_manual
+BUS2,6107b6c3641f55ac,"Avenida Industrial, 944",GeoNatal,830,Parada Comandante Costa - N592,59.37,revisao_manual
+BUS2,610606c3641f55ac,"Avenida Boa Sorte, 1261",GeoNatal,815,Parada 08 de Fevereiro- N577,27.01,possivel_correspondencia_forte
+BUS2,6c8216c3641f55ac,"Rua Tamboara, 1146",GeoNatal,813,Parada 09 de Fevereiro - N575,36.28,possivel_correspondencia
+BUS2,6bf606c3641f55ac,"Avenida Boa Sorte, 1834",GeoNatal,820,Parada Andrade Frazão - N582,32.61,possivel_correspondencia
+BUS2,6fe606c3641f55ac,"Avenida Boa Sorte, 2064",GeoNatal,823,Parada 05 de Fevereiro - N585,63.23,revisao_manual
+BUS2,6fe2177ee1bf55ac,"Avenida Rio Doce, 481",GeoNatal,664,Parada Ilha de São Vicente - N425,67.5,revisao_manual
+BUS2,6d30c363636ee5ac,"Avenida dos Caboclinhos, 960",GeoNatal,714,Parada Caboclinhos - N475,33.76,possivel_correspondencia
+BUS2,6e50c363636ee5ac,"Avenida das Cirandas, 1168",GeoNatal,694,Parada Surubim - N455,33.84,possivel_correspondencia
+BUS2,6928e361b00f55ac,"Rua Bela Vista, 151",GeoNatal,748,Parada São Nestor - 509,26.93,possivel_correspondencia_forte
+BUS2,6c80c363636ee5ac,"Avenida dos Caboclinhos, 943",GeoNatal,714,Parada Caboclinhos - N475,38.99,possivel_correspondencia
+BUS2,60b566c361b2d77c,"Rua Tijuana, 301c",GeoNatal,754,Parada Nina Jales - N515,55.37,revisao_manual
+BUS2,6d317eeee1bf55ac,"Avenida das Cirandas, 949",GeoNatal,690,Parada Congos - N451,76.89,revisao_manual
+BUS2,161d37b004141363,Nova Natal,GeoNatal,731,Parada Estação Nova Natal - N492,81.12,revisao_manual
+BUS2,6890c6c2d002d77c,"Rua José Tôrres, 714",GeoNatal,886,Parada 11 de Janeiro - N648,12.14,possivel_correspondencia_forte
+BUS2,10dfe8e004141363,"Av. Bacharel Tomaz Landim, 1740 - Autoescola do Omar",GeoNatal,609,Parada Havaí - N370,90.99,revisao_manual
+BUS2,60b17411b00f55ac,"Rua Pastor Joaquim Batista de Macedo, 496",GeoNatal,887,Parada João Rodrigues da Silva - N649,58.15,revisao_manual
+BUS2,6fe7b6cee1bf55ac,"Rua Henrique Dias, 1346",GeoNatal,773,Parada Henrique Dias - N534,76.39,revisao_manual
+BUS2,68917776ceeee77c,"Rua Vivaldo Cavalcante, 1013",GeoNatal,894,Parada 09 de Janeiro - N656,61.8,revisao_manual
+BUS2,6d360771b00f55ac,"Rua Ponte Nova, 686",GeoNatal,841,Parada Mirian Freitas - N603,16.01,possivel_correspondencia_forte
+BUS2,6890c771b00f55ac,"Avenida Santarém, 715 A",GeoNatal,845,Parada São Jorge - N607,67.46,revisao_manual
+BUS2,6a40c6c2d002d77c,"Rua Noel Costa, 808",GeoNatal,873,Parada São Severino dos Ramos - N635,16.14,possivel_correspondencia_forte
+BUS2,6c84d6c1b00f55ac,"Rua Noel Costa, 1152",GeoNatal,875,Parada 14 de janeiro- N637,43.11,possivel_correspondencia
+BUS2,6fe0c6c2d002d77c,Av. dos Expedicionários,GeoNatal,928,Parada Jangadeiros - N691,79.02,revisao_manual
+BUS2,14cd3171b4141363,"Av. Bacharel Tomaz Landim, 1061 - Nordestão",GeoNatal,889,Parada Tomaz Landim - N651,77.66,revisao_manual
+BUS2,6fe0c412d00f55ac,"Av. Bacharel Tomaz Landim, 3950",GeoNatal,620,Parada Libanês - N381,22.52,possivel_correspondencia_forte
+BUS2,6c80cf51b00f55ac,Rua sem nome,GeoNatal,930,Parada Alto da Gloria - N681,11.7,possivel_correspondencia_forte
+BUS2,610561b2d00f55ac,"Rua Ilhéus, 2780",GeoNatal,568,Parada Ilhéus - N329,87.17,revisao_manual
+BUS2,6d38e5a1b00f55ac,"Rua Ilhéus, 2801",GeoNatal,553,Parada Porto Belo - N314,69.59,revisao_manual
+BUS2,6bf216c3641f55ac,"Avenida Boa Sorte, 650",GeoNatal,809,Parada 10 de Fevereiro - N571,82.32,revisao_manual
+BUS2,60b216c3641f55ac,"Avenida Boa Sorte, 83",GeoNatal,805,Parada 11 de Fevereiro - N566,51.06,revisao_manual
+BUS2,692216c3641f55ac,"Rua João Paulo II, 529",GeoNatal,807,Parada Flor de Júpiter - N568,42.15,possivel_correspondencia
+BUS2,6fe216c3641f55ac,"Avenida Boa Sorte, 906 A",GeoNatal,811,Parada São Domingos - N573,30.93,possivel_correspondencia
+BUS2,6bf95ee1b6c2deec,"Av. Bacharel Tomaz Landim, 955",GeoNatal,291,Parada Viaduto de Igapó - N051,95.45,revisao_manual
+BUS2,6e53a5aee1bf55ac,"Rua Rainha do Mar, 204 - Terminal de Felipe Camarão",GeoNatal,1300,Parada 11 de Abril - O373,58.32,revisao_manual
+BUS2,6bf176c3641f55ac,"Rua Indomar, 92a",GeoNatal,1305,Parada 12 Abril - O378,42.28,possivel_correspondencia
+BUS2,60b4d2d2d00f55ac,"Rua Santa Cristina, 209",GeoNatal,1100,Parada - O172,64.58,revisao_manual
+BUS2,6c856ee2d002d77c,"Rua Professor Antônio Trigueiro, 466",GeoNatal,1293,Parada Fundação Bradesco - O366,11.61,possivel_correspondencia_forte
+BUS2,6bf7b1b2deef55ac,"Rua Professor Coutinho, 323",GeoNatal,1309,Parada Batistão - O382,22.61,possivel_correspondencia_forte
+BUS2,6c84d1b2deef55ac,"Rua Indomar, 578",GeoNatal,1303,Parada Arco-Iris - O376,11.14,possivel_correspondencia_forte
+BUS2,6fe4d1b2deef55ac,"Rua Mirassol, 959",GeoNatal,1331,Parada 22 de Outubro - O404,99.31,revisao_manual
+BUS2,610606c2d002d77c,"Rua Mirai, 89",GeoNatal,1329,Parada 23 de Outubro- O402,27.9,possivel_correspondencia_forte
+BUS2,689561b2deef55ac,"Av. Industrial João Francisco da Mota, 4365",GeoNatal,1336,Parada Santa Clara - O410,84.43,revisao_manual
+BUS2,6d3606c2d002d77c,"Rua Mira Mangue, 17",GeoNatal,1319,Parada 26 de Outubro - O392,33.55,possivel_correspondencia
+BUS2,6bf606c2d002d77c,"Rua Mira Mangue, 15a",GeoNatal,1325,Parada 24 de Outubro - O398,16.18,possivel_correspondencia_forte
+BUS2,6a4606c2d002d77c,"Rua Itamar Maciel, 410",GeoNatal,1314,Parada 14 de Abril - O387,54.37,revisao_manual
+BUS2,6a4566c2d002d77c,"Av. Pres. Ranieri Mazzilli, 1129",GeoNatal,1353,Parada 27 de Abril - O428,54.67,revisao_manual
+BUS2,6893a6c6ceeee77c,"Av. Pres. Ranieri Mazzilli, 21",GeoNatal,1346,Parada 24 de Abril - O421,47.76,possivel_correspondencia
+BUS2,6e5176c6ceeee77c,"Av. Industrial João Francisco da Mota, 3978",GeoNatal,1333,Parada Pelotas - O406,13.51,possivel_correspondencia_forte
+BUS2,6d3176c6ceeee77c,"Av. Pres. Ranieri Mazzilli, 352",GeoNatal,1339,Parada Sereia - O413,52.35,revisao_manual
+BUS2,6bf566c2d002d77c,"Av. Pres. Ranieri Mazzilli, 15",GeoNatal,1352,Parada 16 de Outubro - O427,25.08,possivel_correspondencia_forte
+BUS2,6a42177ee1bf55ac,"Av. Capitão-Mor Gouveia, 727",GeoNatal,1209,Parada Campos - O281,34.09,possivel_correspondencia
+BUS2,692606c2d002d77c,"Rua Raínha do Mar, 804",GeoNatal,1316,Parada Conde - O389,40.21,possivel_correspondencia
+BUS2,68956ee2d002d77c,"Rua Padre Cícero, 520",GeoNatal,1285,Parada 6 de Abril - O358,70.77,revisao_manual
+BUS2,6c87bee2d002d77c,"Rua Santa Maria Madalena, 59",GeoNatal,1380,Parada Jardinense - O451,22.9,possivel_correspondencia_forte
+BUS2,6a460ee2d002d77c,"Rua São José, 753",GeoNatal,1123,Parada 16 de Março - O195,61.42,revisao_manual
+BUS2,6d321ee2d002d77c,"Rua Santiago, 3892",GeoNatal,1130,Parada Santiago - O202,37.77,possivel_correspondencia
+BUS2,6e521ee2d002d77c,"Rua Montevidéu, 3801",GeoNatal,1132,Parada Bogotá - O204,53.78,revisao_manual
+BUS2,68960ee2d002d77c,"Rua São José, 618",GeoNatal,1126,Parada 28 de Novembro- O198,50.86,revisao_manual
+BUS2,6c860ee2d002d77c,"Rua Santa Clara, 589",GeoNatal,1121,Parada 15 de Março - O193,9.04,possivel_correspondencia_forte
+BUS2,6fe60ee2d002d77c,"Rua Santa Clara, 449",GeoNatal,1120,Parada Santa Cristina - O192,13.63,possivel_correspondencia_forte
+BUS2,6107bee2d002d77c,"Rua Professor Aureliano de Medeiros Filho, 16",GeoNatal,1118,Parada 14 de Março - O190,54.59,revisao_manual
+BUS2,6927bee2d002d77c,"Rua Pai Celestial, 204",GeoNatal,1115,Parada Aureliano de Medeiros Filho - O187,28.08,possivel_correspondencia_forte
+BUS2,6bf7bee2d002d77c,"Rua Pai Celestial, 528",GeoNatal,1112,Parada 13 de Março - O184,20.01,possivel_correspondencia_forte
+BUS2,6d356ee2d002d77c,"Rua Padre Cícero, 185",GeoNatal,1288,Parada São Vicente - O361,13.49,possivel_correspondencia_forte
+BUS2,6927b361b1b2d77c,"Rua Professor Coutinho, 2020",GeoNatal,1086,Parada Vivendas do Planalto - O158,37.05,possivel_correspondencia
+BUS2,6bf21002d1b2d77c,"Rua Engenheiro João Hélio Alves Rocha, 1911",GeoNatal,953,Parada Jardim Imperial - O023,37.06,possivel_correspondencia
+BUS2,692601b2deef55ac,"Rua Serra da Jurema, 8070",GeoNatal,1718,Parada Serra do Bujari - S338,22.17,possivel_correspondencia_forte
+BUS2,6107b1b2deef55ac,"Rua Dom Antônio de Almeida Lustosa, 91",GeoNatal,976,Parada Igreja do Planalto - O047,17.79,possivel_correspondencia_forte
+BUS2,6fe60363636ee5ac,"Rua Paracati, 25",GeoNatal,978,Parada Plateau - O049,77.3,revisao_manual
+BUS2,6a460363636ee5ac,"Rua Paracati, 941",GeoNatal,988,Parada 19 de Dezembro - O059,43.69,possivel_correspondencia
+BUS2,69260363636ee5ac,"Rua Raínha do Mar, 37",GeoNatal,987,Parada 25 de Fevereiro - O058,77.7,revisao_manual
+BUS2,61060363636ee5ac,"Rua Raínha do Mar, 1",GeoNatal,985,Parada Marcos Augusto Teixeira - O056,18.39,possivel_correspondencia_forte
+BUS2,6e521363636ee5ac,"Travessa João Hélio, 322",GeoNatal,955,Parada Mirassol - O025,12.67,possivel_correspondencia_forte
+BUS2,6bf21363636ee5ac,"Rua Engenheiro João Hélio Alves Rocha, 2282",GeoNatal,983,Parada 24 de Fevereiro - O054,39.53,possivel_correspondencia
+BUS2,6e521002d1b2d77c,"Rua Engenheiro João Hélio Alves Rocha, 1620",GeoNatal,951,Parada Cafarnaum - O021,14.2,possivel_correspondencia_forte
+BUS2,6d321002d1b2d77c,"Rua Engenheiro João Hélio Alves Rocha, 1372",GeoNatal,949,Parada Agrestina - O019,7.79,possivel_correspondencia_forte
+BUS2,68960002d1b2d77c,"Rua Engenheiro João Hélio Alves Rocha, 1726",GeoNatal,945,Parada Maria de Araújo - O015,17.58,possivel_correspondencia_forte
+BUS2,61095ee5a5a416cc,"Rua Agrestina, 1673",GeoNatal,931,Parada Santa Quitéria - O001,14.54,possivel_correspondencia_forte
+BUS2,6c88e002d1b2d77c,"Rua Monte Rei, 827",GeoNatal,969,Parada 22 de Fevereiro - O040,25.12,possivel_correspondencia_forte
+BUS2,6927b1b2deef55ac,"Rua Mira Mangue, 1023a",GeoNatal,978,Parada Plateau - O049,17.62,possivel_correspondencia_forte
+BUS2,6c88eee1b6c2deec,"Rua Mira Mangue, 1266",GeoNatal,980,Parada 21 de Dezembro - O051,92.24,revisao_manual
+BUS2,6c821363636ee5ac,"Rua Engenheiro João Hélio Alves Rocha, 7",GeoNatal,957,Parada Rainha do Mar - O027,13.78,possivel_correspondencia_forte
+BUS2,13bd360f55aee413,"Rua Antônio Freire de Lemos, 40",GeoNatal,996,Parada Parada 27 de Fevereiro- O067,52.31,revisao_manual
+BUS2,60b4d361b1b2d77c,"Rua Engenheiro João Hélio Alves Rocha, 3468",GeoNatal,962,Parada Ulisses Guimarães - O033,11.43,possivel_correspondencia_forte
+BUS2,6104d361b1b2d77c,"Rua Antônio Freire de Lemos, 2",GeoNatal,994,Parada Albertina Bezerra - O065,37.05,possivel_correspondencia
+BUS2,161107bf55aee413,"Rua Monte Rei, 510",GeoNatal,967,Parada 26 de Dezembro - O038,20.34,possivel_correspondencia_forte
+BUS2,61095002d1b2d77c,"Rua Monte Rei, 690",GeoNatal,965,Parada Monte Celeste - O036,11.23,possivel_correspondencia_forte
+BUS2,68995002d1b2d77c,"Rua Monte Rei, 920b",GeoNatal,963,Parada Iolanda Montenegro - O034,20.63,possivel_correspondencia_forte
+BUS2,6a47b5a2d1b2d77c,"Rua Agrestina, 1442",GeoNatal,942,Parada Abreulândia - O012,10.22,possivel_correspondencia_forte
+BUS2,6894d6c2d002d77c,"Rua de Santos Reis, 200",GeoNatal,1014,Parada Santos Reis - O086,18.54,possivel_correspondencia_forte
+BUS2,6104d6c2d002d77c,"Rua Novo Guarapes, 202",GeoNatal,1010,Parada 28 de Fevereiro -O082,58.76,revisao_manual
+BUS2,6e5566c2d002d77c,"Rua Novo Guarapes, 80",GeoNatal,1012,Parada Rio Guarapes - O084,27.14,possivel_correspondencia_forte
+BUS2,60b4d6c2d002d77c,"Rua Novo Guarapes, 524",GeoNatal,1007,Parada Novo Guarapes - O079,11.49,possivel_correspondencia_forte
+BUS2,6927b6c2d002d77c,"Rua Lagoa Nova, 261",GeoNatal,1003,Parada Nova Descoberta - O075,59.0,revisao_manual
+BUS2,6bf4dee2d002d77c,"Rua da Ribeira, 12",GeoNatal,1378,Parada Petrópolis - O074,66.72,revisao_manual
+BUS2,6893a5a2d1b2d77c,"Avenida Solange Nunes do Nascimento, 711",GeoNatal,1018,Parada Bela Vista - O090,30.44,possivel_correspondencia
+BUS2,60b95ee2d002d77c,"Rua Paracati, 25",GeoNatal,978,Parada Plateau - O049,67.03,revisao_manual
+BUS2,6e560361b1b2d77c,"Rua Bom Jesus, 405",GeoNatal,1082,Parada 7 de Dezembro - O154,19.62,possivel_correspondencia_forte
+BUS2,61060361b1b2d77c,"Rua Maranata, 3004",GeoNatal,1077,Parada 7 de Março- O149,89.85,revisao_manual
+BUS2,6bf21361b1b2d77c,"Rua Indomar, 412",GeoNatal,960,Parada Pantanal - O030,58.82,revisao_manual
+BUS2,116d356775aee413,"Rua Eng. João Hélio Alves Rocha, 3223",GeoNatal,1381,Parada Antônio de Freire de Lemos - O031,18.56,possivel_correspondencia_forte
+BUS2,6e521361b1b2d77c,"Rua Maranata, 1894",GeoNatal,1376,Parada 6 de Outubro - O451,16.02,possivel_correspondencia_forte
+BUS2,68960361b1b2d77c,"Rua Luiz Maranhão, 01",GeoNatal,1079,Parada 8 de Dezembro- O151,15.2,possivel_correspondencia_forte
+BUS2,6fe60361b1b2d77c,"Rua Bom Jesus, 65",GeoNatal,1081,Parada Renascer - O153,14.81,possivel_correspondencia_forte
+BUS2,1f89256004141363,Pitimbu,GeoNatal,992,Parada Solar das Estações - O063,62.68,revisao_manual
+BUS2,6d38e6c2d002d77c,Rua Francisco Madureira,GeoNatal,361,Parada Lagoa Parque das Dunas - N121,24.36,possivel_correspondencia_forte
+BUS2,60b0c6c2d002d77c,"Rua Mar do Sul, 19A",GeoNatal,363,Parada Mar do Sul - N123,59.1,revisao_manual
+BUS2,6fe8e413600f55ac,Av. Mar do Caribe,GeoNatal,355,Parada Pescada - N115,57.83,revisao_manual
+BUS2,6100c6c2d002d77c,"Avenida Barragem Armando Ribeiro, 87b",GeoNatal,338,Parada Açude Castelo Branco - N098,18.95,possivel_correspondencia_forte
+BUS2,6c88e6c2d002d77c,"Rua Acude Santa Rita De Cassia, 24",GeoNatal,297,Parada Ferreira de Souza - N057,33.55,possivel_correspondencia
+BUS2,6fe56eeee1bf55ac,"Av. Gov. Antônio de Melo e Souza, 1978",GeoNatal,464,Parada Castelo Branco - N224,27.94,possivel_correspondencia_forte
+BUS2,692176cee1bf55ac,Saída da Ponte Newton Navarro,GeoNatal,254,Parada Viaduto da Redinha - N014,52.1,revisao_manual
+BUS2,60b171b3600f55ac,"Avenida Moema Tinoco da Cunha Lima, 2064",GeoNatal,294,Parada Jorge Varela Santiago - N054,35.79,possivel_correspondencia
+BUS2,6e595361b00f55ac,Av. Mar do Caribe,GeoNatal,356,Parada Agulha - N116,83.67,revisao_manual
+BUS2,6c8951b1b00f55ac,Rua sem nome,GeoNatal,349,Parada Efraim Vera - N109,13.3,possivel_correspondencia_forte
+BUS2,6c856001b00f55ac,"Rua Mar do Sul, 384",GeoNatal,352,Parada Unidade de Saúde Parque das Dunas - N112,7.22,possivel_correspondencia_forte
+BUS2,69217001b00f55ac,Rua Mar do Sul,GeoNatal,353,Parada Viola - N113,52.32,revisao_manual
+BUS2,6e57b411b00f55ac,Rua sem nome,GeoNatal,303,Parada Estrada de Genipabú - N063,91.77,revisao_manual
+BUS2,157a44d7777ee1b3,"Av. Moema Tinoco da Cunha Lima, 1025",GeoNatal,298,Parada Cemitério do Pajuçara - N058,16.7,possivel_correspondencia_forte
+BUS2,69256362d00f55ac,"Av. Moema Tinoco da Cunha Lima, 3557",GeoNatal,314,Parada Primavera - N074,23.81,possivel_correspondencia_forte
+BUS2,6e5561b1b00f55ac,"Rua William Marinho De Leiros, 261",GeoNatal,261,Parada Pinheiro da Luz - N021,74.5,revisao_manual
+BUS2,6e5606cee1bf55ac,"Rua dos Imigrantes, 1085",GeoNatal,385,Parada Lagoa Real - N145,10.34,possivel_correspondencia_forte
+BUS2,17afe0c1b4141363,"Av. Ulisses Guimarães, 215",GeoNatal,250,Parada Cajú - N010,90.95,revisao_manual
+BUS2,6e54df52d002d77c,"Av. Gov. Antônio de Melo e Souza, 1244",GeoNatal,458,Parada Vale do Sol - N218,36.69,possivel_correspondencia
+BUS2,6a43a6c3641f55ac,"Av. Dr. João Medeiros Filho, 5320",GeoNatal,261,Parada Pinheiro da Luz - N021,20.3,possivel_correspondencia_forte
+BUS2,6103a363636ee5ac,"Rua João Carlos de Souza, 55",GeoNatal,48,Parada Wilson Miranda - L048,82.71,revisao_manual
+BUS2,14c924d7777ee1b3,"Rua São João de Deus, 3 - Colégio São José",GeoNatal,65,Parada Mercado do Peixe - L065,35.82,possivel_correspondencia
+BUS2,6d317363636ee5ac,"Rua João Carlos de Souza, 44",GeoNatal,48,Parada Wilson Miranda - L048,99.13,revisao_manual
+BUS2,116fe4d2d5af51b3,"Rua dos Lírios, 1928",GeoNatal,261,Parada Pinheiro da Luz - N021,57.99,revisao_manual
+BUS2,60b8eee361b2d77c,"Avenida Deodoro da Fonseca, 480",GeoNatal,130,Parada Hospital Varela Santiago - L130,24.53,possivel_correspondencia_forte
+BUS2,1610b0c004141363,"Av. Rio Branco, 451 - Parada Intermunicipal",GeoNatal,138,Parada Winston Churchill - L138,92.16,revisao_manual
+BUS2,6c83a363636ee5ac,"Av. Prudente de Morais, 2188",GeoNatal,121,Parada Virgílio Dantas - L121,93.46,revisao_manual
+BUS2,6d30cf53600f55ac,"Av. Prudente de Morais, 3810",GeoNatal,1787,Parada CEI - S406,27.65,possivel_correspondencia_forte
+BUS2,13bfe4d5a6c2d2d3,"Av. Perimetral Sul, 28",GeoNatal,1046,Parada Perimetral Sul - O118,89.26,revisao_manual
+BUS2,120fe4d5a6c2d2d3,"Av. Perimetral Sul, 122",GeoNatal,1065,Parada 10 de Dezembro - O137,42.16,possivel_correspondencia
+BUS2,10dfe4d5a6c2d2d3,"Av. Perimetral Sul, 480",GeoNatal,1046,Parada Perimetral Sul - O118,93.79,revisao_manual
+BUS2,6898ef5ee1bf55ac,"Rua Augusto Calheiros, 33",GeoNatal,1027,Parada Norte - O099,77.52,revisao_manual
+BUS2,6e5216c1b00f55ac,"Av. Felizardo Firmino Moura, 901",GeoNatal,1181,Parada Mosquito - O253,19.11,possivel_correspondencia_forte
+BUS2,6c8606cee1bf55ac,"Rua Augusto Calheiros, 95c",GeoNatal,1032,Parada Augusto Calheiro - O104,44.65,possivel_correspondencia
+BUS2,6894d1b1b00f55ac,"Av. Capitão-Mor Gouveia, 1135 - Green Life",GeoNatal,1214,Parada 27 de Março - O286,48.6,possivel_correspondencia
+BUS2,6d36077ee1bf55ac,"Av. Capitão-Mor Gouveia, 913",GeoNatal,1213,Parada CAERN Zona Oeste - O285,28.73,possivel_correspondencia_forte
+BUS2,116fe605aee2d1b3,"Av. Rui Barbosa, 1690",GeoNatal,196,Parada Unicat - L196,60.08,revisao_manual
+BUS2,6bf21ee2d002d77c,"Rua Pelotas, 41",GeoNatal,1133,Parada Novo Hamburgo - O205,81.69,revisao_manual
+BUS2,68921ee2d002d77c,"Rua Pelotas, 67",GeoNatal,1134,Parada 18 de Março - O206,36.36,possivel_correspondencia
+BUS2,10dd321f5f5772d3,"Rua Manoel de Castro, 201",GeoNatal,1169,Parada Belo Monte - O241,73.68,revisao_manual
+BUS2,61095361b00f55ac,"Rua Adolfo Gordo, 2317",GeoNatal,1218,Parada Patos - O290,86.47,revisao_manual
+BUS2,6a421ee2d002d77c,"Rua Pelotas, 41",GeoNatal,1133,Parada Novo Hamburgo - O205,87.35,revisao_manual
+BUS2,6bf0c363636ee5ac,"Rua Coronel Norton Chaves, 2256 - Saída da Salgado Filho",GeoNatal,1611,Parada Carvão de Pedra - S231,18.04,possivel_correspondencia_forte
+BUS2,14c9256004141363,Padre João Maria,GeoNatal,164,Parada Augusto Monteiro - L164,40.87,possivel_correspondencia
+BUS2,69217ee1b00f55ac,"Av. Cel. Estevam, 487 - Parada Intermunicipal",GeoNatal,160,Parada Central do Cidadão Alecrim - L160,70.77,revisao_manual
+BUS2,161897b36f56c003,"Av. Almirante Alexandrino de Alencar, 690",GeoNatal,184,Parada Paula Antunes - L184,31.18,possivel_correspondencia
+BUS2,17ad33a004141363,"Av. Dão Silveira, 3672 - Lampadinha",GeoNatal,1641,Parada -22 de Maio S261,50.19,revisao_manual
+BUS2,6fe211beef5ee77c,"Av. Dão Silveira, 7850 - Assaí",GeoNatal,1631,Parada Alto do Monte Belo - S251,82.1,revisao_manual
+BUS2,6890c002d1b2d77c,"Rua Cidade do Sol, 1109",GeoNatal,1663,Parada Boanerges Soares - S283,13.68,possivel_correspondencia_forte
+BUS2,6d38e001b00f55ac,Rua Marechal Rondon,GeoNatal,1765,Parada Valdir Targino - S385,63.43,revisao_manual
+BUS2,60b7b6c2d002d77c,"Rua Ataulfo Alves, 1915 - Espaço Candelária",GeoNatal,1769,Parada Paulo Lira - S389,51.81,revisao_manual
+BUS2,60b4d363636ee5ac,"Rua General Couto Magalhães, 2",GeoNatal,1736,Parada Marquês de Aracati - S356,10.81,possivel_correspondencia_forte
+BUS2,68956363636ee5ac,"Av. dos Xavantes, 1010",GeoNatal,1711,Parada Rio Parapanema - S331,13.0,possivel_correspondencia_forte
+BUS2,6927b363636ee5ac,"Rua Rio Gramame, 7705",GeoNatal,1707,Parada Niquelandia - S327,51.5,revisao_manual
+BUS2,161fe951b415a2d3,Av. Pref. Omar O’Grady - Parque da Cidade Dom Nivaldo Monte,GeoNatal,1748,Parada José Tavares da Silva - S368,71.3,revisao_manual
+BUS2,6a47b363636ee5ac,"Avenida Prudente de Morais, 6671",GeoNatal,1771,Parada Ernesto Nazareth - S391,39.81,possivel_correspondencia
+BUS2,17afe951b415a2d3,"Av. Pref. Omar O’Grady, 8900",GeoNatal,1750,Parada Francisco Luciano de Oliveira - S370,79.38,revisao_manual
+BUS2,6a456363636ee5ac,"Rua Engenheiro Joaquim Cardoso, 669",GeoNatal,1724,Parada Jurema - S344,21.14,possivel_correspondencia_forte
+BUS2,6c856363636ee5ac,"Rua Engenheiro Joaquim Cardoso, 376",GeoNatal,1727,Parada Maria dos Martírios Lisboa de Menezes - S347,47.91,possivel_correspondencia
+BUS2,6fe952d1b1b2d77c,"Rua Oiti, 266",GeoNatal,1668,Parada Jequitibá - S288,75.93,revisao_manual
+BUS2,6a48eee1b6c2deec,Rua dos Pintassilgos com Rua dos Concrizes,GeoNatal,1682,Parada Concrizes - S302,15.15,possivel_correspondencia_forte
+BUS2,6898eee1b6c2deec,"Rua dos Pintassilgos, 546",GeoNatal,1683,Parada Condor - S303,12.76,possivel_correspondencia_forte
+BUS2,6928eee1b6c2deec,Rua dos Pintassilgos com Rua dos Cardeais,GeoNatal,1684,Parada Cardeais - S304,17.46,possivel_correspondencia_forte
+BUS2,60b8eee1b6c2deec,"Rua dos Pintassilgos, 1197",GeoNatal,1685,Parada Cisnes - S305,12.13,possivel_correspondencia_forte
+BUS2,6108eee1b6c2deec,Rua dos Pintassilgos com Rua do Melro,GeoNatal,1686,Parada Melro - S306,15.82,possivel_correspondencia_forte
+BUS2,6d34d2d006c2deec,"Rua do Ferreiro, 8040",GeoNatal,1715,Parada Ferreiro - S335,29.36,possivel_correspondencia_forte
+BUS2,610605a2d1b2d77c,"Rua Bela Vista, 158",GeoNatal,1043,Parada 5 de Março - O115,18.07,possivel_correspondencia_forte
+BUS2,6108e772d002d77c,"Rua Delmiro Gouveia, 12",GeoNatal,1865,Parada -1 de Setembro S484,34.95,possivel_correspondencia
+BUS2,61056362d1b2d77c,"Avenida São Miguel dos Caribés, 21",GeoNatal,1549,Parada Lourdes Guilherme - S169,88.45,revisao_manual
+BUS2,6d37b362d1b2d77c,"Rua Juiz de Fora, 2939",GeoNatal,1517,Parada Lagoa Dourada - S137,26.47,possivel_correspondencia_forte
+BUS2,6e57b362d1b2d77c,"Av. Porto de Pedras, 4630",GeoNatal,1551,Parada João Pinheiro - S171,34.68,possivel_correspondencia
+BUS2,6fe60362d1b2d77c,"Avenida das Alagoas, 1477",GeoNatal,1529,Parada Camaducaia - S149,27.66,possivel_correspondencia_forte
+BUS2,161fe4d5a6c2d2d3,Tv. Getúlio Vargas,GeoNatal,1022,Parada União do Povo - O094,36.39,possivel_correspondencia
+BUS2,1208921004141363,"Av. Sen. Salgado Filho, 3751 - Parada Intermunicipal",GeoNatal,1645,Parada Verbenas - S265,79.49,revisao_manual
+BUS2,6d3606cee1bf55ac,"Rua Túlio Fernandes, 909",GeoNatal,41,Parada Túlio Fernandes - L041,39.0,possivel_correspondencia
+BUS2,60b0c6c3641f55ac,"Rua do Motor, 885",GeoNatal,36,Parada Antônio Santa Cruz - L036,70.37,revisao_manual
+BUS2,6e5956c3641f55ac,"Av. Gov. Silvio Pedroza, 250",GeoNatal,32,Parada Klebson Nascimento - L032,84.95,revisao_manual
+BUS2,6d3565a3600f55ac,"Av. Hermes da Fonseca, 603",GeoNatal,85,Parada Mipibu - L085,35.45,possivel_correspondencia
+BUS2,6fe95361b1b2d77c,"Rua Miramar, 374",GeoNatal,56,Parada Miramar - L056,42.15,possivel_correspondencia
+BUS2,6d34d361b1b2d77c,"Av. Hermes da Fonseca, 657",GeoNatal,86,Parada Açu - L086,29.09,possivel_correspondencia_forte
+BUS2,13b0b176cf52d5a3,"Rua Fabrício Pedroza, 52",GeoNatal,38,Parada Jorge Romano - L038,90.02,revisao_manual
+BUS2,6a4565a2d1b2d77c,"Av. Sen. Dinarte de Medeiros Mariz, 795",GeoNatal,2,Parada 31 de Agosto - L002,35.99,possivel_correspondencia
+BUS2,6a43a361b1b2d77c,"Avenida Praia de Búzios, 9034",GeoNatal,1436,Parada Baía das Canárias - S055,9.63,possivel_correspondencia_forte
+BUS2,161fe5641f5f5413,"Av. Praia de Tibau, 2164",GeoNatal,1439,Parada Praia de Jacumã - S058,60.72,revisao_manual
+BUS2,6a4176c2d002d77c,"Avenida Praia de Búzios, 9115",GeoNatal,1435,Parada Praia de Pajuçara - S054,12.1,possivel_correspondencia_forte
+BUS2,6c80cf52d002d77c,"Av. Deputado Antônio Florêncio de Queiroz, 2242",GeoNatal,1432,Parada Praia de Pirangi - S051,42.16,possivel_correspondencia
+GeoNatal,1,Parada -01 de Junho L001,BUS2,692956c3641f55ac,"Av. Sen. Dinarte de Medeiros Mariz, 800",33.81,possivel_correspondencia
+GeoNatal,8,Parada Maria Elenir - L008,BUS2,6fe956c3641f55ac,"Av. Gov. Silvio Pedroza, 299",31.14,possivel_correspondencia
+GeoNatal,9,Parada InterCity - L009,BUS2,6c8956c3641f55ac,"Av. Gov. Silvio Pedroza, 200",28.4,possivel_correspondencia_forte
+GeoNatal,12,Parada Igreja de Areia Preta - L012,BUS2,6d3956c3641f55ac,"Av. Gov. Silvio Pedroza, 251",17.79,possivel_correspondencia_forte
+GeoNatal,13,Parada Odilon Garcia - L013,BUS2,6100c6c3641f55ac,"Rua Fabrício Pedroza, 105",94.92,revisao_manual
+GeoNatal,22,Parada 04 de Junho - L022,BUS2,61017002d1b2d77c,"Decima Travessa Joao XXIII, 700",19.37,possivel_correspondencia_forte
+GeoNatal,38,Parada Jorge Romano - L038,BUS2,60b0c6c3641f55ac,"Rua do Motor, 885",78.28,revisao_manual
+GeoNatal,41,Parada Túlio Fernandes - L041,BUS2,6fe7bf5ee1bf55ac,"Rua Túlio Fernandes, 50",33.02,possivel_correspondencia
+GeoNatal,49,Parada Delegacia de Brasília Teimosa - L049,BUS2,689212d3600f55ac,"Av. 25 de Dezembro, 32",61.18,revisao_manual
+GeoNatal,51,Parada Liberdade - L051,BUS2,6e5562d3600f55ac,"Av. Pres. Café Filho, 36",22.44,possivel_correspondencia_forte
+GeoNatal,64,Parada Canto do Mangue - L064,BUS2,1e3894d7777ee1b3,"Rua São João de Deus, 14",17.12,possivel_correspondencia_forte
+GeoNatal,87,Parada Estádio Juvenal Lamartine - L087,BUS2,6d34d361b1b2d77c,"Av. Hermes da Fonseca, 657",66.14,revisao_manual
+GeoNatal,90,Parada Ângelo Varela - L090,BUS2,6d37b5a2d1b2d77c,"Av. Hermes da Fonseca, 1080",22.72,possivel_correspondencia_forte
+GeoNatal,103,Parada Felipe Camarão - L103,BUS2,6bf0c6c3641f55ac,"Av. Deodoro da Fonseca, 359",98.26,revisao_manual
+GeoNatal,120,Parada José Bezerra - L120,BUS2,6d33a363636ee5ac,"Av. Prudente de Morais, 2133",81.54,revisao_manual
+GeoNatal,128,Parada Chácara - L128,BUS2,6bf0c6c3641f55ac,"Av. Deodoro da Fonseca, 359",24.76,possivel_correspondencia_forte
+GeoNatal,129,Parada José Pinto - L129,BUS2,60b8eee361b2d77c,"Avenida Deodoro da Fonseca, 480",27.83,possivel_correspondencia_forte
+GeoNatal,145,Parada Praça Augusto Severo Plataforma Zona Oeste - L145,BUS2,6e5211beef5ee77c,Praça Augusto Severo,31.07,possivel_correspondencia
+GeoNatal,147,Parada Praça Augusto Severo Plataforma Teatro - L147,BUS2,6e5211beef5ee77c,Praça Augusto Severo,13.81,possivel_correspondencia_forte
+GeoNatal,151,Parada Metropolitana Plataforma Zona Norte - L151,BUS2,6c84d77ee1bf55ac,"Rua Padre João Manoel, 48",18.09,possivel_correspondencia_forte
+GeoNatal,152,Parada Praça João Tiburcio - L152,BUS2,6e556002d00f55ac,"Rua Padre João Manoel, 630",37.54,possivel_correspondencia
+GeoNatal,173,Parada Vilagran Carbita - L173,BUS2,1f80b7bf55aee413,"Av. Alm. Alexandrino de Alencar, 1366",28.53,possivel_correspondencia_forte
+GeoNatal,176,Parada Bartolomeu Fagundes - L176,BUS2,1f8897b36f56c003,"Av. Almirante Alexandrino de Alencar, 1326",92.0,revisao_manual
+GeoNatal,178,Parada Múcio Galvão - L178,BUS2,1e3897b36f56c003,"Av. Almirante Alexandrino de Alencar, 1118",37.54,possivel_correspondencia
+GeoNatal,179,Parada Academia de Polícia - L179,BUS2,6a47b2d006c2deec,"Av. Almirante Alexandrino de Alencar, 959",73.95,revisao_manual
+GeoNatal,183,Parada Jaguarari - L183,BUS2,6927b2d006c2deec,"Av. Almirante Alexandrino de Alencar, 695",53.14,revisao_manual
+GeoNatal,188,Parada Centro Clínico da PM - L188,BUS2,120927b1b4141363,"Av. Almirante Alexandrino de Alencar, 101 - Parada Intermunicipal",34.98,possivel_correspondencia
+GeoNatal,195,Parada TRE - L195,BUS2,6c80c6c2d002d77c,"Av. Alm. Alexandrino de Alencar, 832",80.59,revisao_manual
+GeoNatal,199,Parada Dom Marcolino Dantas - L199,BUS2,6107b6c3600f55ac,"Av. Pres. Bandeira, 978",54.15,revisao_manual
+GeoNatal,200,Parada Álvaro Carrilho - L200,BUS2,6107b6c3600f55ac,"Av. Pres. Bandeira, 978",89.43,revisao_manual
+GeoNatal,229,Parada 19 de Agosto - L229,BUS2,6bf21f52d00f55ac,"Rua dos Caicós, 1807",91.02,revisao_manual
+GeoNatal,253,Parada Ponte Newton Navarro - N013,BUS2,6a40c002d00f55ac,Entrada da Ponte Newton Navarro,47.74,possivel_correspondencia
+GeoNatal,293,Parada Mário Siqueira - N053,BUS2,60b171b3600f55ac,"Avenida Moema Tinoco da Cunha Lima, 2064",37.58,possivel_correspondencia
+GeoNatal,297,Parada Ferreira de Souza - N057,BUS2,157a44d7777ee1b3,"Av. Moema Tinoco da Cunha Lima, 1025",17.77,possivel_correspondencia_forte
+GeoNatal,314,Parada Primavera - N074,BUS2,13bbf4d7777ee1b3,"Av. Moema Tinoco da Cunha Lima, 3590",16.4,possivel_correspondencia_forte
+GeoNatal,327,Parada Limoeiro - N087,BUS2,6897b772d00f55ac,"Av. Dr. João Medeiros Filho, 3550 - Parada Mamoeiro",96.3,revisao_manual
+GeoNatal,331,Parada 21 de Fevereiro - N091,BUS2,6e53af5ee1bf55ac,"Av. Dr. João Medeiros Filho, 3545 - Parada Augusto Cesino Monteiro de Medeiros",57.52,revisao_manual
+GeoNatal,341,Parada Açude Tourão - N101,BUS2,6bf17eeee1bf55ac,Rua sem nome,96.85,revisao_manual
+GeoNatal,350,Parada Mar Cáspio - N110,BUS2,6927b363600f55ac,"Avenida Mar Mediterrâneo, 192",14.63,possivel_correspondencia_forte
+GeoNatal,351,Parada Piraúna - N111,BUS2,692606c2d00f55ac,"Rua Mar do Sul, 384",12.59,possivel_correspondencia_forte
+GeoNatal,354,Parada Garoupa - N114,BUS2,61060001b00f55ac,Rua Mar do Sul,74.8,revisao_manual
+GeoNatal,364,Parada Roberval Pinheiro Borges - N124,BUS2,6d37b1b1b00f55ac,Av. Mar do Caribe,87.91,revisao_manual
+GeoNatal,371,Parada 17 de Março - N131,BUS2,14cbf4d7777ee1b3,"Av. Moema Tinoco da Cunha Lima, 2912",66.78,revisao_manual
+GeoNatal,384,Parada Juatinga - N144,BUS2,6d34df52d002d77c,"Rua dos Imigrantes, 1084",31.13,possivel_correspondencia
+GeoNatal,431,Parada Tancredo Neves - N191,BUS2,6e560f51b00f55ac,"Av. Gov. Antônio de Melo e Souza, 1973",43.37,possivel_correspondencia
+GeoNatal,436,Parada Planície do Amazonas - N196,BUS2,6a4952d3600f55ac,"Av. Gov. Antônio de Melo e Souza, 2349",64.25,revisao_manual
+GeoNatal,437,Parada Planície do Paraguai - N197,BUS2,6a4952d3600f55ac,"Av. Gov. Antônio de Melo e Souza, 2349",46.44,possivel_correspondencia
+GeoNatal,438,Parada Apolônio Félix - N198,BUS2,6899577ee1bf55ac,"Av. Dr. Juliano Moreira, 10",84.93,revisao_manual
+GeoNatal,439,Parada São Rufino - N199,BUS2,6899577ee1bf55ac,"Av. Dr. Juliano Moreira, 10",79.91,revisao_manual
+GeoNatal,449,Parada 10 de Março - N209,BUS2,6bf95ee2d00f55ac,"Av. Gov. Antônio de Melo e Souza, 1709 - Parada do Peixe",79.64,revisao_manual
+GeoNatal,457,Parada Antônio José Sampaio - N217,BUS2,6e54df52d002d77c,"Av. Gov. Antônio de Melo e Souza, 1244",48.02,possivel_correspondencia
+GeoNatal,463,Parada Itororós - N223,BUS2,6e560f51b00f55ac,"Av. Gov. Antônio de Melo e Souza, 1973",9.94,possivel_correspondencia_forte
+GeoNatal,468,Parada Tarauca - N228,BUS2,6a4952d3600f55ac,"Av. Gov. Antônio de Melo e Souza, 2349",30.39,possivel_correspondencia
+GeoNatal,518,Parada Lagoa do Amanã - N279,BUS2,6bf8eee3600f55ac,"Rua Atol das Rocas, 1072",49.8,possivel_correspondencia
+GeoNatal,519,Parada Ilha Trindade - N280,BUS2,6d360ee3600f55ac,"Rua Ilha de Marajó, 1052a",51.81,revisao_manual
+GeoNatal,542,Parada Bom Retiro - N303,BUS2,69217f5ee1bf55ac,"Rua Serra Negra, 430",73.62,revisao_manual
+GeoNatal,543,Parada Nova Iguaçu - N304,BUS2,69217f5ee1bf55ac,"Rua Serra Negra, 430",51.46,revisao_manual
+GeoNatal,548,Parada Concórdia - N309,BUS2,6890c1b3600f55ac,"Av. Blumenau, 2905",83.97,revisao_manual
+GeoNatal,549,Parada Blumenau - N310,BUS2,6890c1b3600f55ac,"Av. Blumenau, 2905",69.67,revisao_manual
+GeoNatal,561,Parada Cunha Porã - N322,BUS2,6c88ef51b00f55ac,"Rua Cunha Porã, 2441",11.04,possivel_correspondencia_forte
+GeoNatal,569,Parada Guadalupe - N330,BUS2,60b95411b00f55ac,"Av. Guadalupe, 1915",76.43,revisao_manual
+GeoNatal,572,Parada Nova Russas - N333,BUS2,6bf3af51b00f55ac,"Rua Nova Russas, 2762",81.69,revisao_manual
+GeoNatal,573,Parada Trajano de Morais - N334,BUS2,6bf8e773600f55ac,"Rua Nova Russas, 2681",93.73,revisao_manual
+GeoNatal,580,Parada Grão-Pará - N341,BUS2,6fe21363600f55ac,"Avenida Fronteiras, 1052",88.0,revisao_manual
+GeoNatal,581,Parada Luzilândia - N342,BUS2,6fe21363600f55ac,"Avenida Fronteiras, 1052",88.08,revisao_manual
+GeoNatal,609,Parada Havaí - N370,BUS2,6bf56eeee1bf55ac,"Av. Bacharel Tomaz Landim, 1557",51.68,revisao_manual
+GeoNatal,612,Parada Humaitá - N373,BUS2,692171b2d00f55ac,"Av. Bacharel Tomaz Landim, 2300",20.4,possivel_correspondencia_forte
+GeoNatal,619,Parada Olinto e Silva - N380,BUS2,6fe0c412d00f55ac,"Av. Bacharel Tomaz Landim, 3950",39.89,possivel_correspondencia
+GeoNatal,621,Parada Ponte Nova - N382,BUS2,6a421f5ee1bf55ac,Av. Bacharel Tomaz Landim,27.03,possivel_correspondencia_forte
+GeoNatal,628,Parada Visconde de Ouro Preto - N389,BUS2,6fe8e773600f55ac,"Rua Florinea, 180",19.65,possivel_correspondencia_forte
+GeoNatal,630,Parada Miritiba - N391,BUS2,6e59577ee1bf55ac,"Rua Marquês de Abrantes, 520",34.97,possivel_correspondencia
+GeoNatal,639,Parada Guariba - N400,BUS2,68956002d00f55ac,"Rua Riversul, 200 - Parada Diadema",23.87,possivel_correspondencia_forte
+GeoNatal,641,Parada Bariri - N402,BUS2,6104d6c2d00f55ac,"Av. Piratininga, 362 - Parada Novo Horizonte",21.71,possivel_correspondencia_forte
+GeoNatal,642,Parada 16 de Dezembro - N403,BUS2,6a48e77ee1bf55ac,"Rua Atibaia, 289 - Parada 15 de Dezembro",9.24,possivel_correspondencia_forte
+GeoNatal,652,Parada Itariri - N413,BUS2,6a4566cee1bf55ac,"Av. Guararapes, 357 - Parada Ginásio Nélio Dias",9.05,possivel_correspondencia_forte
+GeoNatal,656,Parada Guarda Municipal - N417,BUS2,6c88e362d00f55ac,Av. Rio Doce,68.49,revisao_manual
+GeoNatal,658,Parada Unidade de Saúde Santarém - N419,BUS2,6fe605a1b00f55ac,"Avenida Rio Doce, 3386",37.06,possivel_correspondencia
+GeoNatal,663,Parada Baía de São José - N424,BUS2,6108ef53600f55ac,"Avenida Rio Doce, 2918",64.09,revisao_manual
+GeoNatal,666,Parada Angra dos Reis - N427,BUS2,6d34d5a3600f55ac,"Rua Atol das Rocas, 1081",90.36,revisao_manual
+GeoNatal,669,Parada Tabernáculo - N430,BUS2,6bf0cf5ee1bf55ac,"Avenida Apucarana, 1451",24.43,possivel_correspondencia_forte
+GeoNatal,670,Parada Mensageiro do Rei - N431,BUS2,6bf0cf5ee1bf55ac,"Avenida Apucarana, 1451",20.47,possivel_correspondencia_forte
+GeoNatal,690,Parada Congos - N451,BUS2,6fe95eeee1bf55ac,"Avenida das Cirandas, 982",25.93,possivel_correspondencia_forte
+GeoNatal,692,Parada Amuletos - N453,BUS2,6e57b363600f55ac,"Avenida das Cirandas, 405",55.93,revisao_manual
+GeoNatal,693,Parada Boi Espácio - N454,BUS2,6bf60773600f55ac,"Avenida das Cirandas, 1160",24.58,possivel_correspondencia_forte
+GeoNatal,695,Parada Coco-de-Zambe - N456,BUS2,6100c2d4100f5eec,"Rua do Coco-de-Roda, 3023",23.6,possivel_correspondencia_forte
+GeoNatal,697,Parada Zé Limeira - N458,BUS2,6fe95eeee1bf55ac,"Avenida das Cirandas, 982",65.0,revisao_manual
+GeoNatal,705,Parada Ganzas - N466,BUS2,14c0b0c00eef5773,"Rua dos Ganzas, 3074",90.8,revisao_manual
+GeoNatal,723,Parada Pontal do Norte - N484,BUS2,6a44d6cee1bf55ac,"Av. dos Caboclinhos, 1026",20.59,possivel_correspondencia_forte
+GeoNatal,731,Parada Estação Nova Natal - N492,BUS2,6e58ef51b00f55ac,"Avenida Centenário da Abolição, 1121 A",50.58,revisao_manual
+GeoNatal,734,Parada - N495,BUS2,6c8176c1b00f55ac,"Avenida Cidade Praia, 3477",11.54,possivel_correspondencia_forte
+GeoNatal,736,Parada - N497,BUS2,6e57bf51b00f55ac,"Avenida Cidade Praia, 690",14.03,possivel_correspondencia_forte
+GeoNatal,746,Parada São Caetano - N507,BUS2,6928e361b00f55ac,"Rua Bela Vista, 151",76.34,revisao_manual
+GeoNatal,747,Parada Oliveiras - N508,BUS2,6928e361b00f55ac,"Rua Bela Vista, 151",76.68,revisao_manual
+GeoNatal,749,Parada Cirandas - N510,BUS2,60b7b1b1b00f55ac,"Rua Artesão Farias, 115",99.35,revisao_manual
+GeoNatal,755,Parada Eliete Rodrigues de Morais - N516,BUS2,610566c361b2d77c,"Avenida Nila Jales, 876",75.74,revisao_manual
+GeoNatal,756,Parada Portela - N517,BUS2,6fe8e773600f55ac,"Rua Florinea, 180",45.81,possivel_correspondencia
+GeoNatal,757,Parada 16 de Fevereiro - N518,BUS2,6fe8e773600f55ac,"Rua Florinea, 180",56.6,revisao_manual
+GeoNatal,774,Parada Aladim - N535,BUS2,6894d363600f55ac,"Avenida das Fronteiras, 616",69.32,revisao_manual
+GeoNatal,775,Parada Astor dos Santos Dantas - N536,BUS2,6894d363600f55ac,"Avenida das Fronteiras, 616",88.26,revisao_manual
+GeoNatal,804,Parada Fronteiras - N565,BUS2,610216c3641f55ac,"Avenida Boa Sorte, 22 C",12.31,possivel_correspondencia_forte
+GeoNatal,806,Parada Gadelha - N567,BUS2,689216c3641f55ac,"Avenida Boa Sorte, 363",66.72,revisao_manual
+GeoNatal,810,Parada Osvaldo Cruz - N572,BUS2,6a4216c3641f55ac,"Avenida Boa Sorte, 686",81.65,revisao_manual
+GeoNatal,812,Parada Trevo do Mato - N574,BUS2,6e5216c3641f55ac,"Avenida Boa Sorte, 927",32.78,possivel_correspondencia
+GeoNatal,813,Parada 09 de Fevereiro - N575,BUS2,6d3216c3641f55ac,"Avenida Boa Sorte, 1767",21.32,possivel_correspondencia_forte
+GeoNatal,816,Parada 07 de Fevereiro- N578,BUS2,60b606c3641f55ac,"Avenida Boa Sorte, 1312 A",31.49,possivel_correspondencia
+GeoNatal,819,Parada Couto Magalhães - N581,BUS2,6a4606c3641f55ac,"Avenida Boa Sorte, 1791",39.64,possivel_correspondencia
+GeoNatal,824,Parada 04 de Fevereiro- N586,BUS2,6e5606c3641f55ac,"Avenida Boa Sorte, 2069",62.23,revisao_manual
+GeoNatal,831,Parada Boa Sorte - N593,BUS2,6d3606c3641f55ac,"Avenida Boa Sorte, 2356",96.5,revisao_manual
+GeoNatal,832,Parada 02 de Fevereiro - N594,BUS2,6d3606c3641f55ac,"Avenida Boa Sorte, 2356",69.09,revisao_manual
+GeoNatal,840,Parada 29 de Janeiro - N602,BUS2,6d360771b00f55ac,"Rua Ponte Nova, 686",47.24,possivel_correspondencia
+GeoNatal,844,Parada Vale Dourado - N606,BUS2,6e50c362d00f55ac,"Avenida Santarém, 649 A",34.76,possivel_correspondencia
+GeoNatal,848,Parada Gregório Ferreira - N610,BUS2,60b3a2d0000f55ac,"Rua Noel Costa, 459",90.12,revisao_manual
+GeoNatal,852,Parada 24 de Janeiro - N614,BUS2,6fe0c6c1b00f55ac,"Avenida Santarém, 1360",29.2,possivel_correspondencia_forte
+GeoNatal,858,Parada 22 de Janeiro - N620,BUS2,6fe60f53600f55ac,"Avenida Maranguape, 3534",15.01,possivel_correspondencia_forte
+GeoNatal,872,Parada 16 de Janeiro- N634,BUS2,6a40c6c2d002d77c,"Rua Noel Costa, 808",38.33,possivel_correspondencia
+GeoNatal,874,Parada 15 de Janeiro - N636,BUS2,610562d2d00f55ac,"Rua Artesão Dary Miranda, 870",51.62,revisao_manual
+GeoNatal,885,Parada 12 de Janeiro - N647,BUS2,6c856f51b00f55ac,"Rua José Tôrres, 697",43.21,possivel_correspondencia
+GeoNatal,889,Parada Tomaz Landim - N651,BUS2,6e50c6c3600f55ac,"Rua Pastor Joaquim Batista de Macedo, 487",71.2,revisao_manual
+GeoNatal,890,Parada do S - N652,BUS2,60b17411b00f55ac,"Rua Pastor Joaquim Batista de Macedo, 496",62.42,revisao_manual
+GeoNatal,891,Parada Santo Agostinho - N653,BUS2,6d30cf5ee1bf55ac,"Rua Pres. Médici, 179",75.5,revisao_manual
+GeoNatal,897,Parada 07 de Janeiro - N659,BUS2,6c860ee2d00f55ac,"Rua Santa Luzia, 1355",18.87,possivel_correspondencia_forte
+GeoNatal,899,Parada Bom Jesus - N661,BUS2,6894d412d00f55ac,"Rua Santa Luzia, 1603",29.71,possivel_correspondencia_forte
+GeoNatal,901,Parada São Pedro - N663,BUS2,68917002d00f55ac,"Rua Santa Luzia, 1820",18.1,possivel_correspondencia_forte
+GeoNatal,902,Parada 05 de Janeiro - N665,BUS2,6fe7bf52d00f55ac,"Rua Santa Luzia, 2022",13.12,possivel_correspondencia_forte
+GeoNatal,905,Parada Olympio Batista Filho - N667,BUS2,6bf0c6c2d002d77c,"Rua Vivaldo Cavalcante, 768",34.21,possivel_correspondencia
+GeoNatal,908,Parada Expedicionários - N670,BUS2,6a43a6c2d00f55ac,"Rua Jardim Esperança, 447",84.16,revisao_manual
+GeoNatal,916,Parada João Menezes - N678,BUS2,6c80cf51b00f55ac,Rua sem nome,58.34,revisao_manual
+GeoNatal,919,Parada Alvorada do Norte - N682,BUS2,6c80cf51b00f55ac,Rua sem nome,62.81,revisao_manual
+GeoNatal,920,Parada Mario Covas - N683,BUS2,692606c3600f55ac,"Av. Bacharel Tomaz Landim, 874",61.08,revisao_manual
+GeoNatal,932,Parada Monte Rei - O002,BUS2,61095ee5a5a416cc,"Rua Agrestina, 1673",21.82,possivel_correspondencia_forte
+GeoNatal,941,Parada Jesiel Figueiredo - O011,BUS2,6c895002d1b2d77c,"Rua Agrestina, 58",19.08,possivel_correspondencia_forte
+GeoNatal,946,Parada Cachoeiras - O016,BUS2,68960002d1b2d77c,"Rua Engenheiro João Hélio Alves Rocha, 1726",23.33,possivel_correspondencia_forte
+GeoNatal,950,Parada Residencial Tatiana - O020,BUS2,61060002d1b2d77c,"Rua Engenheiro João Hélio Alves Rocha, 2175",11.39,possivel_correspondencia_forte
+GeoNatal,952,Parada São Bráulio - O022,BUS2,6e521002d1b2d77c,"Rua Engenheiro João Hélio Alves Rocha, 1620",34.07,possivel_correspondencia
+GeoNatal,954,Parada Maranata - O024,BUS2,6e521361b1b2d77c,"Rua Maranata, 1894",18.59,possivel_correspondencia_forte
+GeoNatal,956,Parada 21 de Fevereiro - O026,BUS2,6e521363636ee5ac,"Travessa João Hélio, 322",35.24,possivel_correspondencia
+GeoNatal,958,Parada Thisaliah - O028,BUS2,6fe21363636ee5ac,"Rua Engenheiro João Hélio Alves Rocha, 7",54.0,revisao_manual
+GeoNatal,959,Parada Indomar - O029,BUS2,6fe21361b1b2d77c,"Rua Indomar, 412",56.71,revisao_manual
+GeoNatal,961,Parada Narciso - O032,BUS2,60b4d361b1b2d77c,"Rua Engenheiro João Hélio Alves Rocha, 3468",38.01,possivel_correspondencia
+GeoNatal,964,Parada Cônego Deoclides Diniz - O035,BUS2,69295002d1b2d77c,"Rua Monte Rei, 919",43.62,possivel_correspondencia
+GeoNatal,966,Parada Santa Beatriz - O037,BUS2,161107bf55aee413,"Rua Monte Rei, 510",90.55,revisao_manual
+GeoNatal,968,Parada Mira Mangue - O039,BUS2,6d38e002d1b2d77c,"Rua Monte Rei, 239",34.99,possivel_correspondencia
+GeoNatal,976,Parada Igreja do Planalto - O047,BUS2,6d3601b2deef55ac,"Rua Mira Mangue, 777",14.79,possivel_correspondencia_forte
+GeoNatal,979,Parada Parada Jardim Laguna - O050,BUS2,60b7b1b2deef55ac,"Rua Mira Mangue, 149a",23.73,possivel_correspondencia_forte
+GeoNatal,984,Parada 20 de dezembro - O055,BUS2,6c821363636ee5ac,"Rua Engenheiro João Hélio Alves Rocha, 7",30.31,possivel_correspondencia
+GeoNatal,986,Parada Zeca da Silva - O057,BUS2,60b60363636ee5ac,"Rua Raínha do Mar, 395",32.31,possivel_correspondencia
+GeoNatal,995,Parada 18 de Dezembro - O066,BUS2,6894d361b1b2d77c,"Rua Abreulândia, 84",35.49,possivel_correspondencia
+GeoNatal,996,Parada Parada 27 de Fevereiro- O067,BUS2,120d360f55aee413,"Rua Antônio Freire de Lemos, 290",26.12,possivel_correspondencia_forte
+GeoNatal,998,Parada São Gregório - O069,BUS2,60b60002d1b2d77c,"Rua Engenheiro João Hélio Alves Rocha, 1126",90.41,revisao_manual
+GeoNatal,1003,Parada Nova Descoberta - O075,BUS2,6bf4d6c2d002d77c,"Rua da Lagoa Seca, 166",36.99,possivel_correspondencia
+GeoNatal,1008,Parada Ferro Cardoso - O080,BUS2,60b4d6c2d002d77c,"Rua Novo Guarapes, 524",23.54,possivel_correspondencia_forte
+GeoNatal,1009,Parada Vinte e Cinco - O081,BUS2,6d3566c2d002d77c,"Rua Novo Guarapes, 202",68.39,revisao_manual
+GeoNatal,1012,Parada Rio Guarapes - O084,BUS2,6c8566c2d002d77c,"Rua Novo Guarapes, 145",14.5,possivel_correspondencia_forte
+GeoNatal,1013,Parada Redinha O085,BUS2,6a44d6c2d002d77c,"Rua Novo Gúarapes, 201",32.7,possivel_correspondencia
+GeoNatal,1015,Parada Dix-Sept Rosado - O087,BUS2,6bf4d6c2d002d77c,"Rua da Lagoa Seca, 166",44.36,possivel_correspondencia
+GeoNatal,1019,Parada 15 de Dezembro - O091,BUS2,6893a5a2d1b2d77c,"Avenida Solange Nunes do Nascimento, 711",50.7,revisao_manual
+GeoNatal,1033,Parada 2 de Março - O105,BUS2,6c8606cee1bf55ac,"Rua Augusto Calheiros, 95c",47.93,possivel_correspondencia
+GeoNatal,1035,Parada 13 de Dezembro - O107,BUS2,6c8216cee1bf55ac,"Rua Belém Câmara, 291",72.53,revisao_manual
+GeoNatal,1038,Parada 4 de Março - O010,BUS2,6e5215a2d1b2d77c,"Rua Padre Cícero, 1074",33.68,possivel_correspondencia
+GeoNatal,1039,Parada Dantas Barreto - O111,BUS2,6e5215a2d1b2d77c,"Rua Padre Cícero, 1074",43.14,possivel_correspondencia
+GeoNatal,1044,Parada Cortez Pereira - O116,BUS2,6923a5a2d1b2d77c,"Rua Bela Vista, 152a",9.85,possivel_correspondencia_forte
+GeoNatal,1056,Parada Areias - O128,BUS2,6890c363636ee5ac,"Avenida Paraíba, 91",23.15,possivel_correspondencia_forte
+GeoNatal,1076,Parada 9 de Dezembro - O148,BUS2,6d321361b1b2d77c,"Rua Asa Branca, 73",93.96,revisao_manual
+GeoNatal,1078,Parada José Dantas - O150,BUS2,68960361b1b2d77c,"Rua Luiz Maranhão, 01",17.42,possivel_correspondencia_forte
+GeoNatal,1080,Parada 8 de Março - O152,BUS2,6fe60361b1b2d77c,"Rua Bom Jesus, 65",29.68,possivel_correspondencia_forte
+GeoNatal,1083,Parada 9 de Março - O155,BUS2,6e560361b1b2d77c,"Rua Bom Jesus, 405",25.05,possivel_correspondencia_forte
+GeoNatal,1087,Parada 10 Março - O159,BUS2,60b7b361b1b2d77c,"Rua Professor Coutinho, 2025",34.21,possivel_correspondencia
+GeoNatal,1088,Parada Francisca Campos - O160,BUS2,6897b361b1b2d77c,"Rua José Vicente, 207",74.1,revisao_manual
+GeoNatal,1098,Parada Tibiriça - O170,BUS2,6bf562d2d00f55ac,"Rua Pedrinho Bezerra, 45",68.05,revisao_manual
+GeoNatal,1112,Parada 13 de Março - O184,BUS2,6a47bee2d002d77c,"Rua Pai Celestial, 519",9.9,possivel_correspondencia_forte
+GeoNatal,1116,Parada 2 de Dezembro - O188,BUS2,6897bee2d002d77c,"Rua Pai Celestial, 195",37.9,possivel_correspondencia
+GeoNatal,1117,Parada Funchal - O189,BUS2,60b7bee2d002d77c,"Rua Professor Aureliano de Medeiros Filho, 16",57.71,revisao_manual
+GeoNatal,1120,Parada Santa Cristina - O192,BUS2,6e560ee2d002d77c,"Rua Santa Clara, 430",10.61,possivel_correspondencia_forte
+GeoNatal,1122,Parada 30 de Novembro - O194,BUS2,6d360ee2d002d77c,"Rua Santa Clara, 572",15.77,possivel_correspondencia_forte
+GeoNatal,1124,Parada 29 de Novembro- O196,BUS2,6bf60ee2d002d77c,"Rua São José, 732",47.18,possivel_correspondencia
+GeoNatal,1125,Parada 17 de Março - O197,BUS2,69260ee2d002d77c,"Rua São José, 619",54.09,revisao_manual
+GeoNatal,1129,Parada La Paz - O201,BUS2,6c821ee2d002d77c,"Rua Santiago, 3893",30.58,possivel_correspondencia
+GeoNatal,1131,Parada Buenos Aires - O203,BUS2,6fe21ee2d002d77c,"Avenida Brasil, 70",63.45,revisao_manual
+GeoNatal,1133,Parada Novo Hamburgo - O205,BUS2,68921ee2d002d77c,"Rua Pelotas, 67",76.47,revisao_manual
+GeoNatal,1160,Parada Pedro Alexandrino - O232,BUS2,6fe0c003600f55ac,"Rua Professor Pedro Alexandrino, 3",21.04,possivel_correspondencia_forte
+GeoNatal,1162,Parada Judite Bezerra - O234,BUS2,6c821003600f55ac,"Avenida Interventor Mário Câmara, 239",20.84,possivel_correspondencia_forte
+GeoNatal,1173,Parada Manoel de Castro - O245,BUS2,6d356f52d002d77c,"Avenida Interventor Mário Câmara, 2249",30.44,possivel_correspondencia
+GeoNatal,1174,Parada 21 de Março - O246,BUS2,6c856f52d002d77c,"Rua da Floresta, 351",43.4,possivel_correspondencia
+GeoNatal,1175,Parada Cabugi - O247,BUS2,6e556f52d002d77c,"Rua da Floresta, 450",10.53,possivel_correspondencia_forte
+GeoNatal,1179,Parada 22 de Março - O251,BUS2,6bf56f52d002d77c,"Rua Manoel de Castro, 446",53.92,revisao_manual
+GeoNatal,1200,Parada Santa Tereza - O272,BUS2,6e5561b2d00f55ac,"Rua Santa Tereza, 9",52.24,revisao_manual
+GeoNatal,1201,Parada 23 de Março - O273,BUS2,6e5561b2d00f55ac,"Rua Santa Tereza, 9",51.82,revisao_manual
+GeoNatal,1205,Parada João Francisco de Oliveira - O277,BUS2,6890cee2d00f55ac,Paianazes N/S,70.36,revisao_manual
+GeoNatal,1210,Parada 26 de Março - O282,BUS2,60b56eeee1bf55ac,"Avenida Capitão-Mor Gouveia, 175",46.18,possivel_correspondencia
+GeoNatal,1215,Parada Green Life - O287,BUS2,6d360eeee1bf55ac,"Av. Capitão-Mor Gouveia, 1136",51.84,revisao_manual
+GeoNatal,1228,Parada Ari Barroso - O301,BUS2,6d37b2d3600f55ac,"Av. Coronel Estevam, 3418",88.55,revisao_manual
+GeoNatal,1259,Parada Antonio Pinto de Medeiros - O332,BUS2,6bf956c2d00f55ac,"Av. Industrial João Francisco da Mota, 2252",27.32,possivel_correspondencia_forte
+GeoNatal,1280,Parada 4 de Abril - O353,BUS2,6c80c1b2d00f55ac,"Rua Alto da Bela Vista, 585",82.87,revisao_manual
+GeoNatal,1284,Parada 6 de Novembro - O357,BUS2,69256ee2d002d77c,"Rua Padre Cícero, 507a",87.33,revisao_manual
+GeoNatal,1289,Parada 4 de Novembro - O362,BUS2,6d356ee2d002d77c,"Rua Padre Cícero, 185",23.11,possivel_correspondencia_forte
+GeoNatal,1299,Parada 31 de Outubro - O372,BUS2,6a47b77ee1bf55ac,"Rua Indomar, 50",85.68,revisao_manual
+GeoNatal,1304,Parada Josino Galvão - O377,BUS2,6c8561b2deef55ac,"Rua da Igreja, 215",35.19,possivel_correspondencia
+GeoNatal,1313,Parada Clara Camarão - O386,BUS2,6e5176c3641f55ac,"Rua Itamar Maciel, 81",82.27,revisao_manual
+GeoNatal,1318,Parada 15 de Abril - O391,BUS2,60b606c2d002d77c,"Rua Mirassol, 83",54.08,revisao_manual
+GeoNatal,1320,Parada 16 de Abril - O393,BUS2,6a4606c2d002d77c,"Rua Itamar Maciel, 410",88.54,revisao_manual
+GeoNatal,1321,Parada 25 de Outubro - O394,BUS2,6e50c2d2d00f55ac,"Rua Antônio Carolino, 93",35.43,possivel_correspondencia
+GeoNatal,1322,Parada Miraí - O395,BUS2,6107b6c2d002d77c,"Rua Mirai, 160",42.39,possivel_correspondencia
+GeoNatal,1326,Parada Pedro Gomes - O399,BUS2,6fe606c2d002d77c,"Rua Mira Mangue, 503",40.35,possivel_correspondencia
+GeoNatal,1334,Parada 21 de Outubro - O407,BUS2,6e5176c6ceeee77c,"Av. Industrial João Francisco da Mota, 3978",16.72,possivel_correspondencia_forte
+GeoNatal,1340,Parada 23 de Abril - O414,BUS2,6a4561b2deef55ac,"Av. Pres. Ranieri Mazzilli, 416",40.13,possivel_correspondencia
+GeoNatal,1345,Parada 19 de Outubro - O419,BUS2,6923a6c6ceeee77c,"Av. Pres. Ranieri Mazzilli, 21",76.24,revisao_manual
+GeoNatal,1351,Parada 26 de Abril - O426,BUS2,6fe566c2d002d77c,"Av. Pres. Ranieri Mazzilli, 877",21.27,possivel_correspondencia_forte
+GeoNatal,1354,Parada 15 de Outubro - O429,BUS2,689566c2d002d77c,"Av. Pres. Ranieri Mazzilli, 1158",33.46,possivel_correspondencia
+GeoNatal,1370,Parada Bela Colina - O445,BUS2,60b60f51b00f55ac,"Rua dos Pegas, 1991",10.62,possivel_correspondencia_forte
+GeoNatal,1379,Parada Potiguares - O292,BUS2,6fe56361b1b2d77c,"Rua dos Potiguares, 42",76.8,revisao_manual
+GeoNatal,1398,Parada - 3 de Maio S017,BUS2,68921361b1b2d77c,"Rua Ver. Manoel Coringa de Lemos, 451",50.23,revisao_manual
+GeoNatal,1434,Parada Barra do Rio - S053,BUS2,6a4176c2d002d77c,"Avenida Praia de Búzios, 9115",44.28,possivel_correspondencia
+GeoNatal,1437,Parada Praia de Upanema - S056,BUS2,6893a361b1b2d77c,"Avenida Praia de Búzios, 9031",31.9,possivel_correspondencia
+GeoNatal,1449,Parada Praia do Bessa - S068,BUS2,6e517361b1b2d77c,"Rua Praia de Areia Branca, 8904",73.96,revisao_manual
+GeoNatal,1455,Parada Dulce Meira e Sá Figueiredo - S074,BUS2,6bf17361b1b2d77c,"Avenida Praia de Genipabú, 247",69.57,revisao_manual
+GeoNatal,1499,Parada Pinheirais - S118,BUS2,6c84d1b1b1b2d77c,"Av. Ayrton Senna, 4630",51.36,revisao_manual
+GeoNatal,1517,Parada Lagoa Dourada - S137,BUS2,6898e772d002d77c,"Rua Juiz de Fora, 293",8.5,possivel_correspondencia_forte
+GeoNatal,1528,Parada - 18 de Setembro S148,BUS2,6c895772d002d77c,"Avenida das Alagoas, 1513",20.83,possivel_correspondencia_forte
+GeoNatal,1530,Parada - 15 de Maio S150,BUS2,6a48e361b1b2d77c,"Av. Ayrton Senna, 3852",56.23,revisao_manual
+GeoNatal,1531,Parada Olho D'Água das Flores - S151,BUS2,6a48e361b1b2d77c,"Av. Ayrton Senna, 3852",55.14,revisao_manual
+GeoNatal,1534,Parada Igaci - S154,BUS2,69256362d1b2d77c,"Avenida das Alagoas, 93",24.09,possivel_correspondencia_forte
+GeoNatal,1537,Parada - 16 de Maio S157,BUS2,6fe95363636ee5ac,"Av. das Alagoas, 392",19.71,possivel_correspondencia_forte
+GeoNatal,1550,Parada Rio Largo - S170,BUS2,60b8e772d002d77c,"Avenida São Miguel dos Caribés, 11",18.53,possivel_correspondencia_forte
+GeoNatal,1552,Parada - 15 de Setembro S172,BUS2,6fe8e772d002d77c,"Av. Porto de Pedras, 4627",32.24,possivel_correspondencia
+GeoNatal,1553,Parada Porto Alto - S173,BUS2,6bf8e772d002d77c,"Av. Porto de Pedras, 4419",90.06,revisao_manual
+GeoNatal,1602,Parada Ametista - S222,BUS2,6fe0c772d002d77c,"Rua Coronel Norton Chaves, 41",71.28,revisao_manual
+GeoNatal,1603,Parada 7º BEC - S223,BUS2,6fe0c772d002d77c,"Rua Coronel Norton Chaves, 41",70.9,revisao_manual
+GeoNatal,1606,Parada Raimundo Brasil - S226,BUS2,689606c3600f55ac,"Rua Djalma Maranhão, 306",61.94,revisao_manual
+GeoNatal,1613,Parada Gomes Ribeiro - S233,BUS2,6d30c6c3600f55ac,"Rua da Saudade, 1228",11.77,possivel_correspondencia_forte
+GeoNatal,1617,Parada - 13 de Setembro S237,BUS2,6920cf53600f55ac,"Avenida Xavier da Silveira, 499",16.41,possivel_correspondencia_forte
+GeoNatal,1621,Parada Vigário Bartolomeu - S241,BUS2,6104dee3600f55ac,"Avenida Xavier da Silveira, 222",16.28,possivel_correspondencia_forte
+GeoNatal,1624,Parada Amaro Mesquita - S244,BUS2,6e5606c3600f55ac,"Av. Xavier da Silveira, 399",22.83,possivel_correspondencia_forte
+GeoNatal,1630,Parada Irineu Costa - S250,BUS2,6e517002d1b2d77c,"Av. Dão Silveira, 5951",94.08,revisao_manual
+GeoNatal,1646,Parada Circular da UFRN - S266,BUS2,6e50c772d002d77c,"Av. Sen. Salgado Filho, 3701 - Parada Verbenas",55.96,revisao_manual
+GeoNatal,1651,Parada Viaduto da UFRN - S271,BUS2,61017003600f55ac,Av. Sen. Salgado Filho - Praça de Potilândia,78.35,revisao_manual
+GeoNatal,1662,Parada Oiti - S282,BUS2,6893a002d1b2d77c,"Rua Cidade do Sol, 2183",16.24,possivel_correspondencia_forte
+GeoNatal,1668,Parada Jequitibá - S288,BUS2,6a43a002d1b2d77c,"Rua Oiti, 201",19.94,possivel_correspondencia_forte
+GeoNatal,1711,Parada Rio Parapanema - S331,BUS2,69256363636ee5ac,"Av. dos Xavantes, 925",10.0,possivel_correspondencia_forte
+GeoNatal,1717,Parada -23 de Maio S337,BUS2,692601b2deef55ac,"Rua Serra da Jurema, 8070",41.82,possivel_correspondencia
+GeoNatal,1725,Parada Lago da Pedra - S345,BUS2,6bf56363636ee5ac,"Rua Engenheiro Joaquim Cardoso, 670",40.1,possivel_correspondencia
+GeoNatal,1727,Parada Maria dos Martírios Lisboa de Menezes - S347,BUS2,6d356363636ee5ac,"Rua Engenheiro Joaquim Cardoso, 446",15.19,possivel_correspondencia_forte
+GeoNatal,1737,Parada Visconde de Cruzeiro - S357,BUS2,6104d363636ee5ac,"Rua Deputado Marcílio Furtado, 403",21.97,possivel_correspondencia_forte
+GeoNatal,1748,Parada José Tavares da Silva - S368,BUS2,6fe7b363636ee5ac,Av. Pref. Omar O’Grady - Parque da Cidade Dom Nivaldo Monte,64.27,revisao_manual
+GeoNatal,1750,Parada Francisco Luciano de Oliveira - S370,BUS2,6bf7b363636ee5ac,"Av. Pref. Omar O’Grady, 8955",23.97,possivel_correspondencia_forte
+GeoNatal,1765,Parada Valdir Targino - S385,BUS2,6fe17001b00f55ac,"Rua Valdir Targino, 3501",56.13,revisao_manual
+GeoNatal,1768,Parada 30 de Dezembro - S388,BUS2,60b0c363636ee5ac,"Rua Ataulfo Alves, 1916 - Ouvidoria CAERN",47.61,possivel_correspondencia
+GeoNatal,1780,Parada Presépio de Natal - S399,BUS2,6928eee3600f55ac,"Av. Prudente de Morais, 5400",39.77,possivel_correspondencia
+GeoNatal,1788,Parada Hiper Bompreço - S407,BUS2,6d30cf53600f55ac,"Av. Prudente de Morais, 3810",27.82,possivel_correspondencia_forte
+GeoNatal,1807,Parada Vicente Mesquita - S426,BUS2,6a460f52d002d77c,"Rua Jaguarari, 6996",13.13,possivel_correspondencia_forte
+GeoNatal,1815,Parada - 27 de Maio S434,BUS2,6fe95eef5f5ee77c,"Av. Antônio Basílio, 2336",83.69,revisao_manual
+GeoNatal,1840,Parada - 28 de Maio S459,BUS2,6bf17362d00f55ac,"Av. Sen. Salgado Filho, 1680",56.65,revisao_manual
+GeoNatal,1851,Parada - 29 de Maio S470,BUS2,6fe56f52d002d77c,"Rua dos Potiguares, 133",20.47,possivel_correspondencia_forte
+GeoNatal,1854,Parada Borges de Castro - S473,BUS2,6d360361b00f55ac,"Rua dos Potiguares, 2479",18.42,possivel_correspondencia_forte
+GeoNatal,1864,Parada - 30 de Setembro S483,BUS2,6bf60362d1b2d77c,"Rua Arapiraca, 25",93.56,revisao_manual

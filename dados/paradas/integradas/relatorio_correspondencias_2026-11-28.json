@@ -1,0 +1,22 @@
+{
+  "data_referencia": "2026-11-28",
+  "total_registros": 3952,
+  "total_bus2": 2087,
+  "total_geonatal": 1865,
+  "total_pares_reciprocos": 1214,
+  "pares_reciprocos_ate_100_metros": 1194,
+  "pares_reciprocos_acima_100_metros": 20,
+  "classificacao_reciprocas": {
+    "correspondencia_forte": 1112,
+    "correspondencia_provavel": 49,
+    "revisao_manual": 33,
+    "reciproca_distante_nao_associar": 20
+  },
+  "candidatas_nao_reciprocas_ate_100_metros": 467,
+  "nao_reciprocas_por_direcao": {
+    "BUS2": 213,
+    "GeoNatal": 254
+  },
+  "criterio": "Um par é recíproco quando as duas paradas apontam uma para a outra como vizinhas geográficas mais próximas.",
+  "observacao": "Reciprocidade geográfica não comprova equivalência operacional. Nenhum registro foi fundido ou excluído."
+}

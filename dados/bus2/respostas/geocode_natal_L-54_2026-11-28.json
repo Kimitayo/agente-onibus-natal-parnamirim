@@ -1,0 +1,90 @@
+{
+  "items": [
+    {
+      "id": "L-54 - Rocas / Ponta Negra via Alecrim",
+      "hashId": "L-54 - Rocas / Ponta Negra via Alecrim",
+      "type": "route",
+      "description": "Rocas / Ponta Negra via Alecrim",
+      "route": {
+        "shortName": "L-54",
+        "color": "#ae000a",
+        "textColor": "#FFFFFF"
+      }
+    },
+    {
+      "id": "osm_node_4451080191_venue_6a6257cb617503db0311bb09",
+      "hashId": "osm_node_4451080191_venue_6a6257cb617503db0311bb09",
+      "type": "place",
+      "description": "l, Rua Miramar, Rocas, Zona Leste, Natal",
+      "latLon": "-5.77664,-35.19740"
+    },
+    {
+      "id": "osm_way_865474260_venue_6a6257cb617503db0311bb09",
+      "hashId": "osm_way_865474260_venue_6a6257cb617503db0311bb09",
+      "type": "place",
+      "description": "L&R Informática e Soluções Integradas, Avenida Doutor João Medeiros Filho - 3550B, Potengi, Zona Norte, Natal",
+      "latLon": "-5.75455,-35.23858"
+    },
+    {
+      "id": "osm_way_93320224_venue_6a6257cb617503db0311bb09",
+      "hashId": "osm_way_93320224_venue_6a6257cb617503db0311bb09",
+      "type": "place",
+      "description": "L.Cirne, Rua Alexis Gurgel, Capim Macio, Região Sul, Natal",
+      "latLon": "-5.85283,-35.20315"
+    },
+    {
+      "id": "L-37 - Rocas / Cidade Satélite via Praça Cívica",
+      "hashId": "L-37 - Rocas / Cidade Satélite via Praça Cívica",
+      "type": "route",
+      "description": "Rocas / Cidade Satélite via Praça Cívica",
+      "route": {
+        "shortName": "L-37",
+        "color": "#ae000a",
+        "textColor": "#FFFFFF"
+      }
+    },
+    {
+      "id": "L-52 - Rocas / Pirangi via Alecrim",
+      "hashId": "L-52 - Rocas / Pirangi via Alecrim",
+      "type": "route",
+      "description": "Rocas / Pirangi via Alecrim",
+      "route": {
+        "shortName": "L-52",
+        "color": "#3c78aa",
+        "textColor": "#FFFFFF"
+      }
+    },
+    {
+      "id": "L-51 - Rocas / Pirangi via Praça Cívica",
+      "hashId": "L-51 - Rocas / Pirangi via Praça Cívica",
+      "type": "route",
+      "description": "Rocas / Pirangi via Praça Cívica",
+      "route": {
+        "shortName": "L-51",
+        "color": "#3c78aa",
+        "textColor": "#FFFFFF"
+      }
+    },
+    {
+      "id": "osm_street_6a625afc617503db0312c184_rua_francisco_l_macedo_pirangi_do_norte_9cd19a0c00c594d0",
+      "hashId": "osm_street_6a625afc617503db0312c184_rua_francisco_l_macedo_pirangi_do_norte_9cd19a0c00c594d0",
+      "type": "place",
+      "description": "Rua Francisco L. Macedo, Pirangi do Norte, Parnamirim",
+      "latLon": "-5.97839,-35.12533"
+    },
+    {
+      "id": "osm_street_6a625afc617503db0312c184_rua_prefeito_leonel_l_dos_santos_tancredo_neves_8dc365fae426b6c6",
+      "hashId": "osm_street_6a625afc617503db0312c184_rua_prefeito_leonel_l_dos_santos_tancredo_neves_8dc365fae426b6c6",
+      "type": "place",
+      "description": "Rua Prefeito Leonel L dos Santos, Tancredo Neves, São José de Mipibu",
+      "latLon": "-6.06748,-35.25306"
+    },
+    {
+      "id": "osm_street_6a6257cb617503db0311bb09_rua_professora_maria_de_l_f_ramalho_novos_tempos_3121169dad7d9344",
+      "hashId": "osm_street_6a6257cb617503db0311bb09_rua_professora_maria_de_l_f_ramalho_novos_tempos_3121169dad7d9344",
+      "type": "place",
+      "description": "Rua Professora Maria de L. F. Ramalho, Novos Tempos, Ceará-Mirim",
+      "latLon": "-5.63902,-35.43559"
+    }
+  ]
+}

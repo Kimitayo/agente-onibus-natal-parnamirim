@@ -1,0 +1,27 @@
+{
+  "fonte_bus2": "bus2_paradas_natal_parnamirim_2026-11-28.csv",
+  "fonte_geonatal": "geonatal_paradas_2025.csv",
+  "registros_bus2": 2087,
+  "registros_geonatal": 1865,
+  "invalidos_bus2": 0,
+  "invalidos_geonatal": 0,
+  "bus2_para_geonatal": {
+    "total_analisado": 2087,
+    "ate_30_metros": 1191,
+    "ate_50_metros": 1284,
+    "ate_100_metros": 1407,
+    "acima_de_100_metros": 680,
+    "distancia_media_metros": 797.52,
+    "distancia_mediana_metros": 12.58
+  },
+  "geonatal_para_bus2": {
+    "total_analisado": 1865,
+    "ate_30_metros": 1197,
+    "ate_50_metros": 1307,
+    "ate_100_metros": 1448,
+    "acima_de_100_metros": 417,
+    "distancia_media_metros": 75.97,
+    "distancia_mediana_metros": 7.71
+  },
+  "criterio": "Proximidade geográfica calculada por Haversine. Não representa confirmação de identidade das paradas."
+}

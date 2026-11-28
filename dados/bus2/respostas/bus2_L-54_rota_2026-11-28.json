@@ -1,0 +1,14 @@
+{
+  "id": "1:270831",
+  "agency": {
+    "id": "1:5393",
+    "name": "Trans. Nacional"
+  },
+  "mode": "BUS",
+  "type": 3,
+  "color": "#ae000a",
+  "textColor": "#FFFFFF",
+  "bikesAllowed": 0,
+  "shortName": "L-54",
+  "longName": "Rocas / Ponta Negra via Alecrim"
+}

@@ -1,0 +1,35 @@
+{
+    "data_referencia": "2026-11-28",
+    "resultado": "APROVADA",
+    "fontes": {
+        "bus2": 2087,
+        "geonatal": 1865
+    },
+    "consolidado": {
+        "total": 2840,
+        "pares_fortes": 1112,
+        "individuais_com_par": 204,
+        "individuais_sem_par": 1524
+    },
+    "verificacoes_aprovadas": [
+        "Quantidade total: 2840 (esperado: 2840)",
+        "IDs consolidados sem duplicidades",
+        "IDs BUS2 sem duplicidades",
+        "IDs GeoNatal sem duplicidades",
+        "Todos os 2.087 IDs BUS2 foram preservados",
+        "Todos os 1.865 IDs GeoNatal foram preservados",
+        "Quantidade de pares fortes: 1112",
+        "Correspondências fortes iguais às da base de origem",
+        "Todos os pares fortes possuem os dois identificadores",
+        "Todas as correspondências fortes respeitam o limite de 30 m",
+        "Registros individuais possuem somente uma fonte",
+        "Pares não fortes foram preservados individualmente",
+        "Registros sem par recíproco permanecem separados",
+        "Nomes, coordenadas e metadados originais preservados",
+        "Todas as coordenadas são válidas",
+        "Quantidade de registros de pares não fortes correta",
+        "Quantidade de registros sem par recíproco correta"
+    ],
+    "quantidade_aprovada": 17,
+    "erros": []
+}
