@@ -1,51 +1,28 @@
 
 """
-AGENTE DE TRANSPORTE NATAL–PARNAMIRIM
+GRAFO DO AGENTE DE TRANSPORTE NATAL–PARNAMIRIM
 
-Implementação explícita de um agente com LangGraph.
+Responsabilidades:
+1. Disponibilizar a ferramenta de carregamento de skills.
+2. Identificar ferramentas relevantes.
+3. Construir o prompt do sistema.
+4. Definir os nós do agente.
+5. Definir as transições do LangGraph.
+6. Compilar o grafo com o checkpointer recebido.
 
-Arquitetura:
-- Gemini 2.5 Flash como modelo de linguagem.
-- MCPAdapter para integrar os servidores MCP.
-- StateGraph para representar o ciclo do agente.
-- ToolNode para executar ferramentas.
-- tools_condition para decidir quando continuar.
-- SQLite para persistir o estado e o histórico.
-- Skills para instruções especializadas.
-- Guardrails para proteção de entrada e saída.
-
-FONTES:
-- OSO/STTU: fonte principal das informações operacionais.
-- Dados estruturados das OSOs: consultas precisas.
-- RAG das OSOs: recuperação e conferência documental.
-- BUS2 + GeoNatal: informações geográficas das paradas.
-- CSVs históricos: auxiliares, nunca substituem as OSOs.
+A inicialização do modelo está em modelo.py.
+As conexões MCP estão em conexoes_mcp.py.
+A memória está em memoria.py.
+A execução está em executor.py.
 """
 
 from __future__ import annotations
 
-import os
-import uuid
-
-from pathlib import Path
-from typing import Any
-
-from dotenv import load_dotenv
-
-from langchain.chat_models import init_chat_model
-from langchain.messages import HumanMessage, SystemMessage
+from langchain.messages import SystemMessage
 from langchain.tools import tool
-from langchain.mcp import MCPAdapter
 
 from langgraph.graph import START, MessagesState, StateGraph
 from langgraph.prebuilt import ToolNode, tools_condition
-
-from langgraph.checkpoint.sqlite.aio import AsyncSqliteSaver
-
-from agente.guardrails import (
-    avaliar_entrada,
-    validar_saida,
-)
 
 from agente.skills import (
     carregar_catalogo,
@@ -54,101 +31,7 @@ from agente.skills import (
 
 
 # ============================================================
-# 1. CAMINHOS DO PROJETO
-# ============================================================
-
-RAIZ_PROJETO = Path(__file__).resolve().parents[1]
-
-PASTA_DADOS_AGENTE = RAIZ_PROJETO / "dados" / "agente"
-
-PASTA_DADOS_AGENTE.mkdir(
-    parents=True,
-    exist_ok=True,
-)
-
-ARQUIVO_CHECKPOINT = (
-    PASTA_DADOS_AGENTE / "checkpoints.sqlite"
-)
-
-
-# ============================================================
-# 2. CONFIGURAÇÃO DO AMBIENTE
-# ============================================================
-
-load_dotenv(RAIZ_PROJETO / ".env")
-
-
-def criar_modelo():
-    """
-    Inicializa o modelo de linguagem.
-
-    Padrão: Gemini 2.5 Flash.
-
-    O modelo pode ser alterado pela variável CHAT_MODEL.
-    """
-
-    model_name = os.getenv(
-        "CHAT_MODEL",
-        "google_genai:gemini-2.5-flash",
-    )
-
-    # Permite informar apenas o nome do modelo no .env.
-    if ":" not in model_name:
-        model_name = f"google_genai:{model_name}"
-
-    if model_name.startswith("google_genai:"):
-
-        api_key = (
-            os.getenv("GOOGLE_API_KEY")
-            or os.getenv("GEMINI_API_KEY")
-        )
-
-        if not api_key:
-
-            raise RuntimeError(
-                "Configure GOOGLE_API_KEY ou GEMINI_API_KEY "
-                "no arquivo .env."
-            )
-
-        os.environ.setdefault(
-            "GOOGLE_API_KEY",
-            api_key,
-        )
-
-    return init_chat_model(
-        model_name,
-        temperature=0.0,
-    )
-
-
-# ============================================================
-# 3. CONFIGURAÇÃO DOS SERVIDORES MCP
-# ============================================================
-
-SERVIDORES_MCP = {
-    "transporte": {
-        "command": os.sys.executable,
-        "args": [
-            "-m",
-            "server_mcp.servidor",
-        ],
-        "cwd": str(RAIZ_PROJETO),
-    },
-
-    "time": {
-        "command": os.sys.executable,
-        "args": [
-            "-m",
-            "mcp_server_time",
-            "--local-timezone=America/Fortaleza",
-        ],
-        "cwd": str(RAIZ_PROJETO),
-    },
-}
-
-
-# ============================================================
-# 4. FERRAMENTA DE CARREGAMENTO DE SKILLS
+# 1. FERRAMENTA DE CARREGAMENTO DE SKILLS
 # ============================================================
 
 @tool
@@ -164,7 +47,7 @@ def load_skill(name: str) -> str:
 
 
 # ============================================================
-# 5. CATÁLOGO DE FERRAMENTAS
+# 2. LOCALIZAÇÃO DAS FERRAMENTAS
 # ============================================================
 
 def localizar_ferramenta(
@@ -172,9 +55,10 @@ def localizar_ferramenta(
     sufixo: str,
 ) -> str | None:
     """
-    Localiza uma ferramenta MCP pelo final do nome.
+    Localiza uma ferramenta pelo final do nome.
 
-    O MCPAdapter adiciona o nome do servidor às ferramentas.
+    O MCPAdapter adiciona o nome do servidor
+    aos nomes das ferramentas.
     """
 
     return next(
@@ -188,7 +72,7 @@ def localizar_ferramenta(
 
 
 # ============================================================
-# 6. PROMPT DO SISTEMA
+# 3. PROMPT DO SISTEMA
 # ============================================================
 
 def criar_prompt_sistema(
@@ -396,44 +280,7 @@ Não apresente informações sem evidência.
 
 
 # ============================================================
-# 7. AUXILIAR PARA CONTEÚDO DAS MENSAGENS
-# ============================================================
-
-def extrair_texto(conteudo: Any) -> str:
-    """
-    Converte diferentes formatos de conteúdo em texto.
-    """
-
-    if isinstance(conteudo, str):
-        return conteudo
-
-    if isinstance(conteudo, list):
-
-        partes = []
-
-        for bloco in conteudo:
-
-            if isinstance(bloco, dict):
-
-                texto = bloco.get("text")
-
-                if texto:
-                    partes.append(texto)
-
-            else:
-
-                texto = getattr(bloco, "text", None)
-
-                if texto:
-                    partes.append(texto)
-
-        return "\n".join(partes)
-
-    return str(conteudo or "")
-
-
-# ============================================================
-# 8. CONSTRUÇÃO DO GRAFO LANGGRAPH
+# 4. CONSTRUÇÃO DO GRAFO LANGGRAPH
 # ============================================================
 
 def construir_grafo(
@@ -465,9 +312,9 @@ def construir_grafo(
         ferramentas
     )
 
-    # --------------------------------------------
+    # --------------------------------------------------------
     # NÓ 1: MODELO
-    # --------------------------------------------
+    # --------------------------------------------------------
 
     async def call_model(state: MessagesState) -> dict:
         """
@@ -487,9 +334,9 @@ def construir_grafo(
             "messages": [resposta]
         }
 
-    # --------------------------------------------
+    # --------------------------------------------------------
     # CONSTRUÇÃO DO GRAFO
-    # --------------------------------------------
+    # --------------------------------------------------------
 
     builder = StateGraph(MessagesState)
 
@@ -521,194 +368,3 @@ def construir_grafo(
     return builder.compile(
         checkpointer=checkpointer
     )
-
-
-# ============================================================
-# 9. EXECUÇÃO DO AGENTE
-# ============================================================
-
-async def executar_consulta(
-    pergunta: str,
-    thread_id: str | None = None,
-) -> dict:
-    """
-    Executa uma pergunta no agente.
-
-    thread_id:
-        Identifica a sessão de conversa.
-
-        Reutilizar o mesmo identificador permite recuperar
-        o histórico salvo no SQLite.
-
-    Retorna:
-        resposta
-        ferramentas
-        skills
-        thread_id
-    """
-
-    pergunta = str(pergunta or "").strip()
-
-    if not pergunta:
-
-        raise ValueError(
-            "A pergunta não pode estar vazia."
-        )
-
-    if thread_id is None:
-        thread_id = str(uuid.uuid4())
-
-    # --------------------------------------------
-    # ABERTURA DO CHECKPOINTER SQLITE
-    # --------------------------------------------
-
-    async with AsyncSqliteSaver.from_conn_string(
-        str(ARQUIVO_CHECKPOINT)
-    ) as checkpointer:
-
-        await checkpointer.setup()
-
-        # ----------------------------------------
-        # CONEXÃO COM OS SERVIDORES MCP
-        # ----------------------------------------
-
-        adapter = MCPAdapter({
-            "mcpServers": SERVIDORES_MCP
-        })
-
-        async with adapter:
-
-            ferramentas_mcp = await adapter.list_tools()
-
-            # Ferramenta local para carregar skills.
-            ferramentas = ferramentas_mcp + [
-                load_skill
-            ]
-
-            # ------------------------------------
-            # INICIALIZA MODELO E GRAFO
-            # ------------------------------------
-
-            modelo = criar_modelo()
-
-            agente = construir_grafo(
-                modelo=modelo,
-                ferramentas=ferramentas,
-                checkpointer=checkpointer,
-            )
-
-            config = {
-                "configurable": {
-                    "thread_id": thread_id
-                }
-            }
-
-            # ------------------------------------
-            # RECUPERA HISTÓRICO DA SESSÃO
-            # ------------------------------------
-
-            snapshot = await agente.aget_state(
-                config
-            )
-
-            mensagens_anteriores = (
-                snapshot.values.get("messages", [])
-                if snapshot and snapshot.values
-                else []
-            )
-
-            historico = [
-                extrair_texto(mensagem.content)
-                for mensagem in mensagens_anteriores
-            ]
-
-            # ------------------------------------
-            # GUARDRAIL DE ENTRADA
-            # ------------------------------------
-
-            permitido, motivo = avaliar_entrada(
-                pergunta,
-                historico,
-            )
-
-            if not permitido:
-
-                return {
-                    "bloqueada": True,
-                    "resposta": motivo,
-                    "ferramentas": [],
-                    "skills": [],
-                    "thread_id": thread_id,
-                }
-
-            # ------------------------------------
-            # EXECUÇÃO DO GRAFO
-            # ------------------------------------
-
-            resultado = await agente.ainvoke(
-                {
-                    "messages": [
-                        HumanMessage(
-                            content=pergunta
-                        )
-                    ]
-                },
-                config=config,
-            )
-
-            # ------------------------------------
-            # REGISTRO DAS FERRAMENTAS
-            # ------------------------------------
-
-            ferramentas_acionadas = []
-            skills_carregadas = []
-
-            for mensagem in resultado["messages"]:
-
-                chamadas = getattr(
-                    mensagem,
-                    "tool_calls",
-                    [],
-                ) or []
-
-                for chamada in chamadas:
-
-                    nome = chamada.get("name")
-
-                    argumentos = chamada.get(
-                        "args",
-                        {},
-                    )
-
-                    ferramentas_acionadas.append({
-                        "nome": nome,
-                        "argumentos": argumentos,
-                    })
-
-                    if nome == "load_skill":
-
-                        skill = argumentos.get("name")
-
-                        if skill and skill not in skills_carregadas:
-
-                            skills_carregadas.append(skill)
-
-            # ------------------------------------
-            # RESPOSTA FINAL
-            # ------------------------------------
-
-            mensagem_final = resultado["messages"][-1]
-
-            resposta = extrair_texto(
-                mensagem_final.content
-            )
-
-            resposta = validar_saida(resposta)
-
-            return {
-                "bloqueada": False,
-                "resposta": resposta,
-                "ferramentas": ferramentas_acionadas,
-                "skills": skills_carregadas,
-                "thread_id": thread_id,
-            }
