@@ -1,5 +1,7 @@
 # Assistente Inteligente de Transporte Público — Natal e Parnamirim
 
+**Vídeo Apresentação:** https://drive.google.com/file/d/1_gLObMakT5giwLZ0PRcKUExGPsCPi98I/view?usp=sharing
+
 Projeto acadêmico desenvolvido para a **Unidade II da disciplina de IA Agêntica (UFRN)**. O sistema utiliza LangGraph para coordenar um assistente conversacional especializado em informações sobre o transporte público de Natal e Parnamirim/RN.
 
 ## Integrantes

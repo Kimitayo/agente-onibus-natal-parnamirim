@@ -13,6 +13,8 @@ Responsabilidades:
 
 A interface não executa consultas diretamente.
 Toda a inteligência fica no agente/executor.py.
+
+```python -m streamlit run interface/app.py```
 """
 
 from __future__ import annotations
