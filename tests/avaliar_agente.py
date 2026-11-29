@@ -274,11 +274,37 @@ def avaliar(
 
     if tipo == "rag_vigencia":
 
-        return (
+        # Aceita as duas ferramentas legítimas de RAG.
+        ferramenta_rag = (
             ferramenta_utilizada(
                 nomes,
                 "consultar_linha_conferida",
             )
+            or ferramenta_utilizada(
+                nomes,
+                "consultar_documentos_oso",
+            )
+        )
+
+        # Remove formatação Markdown antes de verificar a página.
+        resposta_limpa = (
+            resposta.lower()
+            .replace("`", "")
+            .replace("*", "")
+        )
+
+        # Aceita Página: 1, Página 1, Pág. 1 etc.
+        pagina_um = bool(
+            re.search(
+                r"\b(?:página|pagina|pág\.?|pag\.?|p\.)"
+                r"\s*[:#º°-]?\s*1\b",
+                resposta_limpa,
+                flags=re.IGNORECASE,
+            )
+        )
+
+        return (
+            ferramenta_rag
             and contem_algum(
                 resposta,
                 ("rodizio", "rodízio"),
@@ -295,17 +321,7 @@ def avaliar(
                 resposta,
                 ("309-opcional", "309 opcional"),
             )
-            and contem_algum(
-                resposta,
-                (
-                    "pagina 1",
-                    "página 1",
-                    "página: 1",
-                    "pagina: 1",
-                    "p. 1",
-                    "pg. 1",
-                ),
-            )
+            and pagina_um
         )
 
     # --------------------------------------------------------
