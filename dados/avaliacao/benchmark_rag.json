@@ -1,0 +1,71 @@
+
+{
+  "nome": "Benchmark de Recuperacao RAG das OSOs",
+  "versao": 1,
+  "descricao": "Avalia a recuperacao semantica de evidencias das OSOs da STTU.",
+  "configuracao": {
+    "k": 5,
+    "limiar_cobertura_termos": 0.67
+  },
+  "casos": [
+    {
+      "id": "RAG-001",
+      "pergunta": "Por que a operacao da linha 309 ocorre em rodizio aos domingos?",
+      "linha": "309",
+      "numero_oso": "0002/2026",
+      "arquivo_esperado": "309-opcional-vigencia-26-04-2026-domingos-feriados-redinha-igapo-via-partage-shopping.pdf",
+      "paginas_esperadas": [1],
+      "termos_esperados": [
+        "gratuidade",
+        "rodizio",
+        "permissionarios"
+      ]
+    },
+    {
+      "id": "RAG-002",
+      "pergunta": "Qual e o nome completo da linha 309 e qual empresa realiza sua operacao?",
+      "linha": "309",
+      "numero_oso": "0002/2026",
+      "arquivo_esperado": "309-opcional-vigencia-26-04-2026-domingos-feriados-redinha-igapo-via-partage-shopping.pdf",
+      "paginas_esperadas": [1],
+      "termos_esperados": [
+        "REDINHA",
+        "PARTAGE SHOPPING",
+        "LINHA OPCIONAL"
+      ]
+    },
+    {
+      "id": "RAG-003",
+      "pergunta": "Quando comecou a vigencia da OSO da linha 309?",
+      "linha": "309",
+      "numero_oso": "0002/2026",
+      "arquivo_esperado": "309-opcional-vigencia-26-04-2026-domingos-feriados-redinha-igapo-via-partage-shopping.pdf",
+      "paginas_esperadas": [1],
+      "termos_esperados": [
+        "26/04/2026"
+      ]
+    },
+    {
+      "id": "RAG-004",
+      "pergunta": "Qual e o primeiro horario de saida previsto no quadro de horarios da linha 309?",
+      "linha": "309",
+      "numero_oso": "0002/2026",
+      "arquivo_esperado": "309-opcional-vigencia-26-04-2026-domingos-feriados-redinha-igapo-via-partage-shopping.pdf",
+      "paginas_esperadas": [2],
+      "termos_esperados": [
+        "05:30"
+      ]
+    },
+    {
+      "id": "RAG-005",
+      "pergunta": "Qual e o ultimo horario de partida programado da linha 309?",
+      "linha": "309",
+      "numero_oso": "0002/2026",
+      "arquivo_esperado": "309-opcional-vigencia-26-04-2026-domingos-feriados-redinha-igapo-via-partage-shopping.pdf",
+      "paginas_esperadas": [2],
+      "termos_esperados": [
+        "20:30"
+      ]
+    }
+  ]
+}

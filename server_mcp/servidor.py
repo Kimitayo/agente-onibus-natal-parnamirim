@@ -36,6 +36,13 @@ from tools.horarios import consultar_horarios
 from tools.itinerarios import consultar_itinerarios
 from tools.consulta_conferida import consultar_conferido
 
+from rag.indice import (
+    criar_embeddings,
+    criar_vector_store,
+)
+
+from rag.recuperar import buscar_trechos
+
 
 # ============================================================
 # INICIALIZAÇÃO DO SERVIDOR
@@ -183,6 +190,127 @@ def consultar_linha_conferida(
         k=k,
         pergunta=pergunta,
     )
+
+
+
+# ============================================================
+# FERRAMENTA: BUSCA DOCUMENTAL NO RAG
+# ============================================================
+
+@mcp.tool()
+def consultar_documentos_oso(
+    pergunta: str,
+    k: int = 5,
+    linha: str | None = None,
+    numero_oso: str | None = None,
+) -> dict:
+    """
+    Recupera trechos dos documentos originais das OSOs.
+
+    Permite pesquisar informações textuais e documentais
+    que não estão necessariamente disponíveis nos CSVs.
+
+    Parâmetros:
+    - pergunta: pergunta ou assunto que será pesquisado.
+    - k: quantidade de chunks recuperados.
+    - linha: filtro opcional pelo código da linha.
+    - numero_oso: filtro opcional pelo número da OSO.
+
+    Retorna:
+    - Trechos encontrados.
+    - Arquivo de origem.
+    - Página.
+    - Número da OSO.
+    - Linha.
+    - Vigência.
+    - Distância da busca semântica.
+
+    Uma distância menor indica maior proximidade semântica.
+    Ela não representa uma probabilidade de acerto.
+    """
+
+    pergunta = (pergunta or "").strip()
+
+    if not pergunta:
+        raise ValueError("A pergunta não pode estar vazia.")
+
+    if not 1 <= k <= 10:
+        raise ValueError("O valor de k deve estar entre 1 e 10.")
+
+    linha = linha.strip() if linha else None
+    numero_oso = numero_oso.strip() if numero_oso else None
+
+    # Abre o modelo de embeddings e o banco Chroma.
+    embeddings = criar_embeddings()
+
+    vector_store = criar_vector_store(embeddings)
+
+    # Verifica se existem documentos indexados.
+    amostra = vector_store.get(
+        limit=1,
+        include=["metadatas"],
+    )
+
+    if not amostra.get("ids"):
+        return {
+            "status": "SEM_DOCUMENTOS_INDEXADOS",
+            "pergunta": pergunta,
+            "total_resultados": 0,
+            "resultados": [],
+        }
+
+    # Realiza a recuperação semântica.
+    resultados = buscar_trechos(
+        vector_store=vector_store,
+        pergunta=pergunta,
+        k=k,
+        linha=linha,
+        numero_oso=numero_oso,
+    )
+
+    documentos = []
+
+    for documento, distancia in resultados:
+
+        metadados = documento.metadata or {}
+
+        documentos.append({
+            "arquivo_origem": (
+                metadados.get("arquivo_origem")
+                or metadados.get("source")
+            ),
+            "pagina": metadados.get("page"),
+            "numero_oso": metadados.get("numero_oso"),
+            "linha": metadados.get("linha"),
+            "nome_linha": metadados.get("nome_linha"),
+            "empresa": metadados.get("empresa"),
+            "vigencia": metadados.get("vigencia"),
+            "fonte": metadados.get("fonte"),
+            "distancia": round(float(distancia), 4),
+            "trecho": documento.page_content[:1500],
+        })
+
+    return {
+        "status": (
+            "RESULTADOS_ENCONTRADOS"
+            if documentos
+            else "NENHUM_TRECHO_ENCONTRADO"
+        ),
+        "pergunta": pergunta,
+        "filtros": {
+            "linha": linha,
+            "numero_oso": numero_oso,
+        },
+        "total_resultados": len(documentos),
+        "resultados": documentos,
+        "observacao": (
+            "Os resultados são trechos recuperados por "
+            "similaridade semântica. A distância não é uma "
+            "probabilidade de acerto. É necessário verificar "
+            "se o conteúdo realmente sustenta a resposta."
+        ),
+    }
+
 
 
 # ============================================================
