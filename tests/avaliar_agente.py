@@ -300,6 +300,8 @@ def avaliar(
                 (
                     "pagina 1",
                     "página 1",
+                    "página: 1",
+                    "pagina: 1",
                     "p. 1",
                     "pg. 1",
                 ),
