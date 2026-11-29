@@ -3,17 +3,17 @@
 EXECUTOR DO AGENTE DE TRANSPORTE NATAL–PARNAMIRIM
 
 Responsabilidades:
-1. Receber e validar a pergunta.
+1. Receber a pergunta.
 2. Gerenciar a identificação da conversa.
 3. Abrir a memória SQLite.
 4. Conectar aos servidores MCP.
 5. Inicializar o modelo.
 6. Construir e executar o grafo.
-7. Aplicar guardrails.
-8. Registrar ferramentas e skills.
-9. Devolver a resposta final.
+7. Registrar ferramentas e skills.
+8. Devolver a resposta final.
 
-Este módulo coordena os demais módulos do agente.
+A validação de entrada e saída é realizada
+pelos nós de guardrails do LangGraph.
 """
 
 from __future__ import annotations
@@ -31,11 +31,6 @@ from agente.conexoes_mcp import (
 from agente.grafo import (
     construir_grafo,
     load_skill,
-)
-
-from agente.guardrails import (
-    avaliar_entrada,
-    validar_saida,
 )
 
 from agente.memoria import (
@@ -111,7 +106,7 @@ async def executar_consulta(
     """
 
     # --------------------------------------------------------
-    # 2.1. VALIDAR A PERGUNTA
+    # 2.1. VALIDAR SE A PERGUNTA ESTÁ VAZIA
     # --------------------------------------------------------
 
     pergunta = str(pergunta or "").strip()
@@ -163,7 +158,7 @@ async def executar_consulta(
             config = criar_configuracao(thread_id)
 
             # ------------------------------------------------
-            # 2.7. RECUPERAR HISTÓRICO
+            # 2.7. RECUPERAR O TAMANHO DO HISTÓRICO ANTERIOR
             # ------------------------------------------------
 
             mensagens_anteriores = await recuperar_mensagens(
@@ -175,32 +170,8 @@ async def executar_consulta(
                 mensagens_anteriores
             )
 
-            historico = [
-                extrair_texto(mensagem.content)
-                for mensagem in mensagens_anteriores
-            ]
-
             # ------------------------------------------------
-            # 2.8. GUARDRAIL DE ENTRADA
-            # ------------------------------------------------
-
-            permitido, motivo = avaliar_entrada(
-                pergunta,
-                historico,
-            )
-
-            if not permitido:
-
-                return {
-                    "bloqueada": True,
-                    "resposta": motivo,
-                    "ferramentas": [],
-                    "skills": [],
-                    "thread_id": thread_id,
-                }
-
-            # ------------------------------------------------
-            # 2.9. EXECUTAR O GRAFO
+            # 2.8. EXECUTAR O GRAFO
             # ------------------------------------------------
 
             resultado = await agente.ainvoke(
@@ -220,10 +191,13 @@ async def executar_consulta(
             )
 
             # ------------------------------------------------
-            # 2.10. IDENTIFICAR MENSAGENS NOVAS
+            # 2.9. IDENTIFICAR MENSAGENS NOVAS
             # ------------------------------------------------
 
-            if len(mensagens_completas) >= quantidade_mensagens_anteriores:
+            if (
+                len(mensagens_completas)
+                >= quantidade_mensagens_anteriores
+            ):
 
                 mensagens_novas = mensagens_completas[
                     quantidade_mensagens_anteriores:
@@ -234,7 +208,7 @@ async def executar_consulta(
                 mensagens_novas = mensagens_completas
 
             # ------------------------------------------------
-            # 2.11. REGISTRAR FERRAMENTAS E SKILLS
+            # 2.10. REGISTRAR FERRAMENTAS E SKILLS
             # ------------------------------------------------
 
             ferramentas_acionadas = []
@@ -274,7 +248,7 @@ async def executar_consulta(
                             skills_carregadas.append(skill)
 
             # ------------------------------------------------
-            # 2.12. LOCALIZAR RESPOSTA FINAL
+            # 2.11. LOCALIZAR RESPOSTA FINAL
             # ------------------------------------------------
 
             mensagem_final = next(
@@ -300,17 +274,19 @@ async def executar_consulta(
             )
 
             # ------------------------------------------------
-            # 2.13. GUARDRAIL DE SAÍDA
+            # 2.12. IDENTIFICAR SE FOI BLOQUEADA
             # ------------------------------------------------
 
-            resposta = validar_saida(resposta)
+            bloqueada = bool(
+                resultado.get("bloqueada", False)
+            )
 
             # ------------------------------------------------
-            # 2.14. RETORNAR RESULTADO
+            # 2.13. RETORNAR RESULTADO
             # ------------------------------------------------
 
             return {
-                "bloqueada": False,
+                "bloqueada": bloqueada,
                 "resposta": resposta,
                 "ferramentas": ferramentas_acionadas,
                 "skills": skills_carregadas,

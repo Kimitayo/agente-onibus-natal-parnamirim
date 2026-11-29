@@ -9,7 +9,8 @@ Responsabilidades:
 4. Avaliar a qualidade das recuperações do RAG.
 5. Reformular consultas documentais quando necessário.
 6. Controlar o número de tentativas.
-7. Construir e compilar o grafo LangGraph.
+7. Validar entradas e saídas por meio de guardrails.
+8. Construir e compilar o grafo LangGraph.
 
 A inicialização do modelo está em modelo.py.
 As conexões MCP estão em conexoes_mcp.py.
@@ -41,14 +42,16 @@ from langgraph.graph import (
     StateGraph,
 )
 
-from langgraph.prebuilt import (
-    ToolNode,
-    tools_condition,
-)
+from langgraph.prebuilt import ToolNode
 
 from agente.skills import (
     carregar_catalogo,
     carregar_skill,
+)
+
+from agente.guardrails import (
+    avaliar_entrada,
+    validar_saida as sanitizar_saida,
 )
 
 
@@ -56,7 +59,6 @@ from agente.skills import (
 # 1. CONFIGURAÇÕES
 # ============================================================
 
-# Duas buscas no total: uma original e uma reformulada.
 MAX_TENTATIVAS_RAG = 2
 
 FERRAMENTAS_RAG = (
@@ -76,6 +78,15 @@ class EstadoAgente(MessagesState):
     messages:
         Histórico da conversa.
 
+    entrada_permitida:
+        Indica se a pergunta passou pelo guardrail de entrada.
+
+    bloqueada:
+        Indica se a pergunta foi bloqueada.
+
+    motivo_bloqueio:
+        Explica por que a pergunta foi bloqueada.
+
     rag_status:
         Resultado da avaliação documental.
 
@@ -88,6 +99,10 @@ class EstadoAgente(MessagesState):
     rag_tentativas:
         Quantidade de buscas documentais avaliadas.
     """
+
+    entrada_permitida: NotRequired[bool]
+    bloqueada: NotRequired[bool]
+    motivo_bloqueio: NotRequired[str]
 
     rag_status: NotRequired[str]
     rag_feedback: NotRequired[str]
@@ -450,6 +465,209 @@ def extrair_texto(conteudo) -> str:
     return str(conteudo or "")
 
 
+# ============================================================
+# 8. NÓ DE GUARDRAIL: VALIDAR ENTRADA
+# ============================================================
+
+def validar_entrada_no(
+    state: EstadoAgente,
+) -> dict:
+    """
+    Verifica se a pergunta pode entrar no agente.
+
+    O nó utiliza:
+    - Pergunta atual.
+    - Perguntas anteriores da mesma conversa.
+
+    Também reinicia os controles do RAG a cada nova pergunta,
+    evitando que uma tentativa anterior interfira na próxima.
+    """
+
+    mensagens = state.get("messages", [])
+
+    indice_pergunta = next(
+        (
+            indice
+            for indice in range(len(mensagens) - 1, -1, -1)
+            if getattr(mensagens[indice], "type", None) == "human"
+        ),
+        None,
+    )
+
+    if indice_pergunta is None:
+
+        permitido = False
+
+        motivo = (
+            "Não foi possível identificar a pergunta do usuário."
+        )
+
+    else:
+
+        pergunta = extrair_texto(
+            mensagens[indice_pergunta].content
+        )
+
+        # Utiliza somente as últimas quatro perguntas anteriores.
+        # Isso permite continuações sem liberar indefinidamente
+        # perguntas fora do domínio por causa de conversas antigas.
+        historico = [
+            extrair_texto(mensagem.content)
+            for mensagem in mensagens[:indice_pergunta]
+            if getattr(mensagem, "type", None) == "human"
+        ][-4:]
+
+        permitido, motivo = avaliar_entrada(
+            pergunta,
+            historico,
+        )
+
+    return {
+        "entrada_permitida": permitido,
+        "bloqueada": not permitido,
+        "motivo_bloqueio": motivo or "",
+
+        # Reinicia o estado documental para esta pergunta.
+        "rag_status": "",
+        "rag_feedback": "",
+        "rag_consulta_reformulada": "",
+        "rag_tentativas": 0,
+    }
+
+
+# ============================================================
+# 9. ROTEAMENTO DO GUARDRAIL DE ENTRADA
+# ============================================================
+
+def decidir_apos_validar_entrada(
+    state: EstadoAgente,
+) -> str:
+    """
+    Decide se a pergunta pode seguir para o modelo.
+    """
+
+    if state.get("entrada_permitida", False):
+        return "call_model"
+
+    return "bloquear_entrada"
+
+
+# ============================================================
+# 10. NÓ: BLOQUEAR ENTRADA
+# ============================================================
+
+def bloquear_entrada_no(
+    state: EstadoAgente,
+) -> dict:
+    """
+    Gera uma resposta de bloqueio sem chamar o LLM
+    nem executar ferramentas.
+    """
+
+    motivo = state.get(
+        "motivo_bloqueio",
+        "Não posso atender a essa solicitação.",
+    )
+
+    return {
+        "messages": [
+            AIMessage(content=motivo)
+        ]
+    }
+
+
+# ============================================================
+# 11. NÓ DE GUARDRAIL: VALIDAR SAÍDA
+# ============================================================
+
+def validar_saida_no(
+    state: EstadoAgente,
+) -> dict:
+    """
+    Aplica a proteção de saída à resposta final do agente.
+
+    Procura a última mensagem AI sem chamadas de ferramentas,
+    aplica a sanitização e substitui a mensagem original.
+
+    A substituição preserva o identificador da mensagem.
+    """
+
+    mensagem_final = next(
+        (
+            mensagem
+            for mensagem in reversed(state.get("messages", []))
+            if (
+                getattr(mensagem, "type", None) == "ai"
+                and not getattr(mensagem, "tool_calls", [])
+            )
+        ),
+        None,
+    )
+
+    if mensagem_final is None:
+        return {}
+
+    resposta = extrair_texto(
+        mensagem_final.content
+    )
+
+    resposta_segura = sanitizar_saida(
+        resposta
+    )
+
+    mensagem_atualizada = mensagem_final.model_copy(
+        update={
+            "content": resposta_segura,
+        }
+    )
+
+    return {
+        "messages": [
+            mensagem_atualizada
+        ]
+    }
+
+
+# ============================================================
+# 12. ROTEAMENTO APÓS A RESPOSTA DO MODELO
+# ============================================================
+
+def decidir_apos_modelo(
+    state: EstadoAgente,
+) -> str:
+    """
+    Verifica se o modelo solicitou ferramentas.
+
+    Com chamadas:
+        Executa o ToolNode.
+
+    Sem chamadas:
+        Envia a resposta ao guardrail de saída.
+    """
+
+    mensagens = state.get("messages", [])
+
+    if not mensagens:
+        return "validar_saida"
+
+    ultima_mensagem = mensagens[-1]
+
+    chamadas = getattr(
+        ultima_mensagem,
+        "tool_calls",
+        [],
+    ) or []
+
+    if chamadas:
+        return "tools"
+
+    return "validar_saida"
+
+
+# ============================================================
+# 13. RESUMIR RESULTADOS DO RAG
+# ============================================================
+
 def resumir_resultado_rag(texto: str) -> str:
     """
     Extrai as evidências semânticas relevantes
@@ -569,6 +787,10 @@ def resumir_resultado_rag(texto: str) -> str:
     )[:14000]
 
 
+# ============================================================
+# 14. LOCALIZAR A ÚLTIMA CHAMADA RAG
+# ============================================================
+
 def obter_ultima_chamada_rag(
     mensagens: list,
 ):
@@ -637,7 +859,7 @@ def obter_pergunta_atual(
 
 
 # ============================================================
-# 8. NÓ: AVALIAR RECUPERAÇÃO
+# 15. NÓ: AVALIAR RECUPERAÇÃO
 # ============================================================
 
 def criar_no_avaliador(modelo):
@@ -665,8 +887,6 @@ def criar_no_avaliador(modelo):
             state["messages"]
         )
 
-        # Se a ferramenta executada não foi RAG,
-        # não existe recuperação documental para avaliar.
         if chamada is None:
 
             return {
@@ -811,7 +1031,7 @@ Não invente evidências.
 
 
 # ============================================================
-# 9. NÓ: REFORMULAR E BUSCAR NOVAMENTE
+# 16. NÓ: REFORMULAR E BUSCAR NOVAMENTE
 # ============================================================
 
 def criar_no_nova_busca(
@@ -876,8 +1096,6 @@ def criar_no_nova_busca(
         # de resultados da consulta original.
         argumentos["pergunta"] = nova_pergunta
 
-        # Cria um identificador para registrar
-        # a chamada no histórico do LangGraph.
         identificador = uuid.uuid4().hex
 
         mensagem_chamada = AIMessage(
@@ -934,7 +1152,7 @@ def criar_no_nova_busca(
 
 
 # ============================================================
-# 10. ROTEAMENTO APÓS A AVALIAÇÃO
+# 17. ROTEAMENTO APÓS A AVALIAÇÃO
 # ============================================================
 
 def decidir_apos_avaliacao(
@@ -984,7 +1202,7 @@ def decidir_apos_avaliacao(
 
 
 # ============================================================
-# 11. NÓ: FINALIZAR SEM EVIDÊNCIAS SUFICIENTES
+# 18. NÓ: FINALIZAR SEM EVIDÊNCIAS SUFICIENTES
 # ============================================================
 
 def criar_no_finalizacao(modelo):
@@ -1024,7 +1242,7 @@ encontrada na OSO, diga isso explicitamente.
 
 
 # ============================================================
-# 12. CONSTRUÇÃO DO GRAFO LANGGRAPH
+# 19. CONSTRUÇÃO DO GRAFO LANGGRAPH
 # ============================================================
 
 def construir_grafo(
@@ -1033,9 +1251,16 @@ def construir_grafo(
     checkpointer,
 ):
     """
-    Monta o agente com avaliação documental.
+    Monta o agente com RAG, memória e guardrails.
 
     Nós:
+
+        validar_entrada:
+            Verifica se a pergunta pode ser processada.
+
+        bloquear_entrada:
+            Responde sem chamar o modelo quando a entrada
+            viola as regras de segurança.
 
         call_model:
             Decide o que fazer e utiliza ferramentas.
@@ -1052,11 +1277,18 @@ def construir_grafo(
         finalizar_sem_evidencia:
             Finaliza quando não há evidências suficientes.
 
+        validar_saida:
+            Sanitiza a resposta final antes de entregá-la.
+
     Fluxo:
 
-        START -> call_model
+        START -> validar_entrada
 
-        call_model -> tools ou END
+        validar_entrada -> bloquear_entrada ou call_model
+
+        bloquear_entrada -> validar_saida
+
+        call_model -> tools ou validar_saida
 
         tools -> avaliar_recuperacao
 
@@ -1066,7 +1298,9 @@ def construir_grafo(
 
         buscar_novamente -> avaliar_recuperacao
 
-        finalizar_sem_evidencia -> END
+        finalizar_sem_evidencia -> validar_saida
+
+        validar_saida -> END
     """
 
     nomes = [
@@ -1080,7 +1314,6 @@ def construir_grafo(
         ferramentas
     )
 
-    # Cria os nós que utilizam o modelo.
     avaliar_recuperacao = criar_no_avaliador(
         modelo
     )
@@ -1131,11 +1364,21 @@ def construir_grafo(
         }
 
     # --------------------------------------------------------
-    # CONSTRUÇÃO
+    # CONSTRUÇÃO DO GRAFO
     # --------------------------------------------------------
 
     builder = StateGraph(
         EstadoAgente
+    )
+
+    builder.add_node(
+        "validar_entrada",
+        validar_entrada_no,
+    )
+
+    builder.add_node(
+        "bloquear_entrada",
+        bloquear_entrada_no,
     )
 
     builder.add_node(
@@ -1163,20 +1406,48 @@ def construir_grafo(
         finalizar_sem_evidencia,
     )
 
+    builder.add_node(
+        "validar_saida",
+        validar_saida_no,
+    )
+
     # --------------------------------------------------------
     # TRANSIÇÕES
     # --------------------------------------------------------
 
+    # Toda pergunta passa primeiro pela segurança.
     builder.add_edge(
         START,
-        "call_model",
+        "validar_entrada",
     )
 
+    # Entrada permitida ou bloqueada.
+    builder.add_conditional_edges(
+        "validar_entrada",
+        decidir_apos_validar_entrada,
+        {
+            "call_model": "call_model",
+            "bloquear_entrada": "bloquear_entrada",
+        },
+    )
+
+    # Perguntas bloqueadas não executam ferramentas.
+    builder.add_edge(
+        "bloquear_entrada",
+        "validar_saida",
+    )
+
+    # O modelo pode solicitar ferramentas ou finalizar.
     builder.add_conditional_edges(
         "call_model",
-        tools_condition,
+        decidir_apos_modelo,
+        {
+            "tools": "tools",
+            "validar_saida": "validar_saida",
+        },
     )
 
+    # Depois das ferramentas, avaliamos o RAG.
     builder.add_edge(
         "tools",
         "avaliar_recuperacao",
@@ -1197,8 +1468,15 @@ def construir_grafo(
         "avaliar_recuperacao",
     )
 
+    # Mesmo a resposta de insuficiência passa pela segurança.
     builder.add_edge(
         "finalizar_sem_evidencia",
+        "validar_saida",
+    )
+
+    # Todas as respostas passam pelo guardrail de saída.
+    builder.add_edge(
+        "validar_saida",
         END,
     )
 
