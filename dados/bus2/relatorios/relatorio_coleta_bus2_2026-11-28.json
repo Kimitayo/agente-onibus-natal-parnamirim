@@ -1,0 +1,25 @@
+{
+  "fonte": "BUS2/Mobilibus",
+  "data_referencia": "2026-11-28",
+  "cidade_api_confirmada": "rn/natal",
+  "linhas_candidatas": 1,
+  "linhas_com_resultado": 1,
+  "linhas_com_coleta_parcial": 0,
+  "linhas_nao_localizadas": [],
+  "total_viagens_com_dados_salvos": 16,
+  "total_registros_de_passagem": 1312,
+  "total_paradas_distintas": 81,
+  "registros_com_tempo_real": 0,
+  "estados_tempo_real": [
+    "SCHEDULED"
+  ],
+  "falhas": 2,
+  "arquivos": {
+    "catalogo": "Z:\\Documents\\UFRN\\TI\\Período 6\\TEICA\\unid3\\agente-onibus-natal-parnamirim\\dados\\bus2\\tratados\\bus2_catalogo_linhas_2026-11-28.json",
+    "horarios": "Z:\\Documents\\UFRN\\TI\\Período 6\\TEICA\\unid3\\agente-onibus-natal-parnamirim\\dados\\bus2\\tratados\\bus2_horarios_2026-11-28.csv",
+    "viagens": "Z:\\Documents\\UFRN\\TI\\Período 6\\TEICA\\unid3\\agente-onibus-natal-parnamirim\\dados\\bus2\\tratados\\bus2_viagens_2026-11-28.csv",
+    "paradas": "Z:\\Documents\\UFRN\\TI\\Período 6\\TEICA\\unid3\\agente-onibus-natal-parnamirim\\dados\\bus2\\tratados\\bus2_paradas_2026-11-28.csv",
+    "falhas": "Z:\\Documents\\UFRN\\TI\\Período 6\\TEICA\\unid3\\agente-onibus-natal-parnamirim\\dados\\bus2\\relatorios\\falhas_coleta_bus2_2026-11-28.json"
+  },
+  "observacao": "SCHEDULED/realtime=False representa programação. Somente registros com realtime=True são classificados como previsão/tempo real."
+}

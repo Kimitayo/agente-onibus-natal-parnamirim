@@ -2,8 +2,17 @@
 Coleta automatizada de horários e passagens do BUS2/Mobilibus.
 
 O script usa o próprio navegador do BUS2 para que a plataforma crie a sessão
-e aplique seus headers internos. Ele NÃO tenta reproduzir manualmente a
-autenticação que gerou HTTP 401 nas chamadas diretas.
+e aplique seus headers internos. Ele NÃO tenta reproduzir manualmente nem
+contornar mecanismos de autenticação/verificação do site.
+
+Quando o BUS2 retornar HTTP 401 ("verificação pendente"), a coleta pausa para
+que a pessoa possa verificar a sessão no Edge. É feita no máximo uma nova
+tentativa manualmente autorizada; se a verificação continuar pendente, a rota
+é interrompida.
+
+Quando o BUS2 retornar HTTP 429, o script respeita Retry-After (quando
+fornecido) ou aguarda um intervalo de segurança antes de uma única nova
+tentativa. Se o limite persistir, a rota é interrompida.
 
 Fontes de descoberta das linhas:
 - dados/oso/tratados/osos_metadados.csv
@@ -424,10 +433,33 @@ def carregar_viagens_salvas(pasta: Path) -> list[dict[str, Any]]:
 # 4. Navegação no BUS2 usando a sessão criada pelo próprio site
 # ---------------------------------------------------------------------------
 
+def chave_codigo_linha(valor: Any) -> str:
+    """Normaliza o código da linha, removendo espaços e pontuação.
+
+    Exemplos:
+    L-54 -> L54
+    L 54 -> L54
+    L54  -> L54
+    """
+    return re.sub(r"[^A-Z0-9]", "", str(valor or "").upper())
+
+
 def corresponde_codigo(codigo: str, texto: str) -> bool:
-    """Confere se o resultado do geocoder começa com o código pesquisado."""
-    codigo = re.escape(codigo.strip())
-    return bool(re.search(rf"^\s*{codigo}(?:\b|\s|$)", texto or "", re.IGNORECASE))
+    """Compara o código pesquisado com o resultado retornado pelo BUS2.
+
+    Aceita variações de formatação como L-54, L 54 e L54, inclusive quando
+    o código aparece depois de um prefixo textual, como 'Linha L-54'.
+    Evita confundir L-54 com L-540.
+    """
+    chave = chave_codigo_linha(codigo)
+    if not chave:
+        return False
+
+    separador = r"[\s._/–—-]*"
+    codigo_flexivel = separador.join(re.escape(caractere) for caractere in chave)
+    padrao = rf"(?<![A-Z0-9]){codigo_flexivel}(?![A-Z0-9])"
+
+    return bool(re.search(padrao, str(texto or ""), re.IGNORECASE))
 
 
 async def obter_input_bus2(page):
@@ -462,38 +494,269 @@ async def obter_input_bus2(page):
     raise RuntimeError("Não encontrei o campo de pesquisa de linhas do BUS2.")
 
 
-async def pesquisar_resultados_linha(page, codigo: str) -> list[tuple[int, str]]:
-    """Pesquisa um código na busca oficial do BUS2 e retorna resultados compatíveis."""
+async def pesquisar_resultados_linha(page, codigo: str) -> list[dict[str, Any]]:
+    """Pesquisa uma linha sem depender de uma única classe HTML do BUS2."""
     await page.goto(URL_BUS2, wait_until="domcontentloaded")
     campo = await obter_input_bus2(page)
 
     await campo.click()
     await campo.fill("")
-    await campo.press_sequentially(codigo, delay=70)
+    await campo.press_sequentially(codigo, delay=100)
 
+    # Aguarda até 15 segundos por um texto visível que corresponda ao código,
+    # sem depender de .geocode-item. Se não aparecer, continua para registrar
+    # o diagnóstico da tela em vez de encerrar silenciosamente.
     try:
         await page.wait_for_function(
-            "() => document.querySelectorAll('.geocode-item').length > 0",
-            timeout=12_000,
+            r"""(codigo) => {
+                const chave = String(codigo || "")
+                    .toUpperCase().replace(/[^A-Z0-9]/g, "");
+                if (!chave) return false;
+                const partes = Array.from(chave).map((c) =>
+                    c.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+                );
+                const flexivel = partes.join("[\\s._/–—-]*");
+                const padrao = new RegExp(
+                    "(^|[^A-Z0-9])" + flexivel + "($|[^A-Z0-9])", "i"
+                );
+                return Array.from(document.querySelectorAll("body *")).some((el) => {
+                    const estilo = window.getComputedStyle(el);
+                    const caixa = el.getBoundingClientRect();
+                    const visivel = estilo.display !== "none" &&
+                        estilo.visibility !== "hidden" && caixa.width > 0 && caixa.height > 0;
+                    const temFilhosVisiveis = Array.from(el.children).some((filho) => {
+                        const r = filho.getBoundingClientRect();
+                        const e = window.getComputedStyle(filho);
+                        return e.display !== "none" && e.visibility !== "hidden" &&
+                            r.width > 0 && r.height > 0;
+                    });
+                    const texto = (el.innerText || el.textContent || "").trim();
+                    return visivel && !temFilhosVisiveis && padrao.test(texto);
+                });
+            }""",
+            arg=codigo,
+            timeout=15_000,
         )
+        await page.wait_for_timeout(700)
     except PlaywrightTimeoutError:
-        return []
+        print(
+            f"[DIAGNÓSTICO] A página não exibiu um resultado textual "
+            f"compatível com {codigo} em 15 segundos."
+        )
 
-    itens = page.locator(".geocode-item")
-    quantidade = await itens.count()
+    pasta_diagnostico = RAIZ_PROJETO / "dados" / "bus2" / "diagnostico"
+    pasta_diagnostico.mkdir(parents=True, exist_ok=True)
+    nome_diagnostico = slug(codigo)
 
-    encontrados: list[tuple[int, str]] = []
-    for indice in range(quantidade):
-        item = itens.nth(indice)
-        descricao = item.locator(".description")
-        if await descricao.count():
-            texto = (await descricao.inner_text()).strip()
-        else:
-            texto = (await item.inner_text()).strip()
-        if corresponde_codigo(codigo, texto):
-            encontrados.append((indice, texto))
+    # Guarda a tela e o HTML real da busca para facilitar o diagnóstico.
+    try:
+        await page.screenshot(
+            path=str(pasta_diagnostico / f"bus2_busca_{nome_diagnostico}.png"),
+            full_page=True,
+        )
+        (pasta_diagnostico / f"bus2_busca_{nome_diagnostico}.html").write_text(
+            await page.content(), encoding="utf-8"
+        )
+    except Exception as erro:
+        print(f"[AVISO] Não consegui salvar o diagnóstico visual: {erro}")
 
-    return encontrados
+    print(f"[DIAGNÓSTICO] Pesquisa realizada: {codigo}")
+
+    # Tenta primeiro os seletores conhecidos e os elementos interativos comuns.
+    seletores = [
+        ".geocode-item",
+        '[role="option"]',
+        '[role="listitem"]',
+        "a",
+        "button",
+        "li",
+        '[class*="geocode"]',
+        '[class*="result"]',
+        '[class*="item"]',
+    ]
+
+    for seletor in seletores:
+        locator = page.locator(seletor)
+        quantidade = await locator.count()
+        candidatos: list[dict[str, Any]] = []
+
+        for indice in range(quantidade):
+            item = locator.nth(indice)
+            try:
+                if not await item.is_visible():
+                    continue
+                texto = (await item.inner_text()).strip()
+            except Exception:
+                continue
+
+            if texto and corresponde_codigo(codigo, texto):
+                candidatos.append({
+                    "tipo": "locator",
+                    "seletor": seletor,
+                    "indice": indice,
+                    "texto": texto,
+                })
+
+        if candidatos:
+            unicos: list[dict[str, Any]] = []
+            vistos: set[str] = set()
+            for candidato in candidatos:
+                chave = re.sub(r"\s+", " ", candidato["texto"]).strip().casefold()
+                if chave not in vistos:
+                    vistos.add(chave)
+                    unicos.append(candidato)
+
+            print(f"[DIAGNÓSTICO] Seletor utilizado: {seletor}")
+            for posicao, candidato in enumerate(unicos, start=1):
+                print(f"[RESULTADO {posicao}] {candidato['texto']}")
+            return unicos
+
+    # Fallback: inspeciona os elementos visíveis, encontra o código e sobe
+    # até o cartão/opção que provavelmente recebe o clique.
+    candidatos_genericos = await page.evaluate(
+        r"""(codigo) => {
+            const chave = String(codigo || "")
+                .toUpperCase().replace(/[^A-Z0-9]/g, "");
+            if (!chave) return [];
+            const caracteres = Array.from(chave).map((caractere) =>
+                caractere.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+            );
+            const codigoFlexivel = caracteres.join("[\\s._/–—-]*");
+            const padrao = new RegExp(
+                "(^|[^A-Z0-9])" + codigoFlexivel + "($|[^A-Z0-9])", "i"
+            );
+
+            const visivel = (el) => {
+                const estilo = window.getComputedStyle(el);
+                const caixa = el.getBoundingClientRect();
+                return estilo.display !== "none" && estilo.visibility !== "hidden" &&
+                    Number(estilo.opacity) !== 0 && caixa.width > 0 && caixa.height > 0;
+            };
+            const textoDe = (el) => (el.innerText || el.textContent || "")
+                .replace(/\s+/g, " ").trim();
+
+            const caminhoCss = (elemento) => {
+                const partes = [];
+                let atual = elemento;
+                while (atual && atual.nodeType === 1 && atual !== document.body) {
+                    let parte = atual.tagName.toLowerCase();
+                    if (atual.id) {
+                        parte += "#" + CSS.escape(atual.id);
+                        partes.unshift(parte);
+                        break;
+                    }
+                    const classes = Array.from(atual.classList || []).filter(Boolean).slice(0, 2);
+                    if (classes.length) {
+                        parte += "." + classes.map((c) => CSS.escape(c)).join(".");
+                    }
+                    const pai = atual.parentElement;
+                    if (pai) {
+                        const irmaos = Array.from(pai.children)
+                            .filter((el) => el.tagName === atual.tagName);
+                        if (irmaos.length > 1) {
+                            parte += ":nth-of-type(" + (irmaos.indexOf(atual) + 1) + ")";
+                        }
+                    }
+                    partes.unshift(parte);
+                    atual = atual.parentElement;
+                }
+                return partes.join(" > ");
+            };
+
+            const elementos = Array.from(document.querySelectorAll("body *")).filter(visivel);
+            const resultados = [];
+            const caminhosVistos = new Set();
+
+            for (const elemento of elementos) {
+                const filhosVisiveis = Array.from(elemento.children).filter(visivel);
+                if (filhosVisiveis.length > 0) continue;
+
+                const textoFolha = textoDe(elemento);
+                if (!padrao.test(textoFolha)) continue;
+
+                let alvo = elemento;
+                let escolhido = elemento;
+                for (let nivel = 0; nivel < 6 && alvo && alvo !== document.body; nivel++) {
+                    const classes = String(alvo.className || "").toLowerCase();
+                    const interativo = alvo.matches(
+                        'a, button, [role="button"], [role="option"], [onclick]'
+                    );
+                    const pareceResultado = /geocode|result|item|option|route|line|search/.test(classes);
+                    const textoAlvo = textoDe(alvo);
+
+                    if ((interativo || pareceResultado) && textoAlvo.length > 0 &&
+                        textoAlvo.length <= 300 && padrao.test(textoAlvo)) {
+                        escolhido = alvo;
+                        break;
+                    }
+                    if (textoAlvo.length > 0 && textoAlvo.length <= 180 &&
+                        padrao.test(textoAlvo)) {
+                        escolhido = alvo;
+                    }
+                    alvo = alvo.parentElement;
+                }
+
+                const css = caminhoCss(escolhido);
+                if (!css || caminhosVistos.has(css)) continue;
+                caminhosVistos.add(css);
+                resultados.push({
+                    css,
+                    texto: textoDe(escolhido),
+                    tag: escolhido.tagName.toLowerCase(),
+                    classe: String(escolhido.className || ""),
+                    role: escolhido.getAttribute("role") || "",
+                });
+            }
+            resultados.sort((a, b) => a.texto.length - b.texto.length);
+            return resultados.slice(0, 20);
+        }""",
+        codigo,
+    )
+
+    encontrados: list[dict[str, Any]] = []
+    for candidato in candidatos_genericos:
+        texto = str(candidato.get("texto", "")).strip()
+        if texto and corresponde_codigo(codigo, texto):
+            encontrados.append({
+                "tipo": "css",
+                "seletor_css": candidato["css"],
+                "texto": texto,
+                "tag": candidato.get("tag", ""),
+                "classe": candidato.get("classe", ""),
+                "role": candidato.get("role", ""),
+            })
+
+    if encontrados:
+        print("[DIAGNÓSTICO] Resultado encontrado pela inspeção genérica do HTML.")
+        for posicao, candidato in enumerate(encontrados, start=1):
+            print(
+                f"[RESULTADO {posicao}] {candidato['texto']} "
+                f"(tag={candidato['tag']}, classe={candidato['classe']}, "
+                f"role={candidato['role']})"
+            )
+        return encontrados
+
+    texto_pagina = await page.locator("body").inner_text()
+    print("[DIAGNÓSTICO] Nenhum cartão reconhecido pelos seletores testados.")
+    print("[DIAGNÓSTICO] Texto visível da página (até 5000 caracteres):")
+    print(texto_pagina[:5000])
+    print(f"[DIAGNÓSTICO] Captura e HTML salvos em: {pasta_diagnostico}")
+    return []
+
+
+async def clicar_resultado_linha(page, resultado: dict[str, Any]) -> None:
+    """Clica no resultado usando o seletor que o identificou."""
+    if resultado.get("tipo") == "css":
+        locator = page.locator(resultado["seletor_css"])
+    else:
+        locator = page.locator(resultado["seletor"]).nth(resultado["indice"])
+
+    await locator.scroll_into_view_if_needed()
+    try:
+        await locator.click(timeout=15_000)
+    except Exception:
+        # Fallback para componentes com clique delegado no DOM.
+        await locator.evaluate("elemento => elemento.click()")
 
 
 async def esperar_timetable(page, url: str, data_ref: date):
@@ -531,6 +794,33 @@ async def esperar_stoptimes(page, linha: str, trip_id: str):
     resposta = await resposta_info.value
     corpo = await resposta.text()
     return resposta, corpo
+
+
+def segundos_espera_429(resposta, padrao: float = 60.0) -> float:
+    """
+    Respeita Retry-After quando o servidor o envia.
+
+    Sem esse cabeçalho, aguarda pelo menos 60 segundos. O limite de 5 minutos
+    evita esperas absurdas causadas por um valor inesperado no cabeçalho.
+    """
+    try:
+        valor = (resposta.headers or {}).get("retry-after", "")
+        segundos = float(valor)
+        return max(1.0, min(segundos, 300.0))
+    except (TypeError, ValueError, AttributeError):
+        return padrao
+
+
+async def restaurar_tabela_linha(page, url_linha: str, direcao_id: str) -> None:
+    """Retorna à página da linha e restaura a direção selecionada."""
+    await page.goto(url_linha, wait_until="domcontentloaded")
+    await page.wait_for_selector(
+        ".timetable tbody tr[id]",
+        timeout=60_000,
+    )
+    seletor_direcao = page.locator("select").first
+    await seletor_direcao.select_option(direcao_id)
+    await page.wait_for_timeout(300)
 
 
 def url_com_data(url: str, data_ref: date) -> str:
@@ -685,6 +975,9 @@ async def processar_rota(
         }
 
     total_viagens_rota = 0
+    total_viagens_encontradas = 0
+    rota_com_falha = False
+    interromper_rota = False
     direcoes_processadas = []
 
     for opcao in opcoes:
@@ -725,6 +1018,7 @@ async def processar_rota(
             "(els) => els.map(el => el.id).filter(Boolean)"
         )
         trip_ids = list(dict.fromkeys(trip_ids))
+        total_viagens_encontradas += len(trip_ids)
 
         print(f"  {direcao_label}: {len(trip_ids)} viagens")
         viagens_direcao = 0
@@ -765,6 +1059,7 @@ async def processar_rota(
                     page, codigo, trip_id
                 )
             except PlaywrightTimeoutError:
+                rota_com_falha = True
                 registrar_falha(
                     falhas,
                     linha=codigo,
@@ -773,14 +1068,22 @@ async def processar_rota(
                     detalhe=f"Timeout na viagem {trip_id}.",
                 )
                 print(f"    [{posicao}/{len(trip_ids)}] {trip_id}: TIMEOUT")
-                # Volta à página da linha para tentar a próxima viagem.
-                await page.goto(url_linha, wait_until="domcontentloaded")
-                await page.wait_for_selector(".timetable tbody tr[id]", timeout=60_000)
-                seletor_direcao = page.locator("select").first
-                await seletor_direcao.select_option(direcao_id)
+                try:
+                    await restaurar_tabela_linha(page, url_linha, direcao_id)
+                except Exception as erro:
+                    registrar_falha(
+                        falhas,
+                        linha=codigo,
+                        etapa="recuperar_tabela",
+                        url=page.url,
+                        detalhe=f"Não foi possível retomar a tabela após timeout: {erro}",
+                    )
+                    interromper_rota = True
+                    break
                 continue
 
             if resposta_stop.status != 200:
+                status_inicial = resposta_stop.status
                 headers = await resposta_stop.request.all_headers()
                 detalhe = (await resposta_stop.text())[:1000]
                 registrar_falha(
@@ -788,19 +1091,113 @@ async def processar_rota(
                     linha=codigo,
                     etapa="stoptimes",
                     url=resposta_stop.url,
-                    status=resposta_stop.status,
+                    status=status_inicial,
                     detalhe=f"trip_id={trip_id}; {detalhe}",
                     headers=headers,
                 )
                 print(
                     f"    [{posicao}/{len(trip_ids)}] {trip_id}: "
-                    f"HTTP {resposta_stop.status}"
+                    f"HTTP {status_inicial}"
                 )
-                await page.goto(url_linha, wait_until="domcontentloaded")
-                await page.wait_for_selector(".timetable tbody tr[id]", timeout=60_000)
-                seletor_direcao = page.locator("select").first
-                await seletor_direcao.select_option(direcao_id)
-                continue
+
+                # HTTP 401: não tenta contornar a verificação. Mantém o Edge
+                # aberto para a pessoa verificar/resolver a sessão no próprio site.
+                if status_inicial == 401:
+                    print(
+                        "\n[VERIFICAÇÃO NECESSÁRIA] O BUS2 respondeu "
+                        "'verificação pendente'."
+                    )
+                    print(
+                        "Confira a janela do Microsoft Edge. Se o site apresentar "
+                        "uma verificação, conclua-a manualmente."
+                    )
+                    await asyncio.to_thread(
+                        input,
+                        "Depois de conferir a sessão no Edge, pressione ENTER "
+                        "para tentar esta viagem mais uma vez (ou Ctrl+C para parar): "
+                    )
+
+                # HTTP 429: respeita o Retry-After ou aplica espera de segurança.
+                elif status_inicial == 429:
+                    espera = segundos_espera_429(resposta_stop)
+                    print(
+                        f"[LIMITE DE REQUISIÇÕES] Aguardando {espera:.0f} "
+                        "segundos antes de uma única nova tentativa."
+                    )
+                    await asyncio.sleep(espera)
+
+                # Para os erros de autenticação/limite, só uma nova tentativa
+                # depois da ação humana ou do intervalo de espera.
+                if status_inicial in (401, 429):
+                    try:
+                        await restaurar_tabela_linha(
+                            page, url_linha, direcao_id
+                        )
+                        resposta_stop, raw_stop = await esperar_stoptimes(
+                            page, codigo, trip_id
+                        )
+                    except Exception as erro:
+                        rota_com_falha = True
+                        registrar_falha(
+                            falhas,
+                            linha=codigo,
+                            etapa="nova_tentativa_stoptimes",
+                            url=page.url,
+                            detalhe=(
+                                f"Não foi possível repetir a viagem {trip_id}: "
+                                f"{type(erro).__name__}: {erro}"
+                            ),
+                        )
+                        print(
+                            f"    [INTERRUPÇÃO] Não foi possível repetir "
+                            f"{trip_id}: {erro}"
+                        )
+                        interromper_rota = True
+                        break
+
+                    if resposta_stop.status != 200:
+                        rota_com_falha = True
+                        headers = await resposta_stop.request.all_headers()
+                        detalhe = (await resposta_stop.text())[:1000]
+                        registrar_falha(
+                            falhas,
+                            linha=codigo,
+                            etapa="stoptimes_nova_tentativa",
+                            url=resposta_stop.url,
+                            status=resposta_stop.status,
+                            detalhe=f"trip_id={trip_id}; {detalhe}",
+                            headers=headers,
+                        )
+                        print(
+                            f"    [INTERRUPÇÃO] Nova tentativa de {trip_id} "
+                            f"retornou HTTP {resposta_stop.status}. "
+                            "A rota será pausada para não insistir no servidor."
+                        )
+                        interromper_rota = True
+                        break
+
+                    print(
+                        f"    [RECUPERADO] {trip_id}: nova tentativa retornou HTTP 200."
+                    )
+
+                else:
+                    # Outros erros HTTP não são repetidos automaticamente.
+                    rota_com_falha = True
+                    try:
+                        await restaurar_tabela_linha(
+                            page, url_linha, direcao_id
+                        )
+                    except Exception as erro:
+                        registrar_falha(
+                            falhas,
+                            linha=codigo,
+                            etapa="recuperar_tabela",
+                            url=page.url,
+                            detalhe=f"Falha ao voltar à tabela: {erro}",
+                        )
+                        interromper_rota = True
+                        break
+                    continue
 
             try:
                 stop_obj, stop_data_chave, stop_variante = interpretar_resposta(
@@ -866,6 +1263,7 @@ async def processar_rota(
                 )
 
             except Exception as erro:
+                rota_com_falha = True
                 registrar_falha(
                     falhas,
                     linha=codigo,
@@ -883,12 +1281,23 @@ async def processar_rota(
                     ".timetable tbody tr[id]",
                     timeout=60_000,
                 )
-            except Exception:
-                await page.goto(url_linha, wait_until="domcontentloaded")
-                await page.wait_for_selector(
-                    ".timetable tbody tr[id]",
-                    timeout=60_000,
-                )
+            except Exception as erro_volta:
+                try:
+                    await restaurar_tabela_linha(page, url_linha, direcao_id)
+                except Exception as erro_recuperacao:
+                    rota_com_falha = True
+                    registrar_falha(
+                        falhas,
+                        linha=codigo,
+                        etapa="retornar_tabela",
+                        url=page.url,
+                        detalhe=(
+                            f"Falha ao voltar ({erro_volta}); "
+                            f"falha ao recuperar a tabela ({erro_recuperacao})."
+                        ),
+                    )
+                    interromper_rota = True
+                    break
 
             seletor_direcao = page.locator("select").first
             try:
@@ -907,6 +1316,13 @@ async def processar_rota(
             "viagens_encontradas": len(trip_ids),
         })
 
+        if interromper_rota:
+            print(
+                "  [PAUSADA] A rota foi interrompida após falha de "
+                "autorização, limite de requisições ou recuperação da página."
+            )
+            break
+
     item_catalogo = {
         "linha": codigo,
         "route_id": route_id,
@@ -915,7 +1331,9 @@ async def processar_rota(
         "empresa": route_info.get("agency"),
         "tarifa": route_info.get("fare"),
         "direcoes": direcoes_processadas,
+        "total_viagens_encontradas": total_viagens_encontradas,
         "total_viagens_coletadas_nesta_execucao": total_viagens_rota,
+        "status_coleta": "PARCIAL" if rota_com_falha or interromper_rota else "OK",
         "data_referencia": data_ref.isoformat(),
         "timetable_data_usada_na_chave": (
             data_chave.isoformat() if data_chave else None
@@ -924,12 +1342,22 @@ async def processar_rota(
     }
     catalogo.append(item_catalogo)
 
-    print(f"  [OK] Viagens novas coletadas: {total_viagens_rota}")
+    if interromper_rota:
+        status_rota = "PAUSADA"
+    elif rota_com_falha:
+        status_rota = "PARCIAL"
+    else:
+        status_rota = "OK"
+
+    print(
+        f"  [{status_rota}] Viagens novas coletadas: {total_viagens_rota} "
+        f"de {total_viagens_encontradas} encontradas"
+    )
     return {
         "linha": codigo,
         "route_id": route_id,
         "viagens": total_viagens_rota,
-        "status": "OK",
+        "status": status_rota,
     }
 
 
@@ -955,7 +1383,11 @@ async def executar(args) -> None:
         codigos = sorted(set(codigos) | {x for x in extras if x})
 
     if args.linha:
-        codigos = [x for x in codigos if x.lower() == args.linha.lower()]
+        alvo = chave_codigo_linha(args.linha)
+        codigos = [
+            x for x in codigos
+            if chave_codigo_linha(x) == alvo
+        ]
 
     if not codigos:
         raise SystemExit(
@@ -982,6 +1414,7 @@ async def executar(args) -> None:
     resultados_linhas: list[dict[str, Any]] = []
     viagens_processadas: set[str] = set()
     route_urls_vistas: set[str] = set()
+    parar_coleta = False
 
     async with async_playwright() as p:
         navegador = None
@@ -1036,7 +1469,7 @@ async def executar(args) -> None:
                     continue
 
                 if not encontrados:
-                    print("  [NÃO LOCALIZADA] Nenhum resultado de linha no BUS2.")
+                    print("  [NÃO IDENTIFICADA] Não consegui associar o resultado visível a um elemento clicável. Consulte dados/bus2/diagnostico.")
                     resultados_linhas.append({
                         "linha": codigo,
                         "route_id": "",
@@ -1047,29 +1480,34 @@ async def executar(args) -> None:
 
                 print(f"  Resultados compatíveis: {len(encontrados)}")
 
-                for indice_resultado, rotulo in encontrados:
+                for resultado_encontrado in encontrados:
                     try:
-                        # A busca precisa ser refeita porque a seleção navega
-                        # para a página da linha.
+                        rotulo = resultado_encontrado["texto"]
+
+                        # Refaz a pesquisa porque cada seleção navega para a linha.
                         resultados_atuais = await pesquisar_resultados_linha(
                             page, codigo
                         )
-                        indice_atual = next(
-                            (
-                                idx for idx, texto_atual in resultados_atuais
-                                if texto_atual == rotulo
-                            ),
-                            indice_resultado,
-                        )
-
-                        quantidade_atual = await page.locator(".geocode-item").count()
-                        if indice_atual >= quantidade_atual:
+                        if not resultados_atuais:
                             raise RuntimeError(
-                                "A lista de resultados mudou durante a coleta."
+                                f"O resultado de {codigo} desapareceu ao refazer a pesquisa."
                             )
 
-                        itens = page.locator(".geocode-item")
-                        await itens.nth(indice_atual).click()
+                        chave_rotulo = re.sub(r"\s+", " ", rotulo).strip().casefold()
+                        resultado_atual = next(
+                            (
+                                item for item in resultados_atuais
+                                if re.sub(r"\s+", " ", item["texto"])
+                                .strip().casefold() == chave_rotulo
+                            ),
+                            resultados_atuais[0],
+                        )
+
+                        print(
+                            f"  [CLIQUE] Selecionando resultado: "
+                            f"{resultado_atual['texto']}"
+                        )
+                        await clicar_resultado_linha(page, resultado_atual)
 
                         # Aguarda a navegação da interface para a página da linha.
                         # A resposta timetable com a data escolhida será capturada
@@ -1095,19 +1533,60 @@ async def executar(args) -> None:
 
                         # processar_rota recarrega a página com a data explícita,
                         # captura a resposta timetable e coleta Ida/Volta.
-                        resultado = await processar_rota(
-                            page,
-                            codigo=codigo,
-                            rotulo_resultado=rotulo,
-                            route_url=route_url,
-                            data_ref=data_ref,
-                            pausa=args.pausa,
-                            caminhos=caminhos,
-                            catalogo=catalogo,
-                            viagens_processadas=viagens_processadas,
-                            falhas=falhas,
-                        )
-                        resultados_linhas.append(resultado)
+                        # Registra a linha assim que ela foi encontrada e aberta.
+                        # Assim, uma coleta parcial não aparece como "linha não localizada".
+                        registro_linha = {
+                            "linha": codigo,
+                            "route_id": extrair_route_id(route_url),
+                            "viagens": 0,
+                            "status": "LOCALIZADA",
+                        }
+                        resultados_linhas.append(registro_linha)
+
+                        try:
+                            resultado = await processar_rota(
+                                page,
+                                codigo=codigo,
+                                rotulo_resultado=rotulo,
+                                route_url=route_url,
+                                data_ref=data_ref,
+                                pausa=args.pausa,
+                                caminhos=caminhos,
+                                catalogo=catalogo,
+                                viagens_processadas=viagens_processadas,
+                                falhas=falhas,
+                            )
+                            registro_linha.update(resultado)
+                            if resultado.get("status") == "PAUSADA":
+                                parar_coleta = True
+                        except PlaywrightTimeoutError:
+                            registrar_falha(
+                                falhas,
+                                linha=codigo,
+                                etapa="processar_rota",
+                                url=page.url,
+                                detalhe=(
+                                    "Timeout durante a coleta da linha; "
+                                    "a linha foi localizada, mas a coleta ficou parcial."
+                                ),
+                            )
+                            registro_linha["status"] = "TIMEOUT_PARCIAL"
+                            print(
+                                "  [FALHA PARCIAL] Timeout durante a coleta. "
+                                "A linha foi localizada."
+                            )
+                        except Exception as erro:
+                            registrar_falha(
+                                falhas,
+                                linha=codigo,
+                                etapa="processar_rota",
+                                url=page.url,
+                                detalhe=f"{type(erro).__name__}: {erro}",
+                            )
+                            registro_linha["status"] = "ERRO_PARCIAL"
+                            print(
+                                f"  [FALHA PARCIAL] {type(erro).__name__}: {erro}"
+                            )
 
                     except PlaywrightTimeoutError:
                         registrar_falha(
@@ -1115,18 +1594,26 @@ async def executar(args) -> None:
                             linha=codigo,
                             etapa="abrir_rota",
                             url=page.url,
-                            detalhe="Timeout ao abrir a página/horários da linha.",
+                            detalhe="Timeout antes de confirmar a abertura da página da linha.",
                         )
                         print("  [FALHA] Timeout ao abrir a rota.")
                     except Exception as erro:
                         registrar_falha(
                             falhas,
                             linha=codigo,
-                            etapa="processar_rota",
+                            etapa="abrir_rota",
                             url=page.url,
                             detalhe=f"{type(erro).__name__}: {erro}",
                         )
                         print(f"  [FALHA] {type(erro).__name__}: {erro}")
+
+                if parar_coleta:
+                    print(
+                        "\n[COLETA PAUSADA] O BUS2 manteve uma resposta de "
+                        "verificação/limite. As próximas linhas não serão "
+                        "consultadas nesta execução."
+                    )
+                    break
 
                 # Próxima linha sempre começa novamente na página inicial.
                 await page.goto(URL_BUS2, wait_until="domcontentloaded")
@@ -1239,6 +1726,12 @@ async def executar(args) -> None:
             for x in resultados_linhas
             if x.get("route_id")
         }),
+        "linhas_com_coleta_parcial": len([
+            x for x in resultados_linhas
+            if str(x.get("status", "")).startswith(
+                ("PARCIAL", "TIMEOUT", "ERRO")
+            )
+        ]),
         "linhas_nao_localizadas": [
             x["linha"] for x in resultados_linhas
             if x.get("status") == "NAO_LOCALIZADA"
@@ -1306,8 +1799,8 @@ def montar_parser():
     parser.add_argument(
         "--pausa",
         type=float,
-        default=0.35,
-        help="Pausa entre viagens para não sobrecarregar a API (padrão 0.35s).",
+        default=3.0,
+        help="Pausa entre viagens para respeitar o BUS2 (padrão 3 segundos).",
     )
     parser.add_argument(
         "--headless",

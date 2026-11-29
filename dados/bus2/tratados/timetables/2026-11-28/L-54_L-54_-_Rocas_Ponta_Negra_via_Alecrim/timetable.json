@@ -1,0 +1,249 @@
+{
+  "route": {
+    "color": "#ae000a",
+    "textColor": "#FFFFFF",
+    "fare": 4,
+    "fareCurrency": "BRL",
+    "agency": "Trans. Nacional"
+  },
+  "tripsGeometry": {
+    "2701667S42827P052500~9q7UWQatvQwD,2701667S42827P053500~n8zrL_PQzgUH,2701667S42827P060000~vsfpQHPdl4_H,2701667S42827P061000~2qa1VV-tRHOl,2701667S42827P062500~sSmIcD8VZsO2,2701667S42827P065000~7Qg2sRfZKV6R,2701667S42827P071500~-5BLE6ixQ8Vs,2701667S42827P074500~_qcpsMtqy5s6,2701667S42827P082500~hfOmadn3roNA,2701667S42827P091000~7wBHK87m09v-,2701667S42827P095500~8-4GTfMIde5C,2701667S42827P103500~oUcznmb7el7l,2701667S42827P112000~L6Vl89xoyxa6,2701667S42827P120000~1iwDBpI9O-rf,2701667S42827P123000~n-27ulcuhV-0,2701667S42827P130000~tGUuWoPJg9wP,2701667S42827P133000~YA8fuJC-ONWZ,2701667S42827P140000~lPRD3bzFT9D9,2701667S42827P143000~52jB5sZ7d03j,2701667S42827P150000~ql1wnGUt2YY3,2701667S42827P163000~oo4glrI7oBak,2701667S42827P183000~FkYJ_RhjMWq0,2701667S42827P212000~GWRq27AXCNI5": {
+      "points": "tkfb@`tzuEaFq@eAKE@GHAHBHHD\\EN?zDj@dMdBfARbJnAlGx@HWlG|@b@LNZBN?`@ElA`@d@tCSbAEPBd@PfCnAxA`A~AlA~AdCz@|@fA`ALVDXHFPJxHnClCpAdA?^@fATtB^tBVzAYxBm@lAg@j@Y~AcBXAP@VFjAv@\\Jd@VvBdH@d@d@fBPj@JHZd@`AjDJd@tArH?NhBpEdCvFnAzCbAvBxB}@pHoCpCiAnIaDnWaKfJmDbXoKhCh@bDcJvI{\\`B`@bo@lPjG`BtDfAbM~CvDjAZHFJlCx@lDx@pBv@|@ZtDdAn@LrDdAnB`@dCZ|ALdADz@@rACnAGpBQlFo@~Ck@vCw@dIyAdAYjDs@nBYlAYzAc@jG}BTQVYdEeBt@UbB]dBUrBJnElAt@LT?d@ITI^YpA}AVa@vA{CbA_Bt@_Ah@m@^m@~@uAlCqDbHyJfl@_y@`FeHlIkLnHaKnAsBzEuKpCuGl@mAv@eAtBsB`Ag@r@]`C}@zF}BpAr@@DFDD@RJfA~@nDtC{DvEeArAiFhGkC`DxCpBhAx@zEdDdDwDhAwArCiDnCiDjAuAvAhA`CuCj@o@[WvDuEpA{AnKoM|CyD|AiBZg@gCiBsE}C]QMcA@c@L_@b@k@xAcAt@e@JOjDwBbC_BrIcGp@[lASn@MZM^_@jBgCh@y@Pe@JS\\oBp@_Cn@oAt@eBNa@RKLMj@_ADOEOMCMB[v@U`AO`@u@dBo@nAq@~B]nBKRQd@i@x@kBfC_@^[Lo@LmARq@ZsIbGoHvEUBsBtAcChB[^QBiBhAwKfHcDxBwBtAaAh@sHzCiI|CwDzAqBz@}@RiBXMDOHMBSLEHKBWR_@d@_@r@wElK{@tBaAxBeBbEoAzBqAjBwa@pk@mEdGkc@xm@yI~Ks@T}Al@oOfFy@PwATgDt@aA\\cGzBcFnB_Dz@mDl@yBd@]RUHqB`@kCd@yE~@qI|AoBT{BLmA@{AAm@GSI{AOcBUaBYmCq@_FuA_Dy@y@@wHsBwFqAcO_EgCu@oG_Bya@sKvHeYl@qB|@_DyD}@kCm@mEkACGIEI?IFAH@DeEzOiE|O_@lAwD`OgClJoA|EqAj@aCv@ML{GjCuc@xPe^fNw@X{CgEsDoFwAqBaAqAiLuP[}@Ug@yBoH]q@UUc@[i@Wq@YqGqBqMsEsBw@iFiB{EaBuFoBoDkAuDwByAw@iMm@]?QDq@\\g@RD`AAHCFI@s_@kF",
+      "length": 359
+    }
+  },
+  "timetable": {
+    "0": [
+      {
+        "tripId": "2701667S42827P052500~9q7UWQatvQwD",
+        "stopId": "116924d7777ee1b3",
+        "scheduledDeparture": 19500,
+        "wheelchairAccessible": 1,
+        "headsign": "Ponta Negra via Alecrim",
+        "tags": [
+          "wheelchair"
+        ]
+      },
+      {
+        "tripId": "2701667S42827P053500~n8zrL_PQzgUH",
+        "stopId": "116924d7777ee1b3",
+        "scheduledDeparture": 20100,
+        "wheelchairAccessible": 1,
+        "headsign": "Ponta Negra via Alecrim",
+        "tags": [
+          "wheelchair"
+        ]
+      },
+      {
+        "tripId": "2701667S42827P060000~vsfpQHPdl4_H",
+        "stopId": "116924d7777ee1b3",
+        "scheduledDeparture": 21600,
+        "wheelchairAccessible": 1,
+        "headsign": "Ponta Negra via Alecrim",
+        "tags": [
+          "wheelchair"
+        ]
+      },
+      {
+        "tripId": "2701667S42827P061000~2qa1VV-tRHOl",
+        "stopId": "116924d7777ee1b3",
+        "scheduledDeparture": 22200,
+        "wheelchairAccessible": 1,
+        "headsign": "Ponta Negra via Alecrim",
+        "tags": [
+          "wheelchair"
+        ]
+      },
+      {
+        "tripId": "2701667S42827P062500~sSmIcD8VZsO2",
+        "stopId": "116924d7777ee1b3",
+        "scheduledDeparture": 23100,
+        "wheelchairAccessible": 1,
+        "headsign": "Ponta Negra via Alecrim",
+        "tags": [
+          "wheelchair"
+        ]
+      },
+      {
+        "tripId": "2701667S42827P065000~7Qg2sRfZKV6R",
+        "stopId": "116924d7777ee1b3",
+        "scheduledDeparture": 24600,
+        "wheelchairAccessible": 1,
+        "headsign": "Ponta Negra via Alecrim",
+        "tags": [
+          "wheelchair"
+        ]
+      },
+      {
+        "tripId": "2701667S42827P071500~-5BLE6ixQ8Vs",
+        "stopId": "116924d7777ee1b3",
+        "scheduledDeparture": 26100,
+        "wheelchairAccessible": 1,
+        "headsign": "Ponta Negra via Alecrim",
+        "tags": [
+          "wheelchair"
+        ]
+      },
+      {
+        "tripId": "2701667S42827P074500~_qcpsMtqy5s6",
+        "stopId": "116924d7777ee1b3",
+        "scheduledDeparture": 27900,
+        "wheelchairAccessible": 1,
+        "headsign": "Ponta Negra via Alecrim",
+        "tags": [
+          "wheelchair"
+        ]
+      },
+      {
+        "tripId": "2701667S42827P082500~hfOmadn3roNA",
+        "stopId": "116924d7777ee1b3",
+        "scheduledDeparture": 30300,
+        "wheelchairAccessible": 1,
+        "headsign": "Ponta Negra via Alecrim",
+        "tags": [
+          "wheelchair"
+        ]
+      },
+      {
+        "tripId": "2701667S42827P091000~7wBHK87m09v-",
+        "stopId": "116924d7777ee1b3",
+        "scheduledDeparture": 33000,
+        "wheelchairAccessible": 1,
+        "headsign": "Ponta Negra via Alecrim",
+        "tags": [
+          "wheelchair"
+        ]
+      },
+      {
+        "tripId": "2701667S42827P095500~8-4GTfMIde5C",
+        "stopId": "116924d7777ee1b3",
+        "scheduledDeparture": 35700,
+        "wheelchairAccessible": 1,
+        "headsign": "Ponta Negra via Alecrim",
+        "tags": [
+          "wheelchair"
+        ]
+      },
+      {
+        "tripId": "2701667S42827P103500~oUcznmb7el7l",
+        "stopId": "116924d7777ee1b3",
+        "scheduledDeparture": 38100,
+        "wheelchairAccessible": 1,
+        "headsign": "Ponta Negra via Alecrim",
+        "tags": [
+          "wheelchair"
+        ]
+      },
+      {
+        "tripId": "2701667S42827P112000~L6Vl89xoyxa6",
+        "stopId": "116924d7777ee1b3",
+        "scheduledDeparture": 40800,
+        "wheelchairAccessible": 1,
+        "headsign": "Ponta Negra via Alecrim",
+        "tags": [
+          "wheelchair"
+        ]
+      },
+      {
+        "tripId": "2701667S42827P120000~1iwDBpI9O-rf",
+        "stopId": "116924d7777ee1b3",
+        "scheduledDeparture": 43200,
+        "wheelchairAccessible": 1,
+        "headsign": "Ponta Negra via Alecrim",
+        "tags": [
+          "wheelchair"
+        ]
+      },
+      {
+        "tripId": "2701667S42827P123000~n-27ulcuhV-0",
+        "stopId": "116924d7777ee1b3",
+        "scheduledDeparture": 45000,
+        "wheelchairAccessible": 1,
+        "headsign": "Ponta Negra via Alecrim",
+        "tags": [
+          "wheelchair"
+        ]
+      },
+      {
+        "tripId": "2701667S42827P130000~tGUuWoPJg9wP",
+        "stopId": "116924d7777ee1b3",
+        "scheduledDeparture": 46800,
+        "wheelchairAccessible": 1,
+        "headsign": "Ponta Negra via Alecrim",
+        "tags": [
+          "wheelchair"
+        ]
+      },
+      {
+        "tripId": "2701667S42827P133000~YA8fuJC-ONWZ",
+        "stopId": "116924d7777ee1b3",
+        "scheduledDeparture": 48600,
+        "wheelchairAccessible": 1,
+        "headsign": "Ponta Negra via Alecrim",
+        "tags": [
+          "wheelchair"
+        ]
+      },
+      {
+        "tripId": "2701667S42827P140000~lPRD3bzFT9D9",
+        "stopId": "116924d7777ee1b3",
+        "scheduledDeparture": 50400,
+        "wheelchairAccessible": 1,
+        "headsign": "Ponta Negra via Alecrim",
+        "tags": [
+          "wheelchair"
+        ]
+      },
+      {
+        "tripId": "2701667S42827P143000~52jB5sZ7d03j",
+        "stopId": "116924d7777ee1b3",
+        "scheduledDeparture": 52200,
+        "wheelchairAccessible": 1,
+        "headsign": "Ponta Negra via Alecrim",
+        "tags": [
+          "wheelchair"
+        ]
+      },
+      {
+        "tripId": "2701667S42827P150000~ql1wnGUt2YY3",
+        "stopId": "116924d7777ee1b3",
+        "scheduledDeparture": 54000,
+        "wheelchairAccessible": 1,
+        "headsign": "Ponta Negra via Alecrim",
+        "tags": [
+          "wheelchair"
+        ]
+      },
+      {
+        "tripId": "2701667S42827P163000~oo4glrI7oBak",
+        "stopId": "116924d7777ee1b3",
+        "scheduledDeparture": 59400,
+        "wheelchairAccessible": 1,
+        "headsign": "Ponta Negra via Alecrim",
+        "tags": [
+          "wheelchair"
+        ]
+      },
+      {
+        "tripId": "2701667S42827P183000~FkYJ_RhjMWq0",
+        "stopId": "116924d7777ee1b3",
+        "scheduledDeparture": 66600,
+        "wheelchairAccessible": 1,
+        "headsign": "Ponta Negra via Alecrim",
+        "tags": [
+          "wheelchair"
+        ]
+      },
+      {
+        "tripId": "2701667S42827P212000~GWRq27AXCNI5",
+        "stopId": "116924d7777ee1b3",
+        "scheduledDeparture": 76800,
+        "wheelchairAccessible": 1,
+        "headsign": "Ponta Negra via Alecrim",
+        "tags": [
+          "wheelchair"
+        ]
+      }
+    ]
+  }
+}

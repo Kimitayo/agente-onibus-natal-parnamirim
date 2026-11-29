@@ -1,0 +1,24 @@
+[
+  {
+    "linha": "L-54",
+    "route_id": "L-54 - Rocas / Ponta Negra via Alecrim",
+    "route_url": "https://bus2.info/rn/natal/linha/L-54%20-%20Rocas%20%2F%20Ponta%20Negra%20via%20Alecrim",
+    "descricao_bus2": "L-54\n\nRocas / Ponta Negra via Alecrim",
+    "empresa": "Trans. Nacional",
+    "tarifa": 4,
+    "direcoes": [
+      {
+        "id": "0",
+        "nome": "Ida",
+        "viagens": 5,
+        "viagens_encontradas": 23
+      }
+    ],
+    "total_viagens_encontradas": 23,
+    "total_viagens_coletadas_nesta_execucao": 5,
+    "status_coleta": "PARCIAL",
+    "data_referencia": "2026-11-28",
+    "timetable_data_usada_na_chave": "2026-11-28",
+    "timetable_variante_senha": 1
+  }
+]

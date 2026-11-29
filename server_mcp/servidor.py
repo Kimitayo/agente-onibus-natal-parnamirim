@@ -2,7 +2,7 @@
 """
 Servidor MCP próprio do assistente de transporte.
 
-Disponibiliza seis ferramentas, dois recursos e um prompt
+Disponibiliza sete ferramentas, dois recursos e um prompt
 reutilizável.
 
 As ferramentas utilizam as funções implementadas em tools/.
@@ -16,6 +16,7 @@ LINHAS:
 - Consulta de linhas.
 - Consulta de horários.
 - Consulta de itinerários.
+- Consulta conferida entre dados estruturados e RAG.
 
 O servidor utiliza stdio para comunicação com o agente.
 """
@@ -33,6 +34,7 @@ from tools.paradas import (
 from tools.linhas import consultar_linhas
 from tools.horarios import consultar_horarios
 from tools.itinerarios import consultar_itinerarios
+from tools.consulta_conferida import consultar_conferido
 
 
 # ============================================================
@@ -60,8 +62,7 @@ def buscar_paradas(
     Retorna identificadores, nomes, coordenadas, fontes
     e distâncias geográficas em metros.
 
-    A distância é calculada em linha reta, não representa
-    o percurso real pelas ruas.
+    A distância é calculada em linha reta.
     """
 
     return buscar_paradas_proximas(
@@ -80,9 +81,6 @@ def buscar_paradas_por_nome(
     Busca paradas pelo nome ou parte do nome.
 
     Pesquisa nos nomes originais do BUS2 e do GeoNatal.
-
-    A busca não diferencia letras maiúsculas, minúsculas
-    ou acentuação.
     """
 
     return consultar_paradas_por_nome(
@@ -98,13 +96,7 @@ def buscar_parada_por_id(
     """
     Busca uma parada pelo identificador.
 
-    Aceita:
-    - ID consolidado;
-    - ID BUS2;
-    - ID GeoNatal.
-
-    Retorna os dados das duas fontes quando existe
-    correspondência forte.
+    Aceita ID consolidado, BUS2 ou GeoNatal.
     """
 
     return consultar_parada_por_id(
@@ -131,8 +123,7 @@ def buscar_horarios(codigo: str) -> dict:
     """
     Consulta partidas programadas de uma linha nas OSOs.
 
-    Os horários representam programação oficial,
-    não previsões em tempo real.
+    Não são previsões em tempo real.
     """
 
     return consultar_horarios(codigo)
@@ -152,6 +143,45 @@ def buscar_itinerarios(
     return consultar_itinerarios(
         codigo=codigo,
         sentido=sentido,
+    )
+
+
+# ============================================================
+# NOVA FERRAMENTA: CONSULTA CONFERIDA
+# ============================================================
+
+@mcp.tool()
+def consultar_linha_conferida(
+    codigo: str,
+    tipo: str = "completa",
+    sentido: str | None = None,
+    k: int = 8,
+    pergunta: str | None = None,
+) -> dict:
+    """
+    Consulta dados estruturados das OSOs e confere com o RAG.
+
+    Tipos disponíveis:
+    - completa
+    - identificacao
+    - horarios
+    - itinerarios
+
+    A conferência utiliza chunks da mesma OSO,
+    evitando misturar documentos diferentes.
+
+    Retorna os dados estruturados, os resultados da
+    conferência e os trechos semanticamente relevantes.
+
+    Os CSVs históricos não são utilizados.
+    """
+
+    return consultar_conferido(
+        codigo=codigo,
+        tipo=tipo,
+        sentido=sentido,
+        k=k,
+        pergunta=pergunta,
     )
 
 
@@ -217,15 +247,27 @@ def orientar_consulta_linha(
 
     return (
         f"Consulte a linha {codigo} para a necessidade: {necessidade}. "
-        "Use os recursos e ferramentas do servidor para obter "
-        "identificação, empresa, período de operação, vigência, "
-        "horários e itinerários. "
-        "Quando necessário, utilize as ferramentas de busca de "
-        "paradas por proximidade, nome ou identificador. "
-        "Separe registros de OSOs diferentes, cite a fonte e "
-        "seja direto. Não trate horários programados como "
-        "previsões em tempo real e não deduza quais paradas "
-        "são atendidas apenas com base nos logradouros."
+
+        "Para consultas completas, utilize preferencialmente "
+        "consultar_linha_conferida, que combina os dados "
+        "estruturados das OSOs com os documentos indexados no RAG. "
+
+        "Utilize as ferramentas específicas de horários e "
+        "itinerários quando necessário. "
+
+        "Quando precisar identificar paradas, utilize as "
+        "ferramentas de busca por proximidade, nome ou identificador. "
+
+        "Separe registros de OSOs diferentes e informe a fonte "
+        "e a vigência dos dados. "
+
+        "Não trate horários programados como previsões em tempo real. "
+
+        "Não deduza quais paradas são atendidas apenas com base "
+        "nos logradouros. "
+
+        "Um resultado PARCIAL ou NAO_CONFIRMADO na conferência "
+        "não significa automaticamente que exista erro na OSO."
     )
 
 

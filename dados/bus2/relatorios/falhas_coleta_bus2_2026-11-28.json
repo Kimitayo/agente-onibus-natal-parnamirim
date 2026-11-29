@@ -1,0 +1,39 @@
+[
+  {
+    "linha": "L-54",
+    "etapa": "stoptimes",
+    "url": "https://bus2.info/api/rn/natal/trips/2701667S42827P133000~YA8fuJC-ONWZ/stoptimes/28112026",
+    "status_http": 401,
+    "detalhe": "trip_id=2701667S42827P133000~YA8fuJC-ONWZ; {\"statusCode\":401,\"message\":\"verificação pendente\",\"error\":\"Unauthorized\"}",
+    "nomes_headers_requisicao": [
+      ":authority",
+      ":method",
+      ":path",
+      ":scheme",
+      "accept",
+      "accept-encoding",
+      "accept-language",
+      "cookie",
+      "priority",
+      "referer",
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "sec-ch-ua-platform",
+      "sec-fetch-dest",
+      "sec-fetch-mode",
+      "sec-fetch-site",
+      "user-agent",
+      "x-rid"
+    ],
+    "x_rid_enviado": true
+  },
+  {
+    "linha": "L-54",
+    "etapa": "nova_tentativa_stoptimes",
+    "url": "https://bus2.info/rn/natal/linha/L-54%20-%20Rocas%20%2F%20Ponta%20Negra%20via%20Alecrim?data=28112026",
+    "status_http": null,
+    "detalhe": "Não foi possível repetir a viagem 2701667S42827P133000~YA8fuJC-ONWZ: TimeoutError: Page.wait_for_selector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator(\".timetable tbody tr[id]\") to be visible\n",
+    "nomes_headers_requisicao": [],
+    "x_rid_enviado": false
+  }
+]
